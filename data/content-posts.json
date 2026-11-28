@@ -3105,5 +3105,21 @@
     ],
     "score": 8,
     "createdAt": "2026-11-28T01:21:58.063Z"
+  },
+  "2026-11-28:morning": {
+    "date": "2026-11-28",
+    "slot": "morning",
+    "cycleDay": 23,
+    "theme": "The Playbook, Part 2",
+    "pillar": "EDUCATE",
+    "topic": "The hidden invoice: what manual processes really cost per month.",
+    "angle": "Connecting manual process costs to workflow unit economics and optimization tracking.",
+    "xPost": "What is your hidden invoice? Manual processes leak money every month. Calculate your leak: hours x hourly rate x 12 months. #EjenticAI #ROI",
+    "linkedinPost": "What is your hidden invoice? Most businesses track software subscriptions and cloud bills, but the most expensive leak hides in plain sight: manual, repetitive processes.\n\nHere is a simple worksheet to compute your actual monthly and annual leak: Take the hours spent on manual data entry, customer routing, or document sorting, multiply by the hourly rate of the staff doing it, and multiply that by 12.\n\nWhen you trace an operation from input to output, just like analyzing production AI workflows, you often find that recovery work and redundant tasks quietly drain resources. Tracing where time actually goes is the first step to building efficient systems.\n\nWhat manual workflow is costing your team the most time this week?\n\n#EjenticAI #Automation #ROI #FutureOfWork",
+    "citedSourceUrls": [
+      "https://maddevs.io/blog/llm-cost-optimization"
+    ],
+    "score": 8,
+    "createdAt": "2026-11-28T16:38:16.148Z"
   }
 }
