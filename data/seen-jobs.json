@@ -71,16 +71,6 @@
     "title": "Senior Backend Engineer Build AI Agents",
     "kind": "reported"
   },
-  "lead:acumentis group": {
-    "firstSeen": "2026-08-30T11:56:37.979Z",
-    "label": "LEAD",
-    "title": "Acumentis Group"
-  },
-  "lead:places for people": {
-    "firstSeen": "2026-08-30T11:56:37.979Z",
-    "label": "LEAD",
-    "title": "Places for People"
-  },
   "lead:thrifty car and van rental": {
     "firstSeen": "2026-08-31T13:55:17.045Z",
     "label": "LEAD",
@@ -804,10 +794,10 @@
     "kind": "screened"
   },
   "lead:juniper square": {
-    "firstSeen": "2026-10-17T10:47:24.729Z",
+    "firstSeen": "2026-11-28T15:34:11.984Z",
     "label": "LEAD",
     "title": "Juniper Square",
-    "kind": "screened"
+    "kind": "reported"
   },
   "https://remoteok.com/remote-jobs/remote-software-engineer-ai-coding-tasks-askable-1137538": {
     "firstSeen": "2026-10-18T11:09:21.572Z",
@@ -1320,7 +1310,7 @@
     "kind": "reported"
   },
   "lead:coursecareers": {
-    "firstSeen": "2026-10-27T12:16:02.144Z",
+    "firstSeen": "2026-11-28T15:34:11.984Z",
     "label": "LEAD",
     "title": "CourseCareers",
     "kind": "screened"
@@ -2860,5 +2850,71 @@
     "label": "LEAD",
     "title": "Emplifi",
     "kind": "reported"
+  },
+  "https://remoteok.com/remote-jobs/remote-senior-data-engineer-lemon-io-1138229": {
+    "firstSeen": "2026-11-28T15:34:10.289Z",
+    "label": "JOB",
+    "title": "Senior Data Engineer",
+    "kind": "screened"
+  },
+  "https://remoteok.com/remote-jobs/remote-senior-forward-deployed-engineer-united-states-coder-technologies-inc-1138209": {
+    "firstSeen": "2026-11-28T15:34:10.289Z",
+    "label": "JOB",
+    "title": "Senior Forward Deployed Engineer (United States)",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/157641-staff-software-engineer-machine-learning-consumer-revenue": {
+    "firstSeen": "2026-11-28T15:34:10.289Z",
+    "label": "JOB",
+    "title": "Staff Software Engineer, Machine Learning (Consumer Revenue)",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/157614-staff-solutions-engineer-ai-specialist": {
+    "firstSeen": "2026-11-28T15:34:10.289Z",
+    "label": "JOB",
+    "title": "Staff Solutions Engineer - AI Specialist",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/157583-ai-solutions-engineer": {
+    "firstSeen": "2026-11-28T15:34:10.289Z",
+    "label": "JOB",
+    "title": "AI Solutions Engineer",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/157491-machine-learning-engineer-core-engineering": {
+    "firstSeen": "2026-11-28T15:34:10.289Z",
+    "label": "JOB",
+    "title": "Machine Learning Engineer, Core Engineering",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/157480-senior-data-scientist-marketing": {
+    "firstSeen": "2026-11-28T15:34:10.289Z",
+    "label": "JOB",
+    "title": "Senior Data Scientist - Marketing",
+    "kind": "screened"
+  },
+  "lead:veeam software": {
+    "firstSeen": "2026-11-28T15:34:11.984Z",
+    "label": "LEAD",
+    "title": "Veeam Software",
+    "kind": "screened"
+  },
+  "lead:wheel": {
+    "firstSeen": "2026-11-28T15:34:11.984Z",
+    "label": "LEAD",
+    "title": "Wheel",
+    "kind": "reported"
+  },
+  "lead:discord": {
+    "firstSeen": "2026-11-28T15:34:11.984Z",
+    "label": "LEAD",
+    "title": "Discord",
+    "kind": "screened"
+  },
+  "lead:pinterest": {
+    "firstSeen": "2026-11-28T15:34:11.984Z",
+    "label": "LEAD",
+    "title": "Pinterest",
+    "kind": "screened"
   }
 }
