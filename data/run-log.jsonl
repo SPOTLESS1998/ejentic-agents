@@ -302,3 +302,4 @@
 {"agent":"research","found":30,"screened":13,"reported":4,"degraded":false,"aborted":[],"ts":"2026-11-28T15:53:34.305Z"}
 {"agent":"hackathon","found":30,"screened":4,"reported":1,"degraded":false,"aborted":[],"ts":"2026-11-28T16:13:24.309Z"}
 {"agent":"content","reported":1,"degraded":false,"aborted":[],"ts":"2026-11-28T16:38:16.154Z"}
+{"agent":"content","reported":0,"degraded":false,"aborted":["Gemini returned an empty draft"],"reason":"Drafting threw for a reason other than quota — see the recorded error.","ts":"2026-11-28T20:51:20.061Z"}
