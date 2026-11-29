@@ -3137,5 +3137,21 @@
     ],
     "score": 8,
     "createdAt": "2026-11-29T16:43:42.919Z"
+  },
+  "2026-11-29:afternoon": {
+    "date": "2026-11-29",
+    "slot": "afternoon",
+    "cycleDay": 24,
+    "theme": "Proof Before Promise",
+    "pillar": "SHOWCASE",
+    "topic": "Case walkthrough: from first call to working agent in 30 days.",
+    "angle": "Bridging the gap from AI experimentation to scalable action through a concrete 30-day enterprise engagement model.",
+    "xPost": "Proof over promises. From first call to a working, multilingual AI agent in just 30 days. No fluff, just production-ready systems that cut costs and handle real work. Watch our agent demo: https://youtu.be/gbXhZMTdnkM #EjenticAI #AIAgents",
+    "linkedinPost": "Most companies have experimented with generative AI, but very few have scaled it into systems that take actual action. There remains a real gap between playing with a chatbot and running autonomous workflows in production.\n\nAt Ejentic AI, we believe in proof before promise. That is why our standard enterprise engagement model is built to take you from a discovery call to a fully working, production-ready AI agent in 30 days.\n\nPhase one maps your private SOPs and data architecture with secure access controls. Phase two builds and trains custom agents—whether for multilingual customer support or automated lead generation—grounded securely in your infrastructure. Phase three rigorously tests for edge cases and fallback behavior before deployment.\n\nYou get a working solution, team training, and managed oversight without data leaks. Building resilient systems requires robust fallbacks and graceful degradation from day one.\n\nReady to see what a 30-day deployment looks like for your business? Book a free consultation.\n\n#EjenticAI #AIAgents #Automation #FutureOfWork #AIAutomation",
+    "citedSourceUrls": [
+      "https://www.tristatetechnology.com/blog/enterprise-ai-agents-use-cases-2026"
+    ],
+    "score": 9,
+    "createdAt": "2026-11-29T21:14:45.017Z"
   }
 }
