@@ -3121,5 +3121,21 @@
     ],
     "score": 8,
     "createdAt": "2026-11-28T16:38:16.148Z"
+  },
+  "2026-11-29:morning": {
+    "date": "2026-11-29",
+    "slot": "morning",
+    "cycleDay": 24,
+    "theme": "Proof Before Promise",
+    "pillar": "EDUCATE",
+    "topic": "Why we show demos before we show decks.",
+    "angle": "Why we show working demos instead of sales decks—proof is the only standard that matters in AI integration.",
+    "xPost": "Why do we always show live demos before showing slides? Because claims are cheap, but working autonomous systems aren't. Watch agents in action here: https://youtu.be/gbXhZMTdnkM #EjenticAI #AIAgents",
+    "linkedinPost": "Why do we show demos before we show decks?\n\nIn the tech world, claims are cheap. Anyone can put together a polished slide deck promising 50% automation, seamless integrations, or lightning-fast ROI. But promises don't run your customer support, and slides don't secure your internal documents.\n\nAs our Chief Architect David Chen puts it, we believe in resilient, seamless systems where architecture does the talking. That is why at Ejentic AI, we lead with working prototypes. We want you to see exactly how our multilingual support agents handle conversations in English, Nigerian Pidgin, Hausa, Yoruba, and Igbo, and how our systems execute real tasks.\n\nWhen intelligence is no longer the bottleneck—and the real challenge is building robust workflows around the model—seeing is believing.\n\nWatch our agents in action: https://youtu.be/gbXhZMTdnkM\n\nWhat matters more to your team: a 50-slide deck or a live system you can test today?\n\n#EjenticAI #AIAgents #Automation #BuildWithAI #TechInAfrica",
+    "citedSourceUrls": [
+      "https://youtu.be/gbXhZMTdnkM"
+    ],
+    "score": 8,
+    "createdAt": "2026-11-29T16:43:42.919Z"
   }
 }
