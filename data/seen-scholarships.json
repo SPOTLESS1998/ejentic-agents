@@ -1,14 +1,4 @@
 {
-  "https://www.mastersportal.com/search/scholarships/master/nigeria/computer-science-it": {
-    "firstSeen": "2026-08-31T14:20:51.070Z",
-    "label": "SCHOLARSHIP",
-    "title": "47 Scholarships for Computer Science & IT in Nigeria | Mastersportal"
-  },
-  "https://www.youtube.com/watch?v=zcm5euqfnmm": {
-    "firstSeen": "2026-08-31T14:20:51.070Z",
-    "label": "SCHOLARSHIP",
-    "title": "LAST CALL: Fully Funded Scholarships Closing in May 2026!"
-  },
   "https://www.scholarshipsads.com/fully-funded-masters-data-science-scholarships": {
     "firstSeen": "2026-09-02T11:39:44.012Z",
     "label": "SCHOLARSHIP",
@@ -1098,5 +1088,35 @@
     "firstSeen": "2026-11-28T15:46:38.950Z",
     "label": "SCHOLARSHIP",
     "title": "New Zealand Scholarships for Non-EU countries Students"
+  },
+  "https://fullyfundedscholarshipsad.com/ustc-fellowship-2026-china": {
+    "firstSeen": "2026-11-29T15:49:20.599Z",
+    "label": "SCHOLARSHIP",
+    "title": "USTC Fellowship 2026, China (Fully Funded) | University Of Science And Technology Of China Master's Scholarship"
+  },
+  "https://titansabroad.org/scholarships/chinese-government-scholarship-csc": {
+    "firstSeen": "2026-11-29T15:49:20.599Z",
+    "label": "SCHOLARSHIP",
+    "title": "CSC China Scholarship 2026 - Complete Guide for International Students"
+  },
+  "https://www.xjtlu.edu.cn/en/admissions/master/fees-and-scholarships": {
+    "firstSeen": "2026-11-29T15:49:20.599Z",
+    "label": "SCHOLARSHIP",
+    "title": "Fees and Scholarships - Xi'an Jiaotong-Liverpool University"
+  },
+  "https://www.mastersportal.com/search/scholarships/master/canada/computer-science-it": {
+    "firstSeen": "2026-11-29T15:49:20.599Z",
+    "label": "SCHOLARSHIP",
+    "title": "186 Scholarships for Computer Science & IT in Canada"
+  },
+  "https://www.reddit.com/r/gradschool/comments/1vnq5sk/grad_school_programs_in_canada": {
+    "firstSeen": "2026-11-29T15:49:20.599Z",
+    "label": "SCHOLARSHIP",
+    "title": "Grad School Programs in Canada : r/GradSchool"
+  },
+  "https://scholarshipsforafricans.com/scholarships/manaaki-new-zealand-scholarship-for-african-students": {
+    "firstSeen": "2026-11-29T15:49:20.599Z",
+    "label": "SCHOLARSHIP",
+    "title": "Manaaki New Zealand Scholarship for African Students"
   }
 }
