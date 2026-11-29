@@ -1,9 +1,4 @@
 {
-  "https://www.getmaxim.ai/articles/llm-cost-optimization-a-guide-to-cutting-ai-spending-without-sacrificing-quality": {
-    "firstSeen": "2026-08-31T14:36:22.093Z",
-    "label": "RESEARCH",
-    "title": "LLM Cost Optimization: A Guide to Cutting AI Spending Without ..."
-  },
   "https://www.simpliaxis.com/resources/best-ai-agents-2026": {
     "firstSeen": "2026-09-02T11:51:55.623Z",
     "label": "RESEARCH",
@@ -668,5 +663,55 @@
     "firstSeen": "2026-11-28T15:53:30.844Z",
     "label": "RESEARCH",
     "title": "AI Automation for Small Business: Cut Costs, Scale Fast"
+  },
+  "https://www.reddit.com/r/learnaiagents/comments/1y4cdjq/10_handson_ai_agent_projects_to_build_in_2026": {
+    "firstSeen": "2026-11-29T15:56:04.200Z",
+    "label": "RESEARCH",
+    "title": "10 Hands-On AI Agent Projects to Build in 2026 (From Beginner to Multi-Agent Systems)"
+  },
+  "https://outlierkit.com/resources/how-to-get-clients-for-ai-automation-agency": {
+    "firstSeen": "2026-11-29T15:56:04.200Z",
+    "label": "RESEARCH",
+    "title": "How to Get Clients for an AI Automation Agency (2026)"
+  },
+  "https://www.mckinsey.com/industries/technology-media-and-telecommunications/how-we-help-clients/how-kpn-is-building-an-agentic-ai-engine-for-customer-care": {
+    "firstSeen": "2026-11-29T15:56:04.200Z",
+    "label": "RESEARCH",
+    "title": "Agentic AI in customer service: KPN case study"
+  },
+  "https://www.tristatetechnology.com/blog/enterprise-ai-agents-use-cases-2026": {
+    "firstSeen": "2026-11-29T15:56:04.200Z",
+    "label": "RESEARCH",
+    "title": "Enterprise AI Agents in 2026: Use Cases and Business Outcomes"
+  },
+  "https://www.anthropic.com/research/working-with-ai": {
+    "firstSeen": "2026-11-29T15:56:04.200Z",
+    "label": "RESEARCH",
+    "title": "Working with AI"
+  },
+  "https://openai.com/business/customer-stories/richpanel-ai-customer-support": {
+    "firstSeen": "2026-11-29T15:56:04.200Z",
+    "label": "RESEARCH",
+    "title": "Richpanel helps companies automate 50% of support in 30 days"
+  },
+  "https://medium.com/@dewasheesh.rana/we-can-reduce-our-llm-costs-by-70-the-real-architecture-behind-scalable-ai-systems-2026-guide-f43bb95e16af": {
+    "firstSeen": "2026-11-29T15:56:04.200Z",
+    "label": "RESEARCH",
+    "title": "We can Reduce Our LLM Costs by 70% — The Real Architecture Behind Scalable AI Systems (2026 Guide) 💸🚀 | by Dewasheesh Rana"
+  },
+  "https://www.c-sharpcorner.com/article/ai-cost-optimization-strategies-for-production-llm-applications?srsltid=ay6e961-fvq0qsjlqiof4_y6ofc8qke9gmxgo9uc361h1h0dxyyas4vc": {
+    "firstSeen": "2026-11-29T15:56:04.200Z",
+    "label": "RESEARCH",
+    "title": "AI Cost Optimization Strategies for Production LLM Applications"
+  },
+  "https://www.fortunebusinessinsights.com/ai-automation-market-117921": {
+    "firstSeen": "2026-11-29T15:56:04.200Z",
+    "label": "RESEARCH",
+    "title": "AI Automation Market Size, Share, Growth Forecast, 2034"
+  },
+  "https://tekscrum.com/how-ai-automation-are-transforming-small-businesses-in-2026": {
+    "firstSeen": "2026-11-29T15:56:04.200Z",
+    "label": "RESEARCH",
+    "title": "How AI Automation Is Transforming Small Businesses in 2026"
   }
 }
