@@ -3184,5 +3184,21 @@
     "citedSourceUrls": [],
     "score": 8,
     "createdAt": "2026-11-30T20:50:14.074Z"
+  },
+  "2026-12-01:afternoon": {
+    "date": "2026-12-01",
+    "slot": "afternoon",
+    "cycleDay": 26,
+    "theme": "The Math of Waiting",
+    "pillar": "SHOWCASE",
+    "topic": "Retainer model: how we stick with clients long after deployment.",
+    "angle": "Managed AI services and ongoing retainers ensure long-term ROI and system stability after deployment.",
+    "xPost": "Deployment is just the starting line. Our managed AI retainers cover continuous monitoring, retraining, and cost optimization so your autonomous agents improve over time. Book a free consultation #EjenticAI #AIAutomation https://youtu.be/gbXhZMTdnkM",
+    "linkedinPost": "Many companies treat AI deployment as a finish line. In reality, it is just the starting line.\n\nModels drift, APIs update, and customer needs shift. Without ongoing attention, yesterday's custom workflow quietly degrades in performance and accuracy.\n\nThat is why our managed AI services and retainers focus on what happens after launch. David Chen, our Chief Architect, builds resilient systems, but maintaining long-term value requires continuous monitoring, retraining, and cost optimization.\n\nWe stick with our clients long after initial deployment to refine prompts, update knowledge bases, and ensure your autonomous agents continue to deliver measurable results without unexpected overhead.\n\nBook a free consultation.\n\n#EjenticAI #AIAgents #Automation #FutureOfWork",
+    "citedSourceUrls": [
+      "https://youtu.be/gbXhZMTdnkM"
+    ],
+    "score": 7,
+    "createdAt": "2026-12-01T03:45:44.175Z"
   }
 }
