@@ -3216,5 +3216,19 @@
     ],
     "score": 8,
     "createdAt": "2026-12-01T08:29:03.916Z"
+  },
+  "2026-12-02:morning": {
+    "date": "2026-12-02",
+    "slot": "morning",
+    "cycleDay": 27,
+    "theme": "Who This Is For",
+    "pillar": "EDUCATE",
+    "topic": "The businesses we serve best — and the ones we honestly refer elsewhere.",
+    "angle": "Selecting the right AI agent architecture starts with radical honesty about who we serve and who we politely decline.",
+    "xPost": "Who is Ejentic AI actually for? We build autonomous agents and secure RAG vaults for businesses ready for real automation. But we aren't for everyone—if you want hype without clear operational bottlenecks, we'll honestly refer you elsewhere. Trust requires selectivity.",
+    "linkedinPost": "Real authority in AI comes from selectivity, not trying to sell every tool to every business.\n\nAt Ejentic AI, we often get asked who our autonomous agents and custom workflows are actually built for. Trust through honesty means defining our ideal client clearly—and knowing when to politely refer someone elsewhere.\n\nWe serve businesses drowning in repetitive customer queries across multiple languages, companies needing secure internal knowledge bases for sensitive SOPs, and teams looking to automate complex backend pipelines like CRM and Stripe integrations. We build systems that augment your people, not replace them.\n\nWho are we not for? Businesses looking for ungrounded AI hype, companies with zero data hygiene wanting a magic wand, or organizations not ready to invest in proper evaluation and testing before deployment.\n\nChoosing the right framework or workflow matters, but knowing your operational readiness matters more. \n\n#EjenticAI #AIAgents #EthicalAI #BusinessAutomation #FutureOfWork",
+    "citedSourceUrls": [],
+    "score": 9,
+    "createdAt": "2026-12-02T05:24:45.076Z"
   }
 }
