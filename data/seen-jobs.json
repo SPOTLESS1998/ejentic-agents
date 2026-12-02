@@ -77,41 +77,6 @@
     "title": "AI Engineer Data APIs",
     "kind": "reported"
   },
-  "lead:food basics": {
-    "firstSeen": "2026-09-02T11:21:45.982Z",
-    "label": "LEAD",
-    "title": "Food Basics"
-  },
-  "lead:brooks brothers": {
-    "firstSeen": "2026-09-02T11:21:45.982Z",
-    "label": "LEAD",
-    "title": "Brooks Brothers"
-  },
-  "lead:gildan": {
-    "firstSeen": "2026-09-02T11:21:45.982Z",
-    "label": "LEAD",
-    "title": "Gildan"
-  },
-  "lead:streamline search": {
-    "firstSeen": "2026-09-02T11:21:45.982Z",
-    "label": "LEAD",
-    "title": "Streamline Search"
-  },
-  "lead:linsco ltd": {
-    "firstSeen": "2026-09-02T11:21:45.982Z",
-    "label": "LEAD",
-    "title": "Linsco Ltd"
-  },
-  "lead:fronix services": {
-    "firstSeen": "2026-09-02T11:21:45.982Z",
-    "label": "LEAD",
-    "title": "Fronix Services"
-  },
-  "lead:copa airlines": {
-    "firstSeen": "2026-09-02T11:21:45.982Z",
-    "label": "LEAD",
-    "title": "Copa Airlines"
-  },
   "lead:ampol": {
     "firstSeen": "2026-09-03T11:17:31.677Z",
     "label": "LEAD",
@@ -1886,9 +1851,9 @@
     "kind": "screened"
   },
   "lead:elevenlabs": {
-    "firstSeen": "2026-11-18T15:42:20.035Z",
+    "firstSeen": "2026-12-02T02:37:14.492Z",
     "label": "LEAD",
-    "title": "Elevenlabs",
+    "title": "ElevenLabs",
     "kind": "screened"
   },
   "lead:binance": {
@@ -3048,5 +3013,137 @@
     "label": "LEAD",
     "title": "Latent",
     "kind": "reported"
+  },
+  "https://remoteok.com/remote-jobs/remote-principal-ai-architect-oleole-travoom-1138353": {
+    "firstSeen": "2026-12-02T02:37:11.614Z",
+    "label": "JOB",
+    "title": "Principal AI Architect â OleOle",
+    "kind": "screened"
+  },
+  "https://news.ycombinator.com/item?id=50723810": {
+    "firstSeen": "2026-12-02T02:37:11.614Z",
+    "label": "JOB",
+    "title": "Generative AI Engineer – LLM, RAG, Python",
+    "kind": "reported"
+  },
+  "https://news.ycombinator.com/item?id=50723260": {
+    "firstSeen": "2026-12-02T02:37:11.614Z",
+    "label": "JOB",
+    "title": "Founding Engineer, Senior Full-Stack Engineer (AI)",
+    "kind": "screened"
+  },
+  "https://news.ycombinator.com/item?id=50722965": {
+    "firstSeen": "2026-12-02T02:37:11.614Z",
+    "label": "JOB",
+    "title": "Senior AI Product Engineer",
+    "kind": "screened"
+  },
+  "https://news.ycombinator.com/item?id=50722054": {
+    "firstSeen": "2026-12-02T02:37:11.614Z",
+    "label": "JOB",
+    "title": "Senior AI Engineer",
+    "kind": "screened"
+  },
+  "https://news.ycombinator.com/item?id=50718897": {
+    "firstSeen": "2026-12-02T02:37:11.614Z",
+    "label": "JOB",
+    "title": "AI Product Engineer",
+    "kind": "reported"
+  },
+  "https://news.ycombinator.com/item?id=50717876": {
+    "firstSeen": "2026-12-02T02:37:11.614Z",
+    "label": "JOB",
+    "title": "Senior Applied Scientist",
+    "kind": "screened"
+  },
+  "https://news.ycombinator.com/item?id=50717457": {
+    "firstSeen": "2026-12-02T02:37:11.614Z",
+    "label": "JOB",
+    "title": "Senior AI Engineer (Full Time)",
+    "kind": "screened"
+  },
+  "https://news.ycombinator.com/item?id=50717119": {
+    "firstSeen": "2026-12-02T02:37:11.614Z",
+    "label": "JOB",
+    "title": "AI Engineer",
+    "kind": "reported"
+  },
+  "https://news.ycombinator.com/item?id=50717006": {
+    "firstSeen": "2026-12-02T02:37:11.614Z",
+    "label": "JOB",
+    "title": "Senior Forward Deployed AI Architect (Claude, AWS)",
+    "kind": "screened"
+  },
+  "https://news.ycombinator.com/item?id=50716976": {
+    "firstSeen": "2026-12-02T02:37:11.614Z",
+    "label": "JOB",
+    "title": "Automation Engineer",
+    "kind": "screened"
+  },
+  "lead:microcom": {
+    "firstSeen": "2026-12-02T02:37:14.492Z",
+    "label": "LEAD",
+    "title": "Microcom",
+    "kind": "screened"
+  },
+  "lead:ml6": {
+    "firstSeen": "2026-12-02T02:37:14.492Z",
+    "label": "LEAD",
+    "title": "ML6",
+    "kind": "screened"
+  },
+  "lead:qspark": {
+    "firstSeen": "2026-12-02T02:37:14.492Z",
+    "label": "LEAD",
+    "title": "qSpark",
+    "kind": "screened"
+  },
+  "lead:newtyn management": {
+    "firstSeen": "2026-12-02T02:37:14.492Z",
+    "label": "LEAD",
+    "title": "Newtyn Management",
+    "kind": "screened"
+  },
+  "lead:mastra yc'25": {
+    "firstSeen": "2026-12-02T02:37:14.492Z",
+    "label": "LEAD",
+    "title": "Mastra YC'25",
+    "kind": "screened"
+  },
+  "lead:furnace direct": {
+    "firstSeen": "2026-12-02T02:37:14.492Z",
+    "label": "LEAD",
+    "title": "Furnace Direct",
+    "kind": "screened"
+  },
+  "lead:model n": {
+    "firstSeen": "2026-12-02T02:37:14.492Z",
+    "label": "LEAD",
+    "title": "Model N",
+    "kind": "reported"
+  },
+  "lead:eleos health": {
+    "firstSeen": "2026-12-02T02:37:14.492Z",
+    "label": "LEAD",
+    "title": "Eleos Health",
+    "kind": "screened"
+  },
+  "lead:mural": {
+    "firstSeen": "2026-12-02T02:37:14.492Z",
+    "label": "LEAD",
+    "title": "Mural",
+    "kind": "reported"
+  },
+  "lead:babylist": {
+    "firstSeen": "2026-12-02T02:37:14.492Z",
+    "label": "LEAD",
+    "title": "Babylist",
+    "kind": "reported"
+  },
+  "lead:quest analytics": {
+    "firstSeen": "2026-12-02T02:37:14.492Z",
+    "label": "LEAD",
+    "title": "Quest Analytics",
+    "kind": "screened"
   }
 }
