@@ -320,3 +320,4 @@
 {"agent":"job","found":38,"screened":23,"reported":6,"degraded":false,"aborted":[],"ts":"2026-12-02T02:37:16.097Z"}
 {"agent":"scholarship","found":48,"screened":16,"reported":5,"degraded":false,"aborted":[],"ts":"2026-12-02T03:23:38.615Z"}
 {"agent":"research","found":30,"screened":16,"reported":4,"degraded":false,"aborted":[],"ts":"2026-12-02T03:47:04.747Z"}
+{"agent":"hackathon","found":29,"screened":4,"reported":1,"degraded":false,"aborted":[],"ts":"2026-12-02T04:34:22.233Z"}
