@@ -3244,5 +3244,21 @@
     "citedSourceUrls": [],
     "score": 8,
     "createdAt": "2026-12-02T11:44:14.591Z"
+  },
+  "2026-12-02:evening": {
+    "date": "2026-12-02",
+    "slot": "evening",
+    "cycleDay": 27,
+    "theme": "Who This Is For",
+    "pillar": "INSPIRE",
+    "topic": "Direct CTA: Book the free consultation — bring one process, leave with a plan.",
+    "angle": "Connecting the 2026 global shift toward AI automation with our Wakanda-inspired vision of sovereign, human-centric systems built right here in Africa.",
+    "xPost": "True innovation isn't copied from Silicon Valley; it's built with purpose. We are shaping a Wakanda-inspired, sovereign AI future rooted in human potential. Bring one process, leave with a plan. Book a free consultation: [Link] #EjenticAI #EthicalAI",
+    "linkedinPost": "As businesses adopt AI to scale, the real question isn't just speed—it is sovereignty. How do we build technology that reflects our values, protects our data, and honors our people?\n\nAt Ejentic AI, our vision is inspired by a Wakanda-like future where Africa leads the global AI landscape. We do not simply copy existing models; we create ethical, human-centric systems designed to elevate our communities and amplify our strengths.\n\nTechnology should never replace the human spirit. Whether you are securing internal workflows or building autonomous agents, true progress feels effortless and serves our collective potential.\n\nReady to see what sovereign, human-centric AI can do for your organization? Book your free consultation—bring one process, leave with a plan.\n\n#EjenticAI #EthicalAI #AfricanTech #FutureOfWork #AIAgents",
+    "citedSourceUrls": [
+      "https://engineershut.com/blog/how-ai-is-transforming-modern-business-in-2026"
+    ],
+    "score": 9,
+    "createdAt": "2026-12-02T15:01:59.985Z"
   }
 }
