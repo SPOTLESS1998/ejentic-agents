@@ -3274,5 +3274,22 @@
     "citedSourceUrls": [],
     "score": 8,
     "createdAt": "2026-12-03T09:49:56.220Z"
+  },
+  "2026-12-03:afternoon": {
+    "date": "2026-12-03",
+    "slot": "afternoon",
+    "cycleDay": 28,
+    "theme": "Weekly Recap — The Partnership Week",
+    "pillar": "SHOWCASE",
+    "topic": "What an Ejentic partnership actually looks like: phases, check-ins, results.",
+    "angle": "Connecting structured enterprise AI deployment models to reliable production architectures like optimized RAG and cost-controlled agent loops.",
+    "xPost": "Building enterprise AI isn't just about deploying a model—it's about architecture. Here is what an Ejentic partnership looks like from scoping to production. #EjenticAI #AIAgents",
+    "linkedinPost": "Enterprise AI adoption fails when treated as a one-off prototype. In production, unmonitored agent loops and bloated RAG contexts drive up costs and latency.\n\nAt Ejentic AI, our partnership model focuses on engineering resilience from day one. We establish clear phases: mapping your workflows, implementing rigorous data hygiene, building air-gapped knowledge vaults, and setting strict token budgets and fallback mechanisms.\n\nIt is about designing systems that augment your team securely and predictably. \n\nBook a free consultation\n\n#EjenticAI #AIAgents #RAG #AIAutomation #FutureOfWork",
+    "citedSourceUrls": [
+      "https://unicoconnect.com/blogs/ai-agent-use-cases",
+      "https://dev.to/adamo_software/how-to-reduce-llm-costs-in-production-07-techniques-you-need-to-know-2gde"
+    ],
+    "score": 8,
+    "createdAt": "2026-12-03T15:47:38.483Z"
   }
 }
