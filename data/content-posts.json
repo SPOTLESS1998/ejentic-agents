@@ -3291,5 +3291,21 @@
     ],
     "score": 8,
     "createdAt": "2026-12-03T15:47:38.483Z"
+  },
+  "2026-12-03:evening": {
+    "date": "2026-12-03",
+    "slot": "evening",
+    "cycleDay": 28,
+    "theme": "Weekly Recap — The Partnership Week",
+    "pillar": "INSPIRE",
+    "topic": "Direct CTA: The last push of partnership week — book your slot.",
+    "angle": "Using insights on 2026 business automation to anchor our vision of human-centric AI partnerships and invite leaders to book a consultation.",
+    "xPost": "We believe Africa can lead the world in ethical AI that augments our people. Partnership week is closing. Book your consultation: https://youtu.be/gbXhZMTdnkM #EjenticAI #AIAgents",
+    "linkedinPost": "As we close out Partnership Week, we are reflecting on what it truly means to build AI that serves our communities. Across businesses, the shift toward intelligent automation isn't about replacing people—it is about removing repetitive tasks so teams can focus on what matters most.\n\nAt Ejentic AI, our vision is rooted right here in Nigeria, building ethical, human-centric systems that speak our languages, respect our data privacy, and augment our people. We believe the future of work is collaborative, secure, and built with local context at the core.\n\nThank you to everyone who joined us this week to explore how autonomous agents and secure internal vaults can transform modern operations. This is just the beginning of the journey.\n\nThe last push of partnership week is here. Book a free consultation to explore how we can build together.\n\n#EjenticAI #AIAgents #Automation #BuildWithAI #NigeriaTech",
+    "citedSourceUrls": [
+      "https://youtu.be/gbXhZMTdnkM"
+    ],
+    "score": 8,
+    "createdAt": "2026-12-03T19:27:45.722Z"
   }
 }
