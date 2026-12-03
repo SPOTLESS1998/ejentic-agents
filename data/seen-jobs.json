@@ -77,71 +77,6 @@
     "title": "AI Engineer Data APIs",
     "kind": "reported"
   },
-  "lead:ampol": {
-    "firstSeen": "2026-09-03T11:17:31.677Z",
-    "label": "LEAD",
-    "title": "Ampol"
-  },
-  "lead:sigma": {
-    "firstSeen": "2026-09-03T11:17:31.677Z",
-    "label": "LEAD",
-    "title": "Sigma"
-  },
-  "lead:go auto": {
-    "firstSeen": "2026-09-03T11:17:31.677Z",
-    "label": "LEAD",
-    "title": "Go Auto"
-  },
-  "lead:clutch": {
-    "firstSeen": "2026-09-03T11:17:31.677Z",
-    "label": "LEAD",
-    "title": "Clutch"
-  },
-  "lead:pvh group inc": {
-    "firstSeen": "2026-09-03T11:17:31.677Z",
-    "label": "LEAD",
-    "title": "PVH Group Inc"
-  },
-  "lead:city of york council": {
-    "firstSeen": "2026-09-03T11:17:31.677Z",
-    "label": "LEAD",
-    "title": "City of York Council"
-  },
-  "lead:buffalo wild wings - fralich, inc.": {
-    "firstSeen": "2026-09-03T11:17:31.677Z",
-    "label": "LEAD",
-    "title": "Buffalo Wild Wings - Fralich, Inc."
-  },
-  "lead:halfords": {
-    "firstSeen": "2026-09-03T11:17:31.677Z",
-    "label": "LEAD",
-    "title": "Halfords"
-  },
-  "lead:st. regis hotels &amp; resorts": {
-    "firstSeen": "2026-09-03T11:17:31.677Z",
-    "label": "LEAD",
-    "title": "St. Regis Hotels &amp; Resorts"
-  },
-  "lead:marriott international": {
-    "firstSeen": "2026-09-03T11:17:31.677Z",
-    "label": "LEAD",
-    "title": "Marriott International"
-  },
-  "lead:delta hotels by marriott edinburgh": {
-    "firstSeen": "2026-09-03T11:17:31.677Z",
-    "label": "LEAD",
-    "title": "Delta Hotels by Marriott Edinburgh"
-  },
-  "lead:the russell inn hotel &amp; conference centre": {
-    "firstSeen": "2026-09-03T11:17:31.677Z",
-    "label": "LEAD",
-    "title": "The Russell Inn Hotel &amp; Conference Centre"
-  },
-  "lead:canada post / postes canada": {
-    "firstSeen": "2026-09-03T11:17:31.677Z",
-    "label": "LEAD",
-    "title": "Canada Post / Postes Canada"
-  },
   "https://www.themuse.com/jobs/crowdstrike/threat-analyst-machine-learning-operations-detection-efficacy-remote-77168d": {
     "firstSeen": "2026-09-04T11:23:17.160Z",
     "label": "JOB",
@@ -3144,6 +3079,168 @@
     "firstSeen": "2026-12-02T02:37:14.492Z",
     "label": "LEAD",
     "title": "Quest Analytics",
+    "kind": "screened"
+  },
+  "https://remoteok.com/remote-jobs/remote-senior-applied-ai-specialist-launchdarkly-1138431": {
+    "firstSeen": "2026-12-03T07:26:58.988Z",
+    "label": "JOB",
+    "title": "Senior Applied AI Specialist",
+    "kind": "screened"
+  },
+  "https://remoteok.com/remote-jobs/remote-staff-data-scientist-core-revenue-retention-highlevel-1138381": {
+    "firstSeen": "2026-12-03T07:26:58.988Z",
+    "label": "JOB",
+    "title": "Staff Data Scientist - Core Revenue Retention",
+    "kind": "screened"
+  },
+  "https://news.ycombinator.com/item?id=50740610": {
+    "firstSeen": "2026-12-03T07:26:58.988Z",
+    "label": "JOB",
+    "title": "Staff / Senior Staff Software Engineer, AI Systems",
+    "kind": "screened"
+  },
+  "https://news.ycombinator.com/item?id=50740373": {
+    "firstSeen": "2026-12-03T07:26:58.988Z",
+    "label": "JOB",
+    "title": "AI Engineer (Forward Deployed)",
+    "kind": "screened"
+  },
+  "https://news.ycombinator.com/item?id=50740289": {
+    "firstSeen": "2026-12-03T07:26:58.988Z",
+    "label": "JOB",
+    "title": "Full Stack, AI/ML, Member of Technical Staff, Forward Deployed Engineer, Robotics",
+    "kind": "screened"
+  },
+  "https://news.ycombinator.com/item?id=50739384": {
+    "firstSeen": "2026-12-03T07:26:58.988Z",
+    "label": "JOB",
+    "title": "Senior & Junior Developer (AI + Physical Manufacturing)",
+    "kind": "screened"
+  },
+  "https://news.ycombinator.com/item?id=50738834": {
+    "firstSeen": "2026-12-03T07:26:58.988Z",
+    "label": "JOB",
+    "title": "https://artificialanalysis.ai",
+    "kind": "screened"
+  },
+  "https://news.ycombinator.com/item?id=50737649": {
+    "firstSeen": "2026-12-03T07:26:58.988Z",
+    "label": "JOB",
+    "title": "AI/ML Developer",
+    "kind": "reported"
+  },
+  "https://news.ycombinator.com/item?id=50737644": {
+    "firstSeen": "2026-12-03T07:26:58.988Z",
+    "label": "JOB",
+    "title": "AI Engineer",
+    "kind": "screened"
+  },
+  "https://news.ycombinator.com/item?id=50737585": {
+    "firstSeen": "2026-12-03T07:26:58.988Z",
+    "label": "JOB",
+    "title": "Senior Software Developer + Principal Developer, Agentic Platform",
+    "kind": "screened"
+  },
+  "https://news.ycombinator.com/item?id=50734973": {
+    "firstSeen": "2026-12-03T07:26:58.988Z",
+    "label": "JOB",
+    "title": "Founding Software Engineer, Research Engineer",
+    "kind": "screened"
+  },
+  "https://news.ycombinator.com/item?id=50727185": {
+    "firstSeen": "2026-12-03T07:26:58.988Z",
+    "label": "JOB",
+    "title": "Senior AI Engineer",
+    "kind": "screened"
+  },
+  "https://news.ycombinator.com/item?id=50726196": {
+    "firstSeen": "2026-12-03T07:26:58.988Z",
+    "label": "JOB",
+    "title": "Intermediate Software Developer, Business Ops Automation",
+    "kind": "screened"
+  },
+  "https://news.ycombinator.com/item?id=50725019": {
+    "firstSeen": "2026-12-03T07:26:58.988Z",
+    "label": "JOB",
+    "title": "AI-native phone OS",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/152219-research-staff-voice-ai-foundations": {
+    "firstSeen": "2026-12-03T07:26:58.988Z",
+    "label": "JOB",
+    "title": "Research Staff, Voice AI Foundations",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/147985-ai-product-manager": {
+    "firstSeen": "2026-12-03T07:26:58.988Z",
+    "label": "JOB",
+    "title": "AI Product Manager",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/165493-senior-data-engineer-11": {
+    "firstSeen": "2026-12-03T07:26:58.988Z",
+    "label": "JOB",
+    "title": "Senior Data Engineer",
+    "kind": "screened"
+  },
+  "lead:urrly": {
+    "firstSeen": "2026-12-03T07:27:01.000Z",
+    "label": "LEAD",
+    "title": "Urrly",
+    "kind": "screened"
+  },
+  "lead:warner music group": {
+    "firstSeen": "2026-12-03T07:27:01.000Z",
+    "label": "LEAD",
+    "title": "Warner Music Group",
+    "kind": "screened"
+  },
+  "lead:via agentic": {
+    "firstSeen": "2026-12-03T07:27:01.000Z",
+    "label": "LEAD",
+    "title": "Via Agentic",
+    "kind": "screened"
+  },
+  "lead:nx1 capital": {
+    "firstSeen": "2026-12-03T07:27:01.000Z",
+    "label": "LEAD",
+    "title": "NX1 Capital",
+    "kind": "screened"
+  },
+  "lead:virtusan": {
+    "firstSeen": "2026-12-03T07:27:01.000Z",
+    "label": "LEAD",
+    "title": "Virtusan",
+    "kind": "screened"
+  },
+  "lead:pulse": {
+    "firstSeen": "2026-12-03T07:27:01.000Z",
+    "label": "LEAD",
+    "title": "Pulse",
+    "kind": "reported"
+  },
+  "lead:kong inc.": {
+    "firstSeen": "2026-12-03T07:27:01.000Z",
+    "label": "LEAD",
+    "title": "Kong Inc.",
+    "kind": "screened"
+  },
+  "lead:fieldguide": {
+    "firstSeen": "2026-12-03T07:27:01.000Z",
+    "label": "LEAD",
+    "title": "Fieldguide",
+    "kind": "screened"
+  },
+  "lead:flourish": {
+    "firstSeen": "2026-12-03T07:27:01.000Z",
+    "label": "LEAD",
+    "title": "Flourish",
+    "kind": "reported"
+  },
+  "lead:branch": {
+    "firstSeen": "2026-12-03T07:27:01.000Z",
+    "label": "LEAD",
+    "title": "Branch",
     "kind": "screened"
   }
 }
