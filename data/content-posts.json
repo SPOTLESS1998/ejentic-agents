@@ -3260,5 +3260,19 @@
     ],
     "score": 9,
     "createdAt": "2026-12-02T15:01:59.985Z"
+  },
+  "2026-12-03:morning": {
+    "date": "2026-12-03",
+    "slot": "morning",
+    "cycleDay": 28,
+    "theme": "Weekly Recap — The Partnership Week",
+    "pillar": "EDUCATE",
+    "topic": "Recap: seven days of straight talk about ROI, objections, and readiness.",
+    "angle": "Recapping a week of straight talk on ROI, objections, and readiness, emphasizing partnership over pitch when building AI systems.",
+    "xPost": "Is your business actually ready for AI agents, or are you just chasing frameworks? A quick recap of our week breaking down real ROI, overcoming objections, and why genuine partnership beats a flashy pitch every time. #EjenticAI #AIAgents",
+    "linkedinPost": "Can we talk honestly about what it takes to bring AI into a business?\n\nOver the past seven days, we have looked past the software hype to focus on the things that actually matter: realistic ROI, how to handle valid objections, and assessing true readiness before writing a single line of code.\n\nThe market does not need another complex framework or a rushed pitch. It needs clear answers on how autonomous agents fit into existing workflows, secure private data in an Air-Gapped RAG Vault, and respect local contexts without replacing human oversight.\n\nAt Ejentic AI, our approach has always been rooted in partnership over pitching. When you build systems designed to augment your team rather than disrupt them, the technology finally starts to make sense.\n\nWhat is the biggest hesitation holding your team back from exploring AI integration right now?\n\n#EjenticAI #AIAgents #Automation #EthicalAI #FutureOfWork",
+    "citedSourceUrls": [],
+    "score": 8,
+    "createdAt": "2026-12-03T09:49:56.220Z"
   }
 }
