@@ -77,46 +77,6 @@
     "title": "AI Engineer Data APIs",
     "kind": "reported"
   },
-  "https://www.themuse.com/jobs/crowdstrike/threat-analyst-machine-learning-operations-detection-efficacy-remote-77168d": {
-    "firstSeen": "2026-09-04T11:23:17.160Z",
-    "label": "JOB",
-    "title": "Threat Analyst, Machine Learning Operations & Detection Efficacy (Remote)"
-  },
-  "lead:hacksaw gaming": {
-    "firstSeen": "2026-09-04T11:23:18.565Z",
-    "label": "LEAD",
-    "title": "Hacksaw Gaming"
-  },
-  "lead:scottish police authority": {
-    "firstSeen": "2026-09-04T11:23:18.565Z",
-    "label": "LEAD",
-    "title": "Scottish Police Authority"
-  },
-  "lead:emplyfy": {
-    "firstSeen": "2026-09-04T11:23:18.565Z",
-    "label": "LEAD",
-    "title": "Emplyfy"
-  },
-  "lead:orderyoyo": {
-    "firstSeen": "2026-09-04T11:23:18.565Z",
-    "label": "LEAD",
-    "title": "OrderYOYO"
-  },
-  "lead:warehance": {
-    "firstSeen": "2026-09-05T10:37:31.711Z",
-    "label": "LEAD",
-    "title": "Warehance"
-  },
-  "lead:hugo boss": {
-    "firstSeen": "2026-09-05T10:37:31.711Z",
-    "label": "LEAD",
-    "title": "HUGO BOSS"
-  },
-  "lead:u.p.pro": {
-    "firstSeen": "2026-09-05T10:37:31.711Z",
-    "label": "LEAD",
-    "title": "U.P.PRO"
-  },
   "https://remoteok.com/remote-jobs/remote-ai-response-analyst-imerit-technology-1137309": {
     "firstSeen": "2026-09-29T12:56:44.365Z",
     "label": "JOB",
@@ -1510,13 +1470,13 @@
     "kind": "reported"
   },
   "https://jobicy.com/jobs/158822-lead-engineer-ai-agent-voice-experience": {
-    "firstSeen": "2026-11-04T14:36:08.573Z",
+    "firstSeen": "2026-12-04T14:54:00.009Z",
     "label": "JOB",
     "title": "Lead Engineer - AI Agent Voice Experience",
     "kind": "screened"
   },
   "https://jobicy.com/jobs/158817-application-security-engineer-generative-ai": {
-    "firstSeen": "2026-11-04T14:36:08.573Z",
+    "firstSeen": "2026-12-04T14:54:00.009Z",
     "label": "JOB",
     "title": "Application Security Engineer, Generative AI",
     "kind": "screened"
@@ -1672,7 +1632,7 @@
     "kind": "screened"
   },
   "lead:spotify": {
-    "firstSeen": "2026-11-06T14:18:55.512Z",
+    "firstSeen": "2026-12-04T14:54:14.399Z",
     "label": "LEAD",
     "title": "Spotify",
     "kind": "screened"
@@ -3242,5 +3202,125 @@
     "label": "LEAD",
     "title": "Branch",
     "kind": "screened"
+  },
+  "https://remoteok.com/remote-jobs/remote-applied-scientist-one-1138515": {
+    "firstSeen": "2026-12-04T14:54:00.009Z",
+    "label": "JOB",
+    "title": "Applied Scientist",
+    "kind": "screened"
+  },
+  "https://remoteok.com/remote-jobs/remote-ai-marketer-sermo-1138497": {
+    "firstSeen": "2026-12-04T14:54:00.009Z",
+    "label": "JOB",
+    "title": "AI Marketer",
+    "kind": "reported"
+  },
+  "https://remoteok.com/remote-jobs/remote-senior-ai-engineer-grafana-ai-ml-germany-remote-grafana-labs-1138496": {
+    "firstSeen": "2026-12-04T14:54:00.009Z",
+    "label": "JOB",
+    "title": "Senior AI Engineer - Grafana AI/ML | Germany | Remote",
+    "kind": "screened"
+  },
+  "https://remoteok.com/remote-jobs/remote-senior-machine-learning-engineer-personalization-spotify-1138452": {
+    "firstSeen": "2026-12-04T14:54:00.009Z",
+    "label": "JOB",
+    "title": "Senior Machine Learning Engineer, Personalization",
+    "kind": "screened"
+  },
+  "https://remoteok.com/remote-jobs/remote-version2-ai-business-development-representative-givzey-1138443": {
+    "firstSeen": "2026-12-04T14:54:00.009Z",
+    "label": "JOB",
+    "title": "Version2.ai Business Development Representative",
+    "kind": "screened"
+  },
+  "https://news.ycombinator.com/item?id=50748941": {
+    "firstSeen": "2026-12-04T14:54:00.009Z",
+    "label": "JOB",
+    "title": "Independent Sales Rep, AI Voice Calling Software (Commission Only)",
+    "kind": "screened"
+  },
+  "https://news.ycombinator.com/item?id=50744801": {
+    "firstSeen": "2026-12-04T14:54:00.009Z",
+    "label": "JOB",
+    "title": "AI engineers (senior/staff)",
+    "kind": "screened"
+  },
+  "https://news.ycombinator.com/item?id=50744204": {
+    "firstSeen": "2026-12-04T14:54:00.009Z",
+    "label": "JOB",
+    "title": "Forward Deployed Web Scraping Engineer",
+    "kind": "reported"
+  },
+  "https://news.ycombinator.com/item?id=50742258": {
+    "firstSeen": "2026-12-04T14:54:00.009Z",
+    "label": "JOB",
+    "title": "AI Engineer / Founding Engineer",
+    "kind": "reported"
+  },
+  "https://jobicy.com/jobs/166945-ai-infra-engineer": {
+    "firstSeen": "2026-12-04T14:54:00.009Z",
+    "label": "JOB",
+    "title": "AI Infra Engineer",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/166923-software-engineer-quality-automation-2": {
+    "firstSeen": "2026-12-04T14:54:00.009Z",
+    "label": "JOB",
+    "title": "Software Engineer, Quality & Automation",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/166922-ai-content-creator": {
+    "firstSeen": "2026-12-04T14:54:00.009Z",
+    "label": "JOB",
+    "title": "AI Content Creator",
+    "kind": "screened"
+  },
+  "lead:grafana labs": {
+    "firstSeen": "2026-12-04T14:54:14.399Z",
+    "label": "LEAD",
+    "title": "Grafana Labs",
+    "kind": "screened"
+  },
+  "lead:cribl": {
+    "firstSeen": "2026-12-04T14:54:14.399Z",
+    "label": "LEAD",
+    "title": "Cribl",
+    "kind": "screened"
+  },
+  "lead:pantheon systems, inc": {
+    "firstSeen": "2026-12-04T14:54:14.399Z",
+    "label": "LEAD",
+    "title": "Pantheon Systems, Inc",
+    "kind": "screened"
+  },
+  "lead:givzey": {
+    "firstSeen": "2026-12-04T14:54:14.399Z",
+    "label": "LEAD",
+    "title": "Givzey",
+    "kind": "reported"
+  },
+  "lead:agoda": {
+    "firstSeen": "2026-12-04T14:54:14.399Z",
+    "label": "LEAD",
+    "title": "Agoda",
+    "kind": "screened"
+  },
+  "lead:staysup": {
+    "firstSeen": "2026-12-04T14:54:14.399Z",
+    "label": "LEAD",
+    "title": "StaysUp",
+    "kind": "screened"
+  },
+  "lead:zone &#038; co": {
+    "firstSeen": "2026-12-04T14:54:14.399Z",
+    "label": "LEAD",
+    "title": "Zone &#038; Co",
+    "kind": "reported"
+  },
+  "lead:defense unicorns": {
+    "firstSeen": "2026-12-04T14:54:14.399Z",
+    "label": "LEAD",
+    "title": "Defense Unicorns",
+    "kind": "reported"
   }
 }
