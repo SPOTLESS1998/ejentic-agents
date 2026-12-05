@@ -3367,5 +3367,22 @@
     "citedSourceUrls": [],
     "score": 8,
     "createdAt": "2026-12-05T16:49:35.181Z"
+  },
+  "2026-12-05:afternoon": {
+    "date": "2026-12-05",
+    "slot": "afternoon",
+    "cycleDay": 30,
+    "theme": "The Grand Finale",
+    "pillar": "SHOWCASE",
+    "topic": "The ultimate pitch for the Ejentic Academy — train your team on real AI systems.",
+    "angle": "Upskilling through Ejentic Academy bridges the gap between AI fear and fluency, turning enterprise RAG, automation, and multilingual agents into everyday operational ROI.",
+    "xPost": "Up to 86% of customer interactions can be handled autonomously, but technology alone isn't enough. Bridge the gap between fear and fluency with Ejentic Academy. Train your team on real AI systems today. Book a free consultation https://youtu.be/gbXhZMTdnkM",
+    "linkedinPost": "Implementing advanced AI agents and automated workflows is only half the battle. While platforms can handle up to 86% of routine interactions autonomously, the real differentiator isn't just the software—it's whether your team knows how to build, govern, and trust it.\n\nThat is why we built the Ejentic Academy. Upskilling is the vital bridge between fear and fluency. Instead of leaving staff to guess how systems operate, our program trains your internal teams on real AI systems, from secure RAG vaults to multilingual customer service agents.\n\nTechnology should augment our people, not replace them. When your team understands the architecture, data hygiene, and fallbacks behind autonomous workflows, AI stops being a black box and starts driving measurable operational efficiency.\n\nReady to equip your team with the skills to lead? Book a free consultation\n\n#EjenticAI #AIAgents #Automation #BuildWithAI #EthicalAI",
+    "citedSourceUrls": [
+      "https://www.agentstack.build/blog/ai-in-customer-service",
+      "https://youtu.be/gbXhZMTdnkM"
+    ],
+    "score": 8,
+    "createdAt": "2026-12-05T21:15:04.074Z"
   }
 }
