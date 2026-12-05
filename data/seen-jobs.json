@@ -2028,7 +2028,7 @@
     "kind": "screened"
   },
   "lead:shyftoff": {
-    "firstSeen": "2026-11-24T17:48:45.231Z",
+    "firstSeen": "2026-12-05T15:40:09.634Z",
     "label": "LEAD",
     "title": "ShyftOff",
     "kind": "screened"
@@ -2154,7 +2154,7 @@
     "kind": "screened"
   },
   "https://remotive.com/remote-jobs/data/senior-data-engineer-2091137": {
-    "firstSeen": "2026-11-24T17:48:44.236Z",
+    "firstSeen": "2026-12-05T15:40:05.915Z",
     "label": "JOB",
     "title": "Senior Data Engineer",
     "kind": "screened"
@@ -3321,6 +3321,66 @@
     "firstSeen": "2026-12-04T14:54:14.399Z",
     "label": "LEAD",
     "title": "Defense Unicorns",
+    "kind": "reported"
+  },
+  "https://remoteok.com/remote-jobs/remote-senior-data-scientist-platform-coinbase-1138547": {
+    "firstSeen": "2026-12-05T15:40:05.915Z",
+    "label": "JOB",
+    "title": "Senior Data Scientist, Platform",
+    "kind": "screened"
+  },
+  "https://news.ycombinator.com/item?id=50769237": {
+    "firstSeen": "2026-12-05T15:40:05.915Z",
+    "label": "JOB",
+    "title": "Software Engineer (AI / Automation)",
+    "kind": "screened"
+  },
+  "https://news.ycombinator.com/item?id=50763415": {
+    "firstSeen": "2026-12-05T15:40:05.915Z",
+    "label": "JOB",
+    "title": "VPE, Manager - AI Agents,Sr/Staff Software Engineers, Data Scientist, FDE, PM",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/167492-research-engineer-distributed-training": {
+    "firstSeen": "2026-12-05T15:40:05.915Z",
+    "label": "JOB",
+    "title": "Research Engineer - Distributed Training",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/158877-senior-forward-deployed-engineer-full-stack": {
+    "firstSeen": "2026-12-05T15:40:05.915Z",
+    "label": "JOB",
+    "title": "Senior Forward Deployed Engineer (Full-Stack)",
+    "kind": "screened"
+  },
+  "lead:oscilar": {
+    "firstSeen": "2026-12-05T15:40:09.634Z",
+    "label": "LEAD",
+    "title": "Oscilar",
+    "kind": "reported"
+  },
+  "lead:rubrik job board": {
+    "firstSeen": "2026-12-05T15:40:09.634Z",
+    "label": "LEAD",
+    "title": "Rubrik Job Board",
+    "kind": "screened"
+  },
+  "lead:foodsmart": {
+    "firstSeen": "2026-12-05T15:40:09.634Z",
+    "label": "LEAD",
+    "title": "Foodsmart",
+    "kind": "reported"
+  },
+  "lead:pathai": {
+    "firstSeen": "2026-12-05T15:40:09.634Z",
+    "label": "LEAD",
+    "title": "PathAI",
+    "kind": "screened"
+  },
+  "lead:zocks": {
+    "firstSeen": "2026-12-05T15:40:09.634Z",
+    "label": "LEAD",
+    "title": "Zocks",
     "kind": "reported"
   }
 }
