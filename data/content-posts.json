@@ -3384,5 +3384,21 @@
     ],
     "score": 8,
     "createdAt": "2026-12-05T21:15:04.074Z"
+  },
+  "2026-12-06:afternoon": {
+    "date": "2026-12-06",
+    "slot": "afternoon",
+    "cycleDay": 1,
+    "theme": "The Grand Introduction",
+    "pillar": "SHOWCASE",
+    "topic": "The AI Transformation Journey — our 5-phase approach: Assessment, Pilot, Deployment, Training, Optimization.",
+    "angle": "Using 2026 data showing 88% of contact centers adopt AI but only 25% operationalize it, we pitch Ejentic AI's disciplined 5-phase delivery model to bridge the gap and capture real ROI.",
+    "xPost": "88% of contact centers use AI, but only 25% have fully operationalized it. Our 5-phase approach—Assessment, Pilot, Deployment, Training, & Optimization—turns tools into real workflow ROI. Book a free consultation",
+    "linkedinPost": "Industry data shows that while 88% of contact centers use some form of AI, only about a quarter have fully operationalized it into daily workflows. The gap between deploying a standalone tool and redesigning a workflow around it is where unrealized ROI sits.\n\nAt Ejentic AI, we bridge that gap through a disciplined 5-phase AI Transformation Journey:\n\n1. Assessment: Evaluating readiness and mapping high-impact workflows.\n2. Pilot: Building targeted proofs of concept with real data.\n3. Deployment: Integrating secure multilingual agents, RAG vaults, or lead-generation systems.\n4. Training: Equipping your team to work alongside autonomous systems.\n5. Optimization: Continuous monitoring, bias checks, and long-term refinement.\n\nWhether you need autonomous multilingual customer service agents in English, Nigerian Pidgin, Hausa, Yoruba, or Igbo, or an air-gapped RAG vault, we build resilient systems designed to augment your people.\n\nBook a free consultation\n\n#EjenticAI #AIAgents #Automation #FutureOfWork #AIAutomation",
+    "citedSourceUrls": [
+      "https://www.scribd.com/document/1061344859/ai-in-customer-service-2026-report"
+    ],
+    "score": 8,
+    "createdAt": "2026-12-06T21:13:16.278Z"
   }
 }
