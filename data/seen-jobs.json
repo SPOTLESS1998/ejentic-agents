@@ -618,7 +618,7 @@
     "kind": "screened"
   },
   "lead:cresta": {
-    "firstSeen": "2026-11-09T16:24:35.794Z",
+    "firstSeen": "2026-12-06T15:42:10.353Z",
     "label": "LEAD",
     "title": "Cresta",
     "kind": "screened"
@@ -3382,5 +3382,101 @@
     "label": "LEAD",
     "title": "Zocks",
     "kind": "reported"
+  },
+  "https://remoteok.com/remote-jobs/remote-qa-lead-ai-quality-engineering-urrly-1138629": {
+    "firstSeen": "2026-12-06T15:42:06.146Z",
+    "label": "JOB",
+    "title": "QA Lead, AI Quality Engineering",
+    "kind": "screened"
+  },
+  "https://remoteok.com/remote-jobs/remote-forward-deployed-engineer-brisbane-assignar-1138623": {
+    "firstSeen": "2026-12-06T15:42:06.146Z",
+    "label": "JOB",
+    "title": "Forward Deployed Engineer (Brisbane)",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/167751-senior-machine-learning-engineer-4": {
+    "firstSeen": "2026-12-06T15:42:06.146Z",
+    "label": "JOB",
+    "title": "Senior Machine Learning Engineer",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/167736-marketing-engineer-ai-agents": {
+    "firstSeen": "2026-12-06T15:42:06.146Z",
+    "label": "JOB",
+    "title": "Marketing Engineer (AI Agents)",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/167732-applied-data-scientist": {
+    "firstSeen": "2026-12-06T15:42:06.146Z",
+    "label": "JOB",
+    "title": "Applied Data Scientist",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/167679-research-engineer-clinical-simulation-agent-evals": {
+    "firstSeen": "2026-12-06T15:42:06.146Z",
+    "label": "JOB",
+    "title": "Research Engineer: Clinical Simulation & Agent Evals",
+    "kind": "reported"
+  },
+  "https://jobicy.com/jobs/167674-ai-platform-engineer-2": {
+    "firstSeen": "2026-12-06T15:42:06.146Z",
+    "label": "JOB",
+    "title": "AI Platform Engineer",
+    "kind": "screened"
+  },
+  "lead:how to manage a small law firm": {
+    "firstSeen": "2026-12-06T15:42:10.353Z",
+    "label": "LEAD",
+    "title": "How to Manage a Small Law Firm",
+    "kind": "screened"
+  },
+  "lead:airespring": {
+    "firstSeen": "2026-12-06T15:42:10.353Z",
+    "label": "LEAD",
+    "title": "AireSpring",
+    "kind": "reported"
+  },
+  "lead:one": {
+    "firstSeen": "2026-12-06T15:42:10.353Z",
+    "label": "LEAD",
+    "title": "ONE",
+    "kind": "screened"
+  },
+  "lead:åura": {
+    "firstSeen": "2026-12-06T15:42:10.353Z",
+    "label": "LEAD",
+    "title": "ÅURA",
+    "kind": "screened"
+  },
+  "lead:expressable": {
+    "firstSeen": "2026-12-06T15:42:10.353Z",
+    "label": "LEAD",
+    "title": "Expressable",
+    "kind": "reported"
+  },
+  "lead:inato": {
+    "firstSeen": "2026-12-06T15:42:10.353Z",
+    "label": "LEAD",
+    "title": "Inato",
+    "kind": "screened"
+  },
+  "lead:florence health": {
+    "firstSeen": "2026-12-06T15:42:10.353Z",
+    "label": "LEAD",
+    "title": "Florence Health",
+    "kind": "reported"
+  },
+  "lead:nex": {
+    "firstSeen": "2026-12-06T15:42:10.353Z",
+    "label": "LEAD",
+    "title": "Nex",
+    "kind": "screened"
+  },
+  "lead:waymark": {
+    "firstSeen": "2026-12-06T15:42:10.353Z",
+    "label": "LEAD",
+    "title": "Waymark",
+    "kind": "screened"
   }
 }
