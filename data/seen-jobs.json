@@ -3478,5 +3478,113 @@
     "label": "LEAD",
     "title": "Waymark",
     "kind": "screened"
+  },
+  "https://remoteok.com/remote-jobs/remote-senior-security-engineer-ai-and-cloud-simspace-corporation-1138681": {
+    "firstSeen": "2026-12-07T19:39:41.692Z",
+    "label": "JOB",
+    "title": "Senior Security Engineer AI and Cloud",
+    "kind": "screened"
+  },
+  "https://remoteok.com/remote-jobs/remote-data-scientist-equity-research-cfra-research-1138676": {
+    "firstSeen": "2026-12-07T19:39:41.692Z",
+    "label": "JOB",
+    "title": "Data Scientist, Equity Research",
+    "kind": "screened"
+  },
+  "https://remoteok.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-germany-remote-grafana-labs-1138639": {
+    "firstSeen": "2026-12-07T19:39:41.692Z",
+    "label": "JOB",
+    "title": "Staff AI Engineer - Grafana AI/ML | Germany | Remote",
+    "kind": "screened"
+  },
+  "https://remoteok.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-spain-remote-grafana-labs-1138638": {
+    "firstSeen": "2026-12-07T19:39:41.692Z",
+    "label": "JOB",
+    "title": "Staff AI Engineer - Grafana AI/ML | Spain | Remote",
+    "kind": "screened"
+  },
+  "https://remoteok.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-united-kingdom-remote-grafana-labs-1138637": {
+    "firstSeen": "2026-12-07T19:39:41.692Z",
+    "label": "JOB",
+    "title": "Staff AI Engineer - Grafana AI/ML | United Kingdom | Remote",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/167936-machine-learning-engineer-4-2": {
+    "firstSeen": "2026-12-07T19:39:41.692Z",
+    "label": "JOB",
+    "title": "Machine Learning Engineer 4",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/167933-machine-learning-engineer-2-2": {
+    "firstSeen": "2026-12-07T19:39:41.692Z",
+    "label": "JOB",
+    "title": "Machine Learning Engineer 2",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/167872-ai-engineer-customer-success-2": {
+    "firstSeen": "2026-12-07T19:39:41.692Z",
+    "label": "JOB",
+    "title": "AI Engineer, Customer Success",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/167871-principal-ai-solutions-architect": {
+    "firstSeen": "2026-12-07T19:39:41.692Z",
+    "label": "JOB",
+    "title": "Principal AI Solutions Architect",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/167845-senior-engineering-manager-agentic-products": {
+    "firstSeen": "2026-12-07T19:39:41.692Z",
+    "label": "JOB",
+    "title": "Senior Engineering Manager - Agentic Products",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/167841-data-scientist-music-promotion-3": {
+    "firstSeen": "2026-12-07T19:39:41.692Z",
+    "label": "JOB",
+    "title": "Data Scientist - Music Promotion",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/167838-data-scientist-music-mission-2": {
+    "firstSeen": "2026-12-07T19:39:41.692Z",
+    "label": "JOB",
+    "title": "Data Scientist - Music Mission",
+    "kind": "screened"
+  },
+  "lead:meltzer hellrung llc": {
+    "firstSeen": "2026-12-07T19:39:52.758Z",
+    "label": "LEAD",
+    "title": "Meltzer Hellrung LLC",
+    "kind": "reported"
+  },
+  "lead:altisource": {
+    "firstSeen": "2026-12-07T19:39:52.758Z",
+    "label": "LEAD",
+    "title": "Altisource",
+    "kind": "screened"
+  },
+  "lead:straitly": {
+    "firstSeen": "2026-12-07T19:39:52.758Z",
+    "label": "LEAD",
+    "title": "Straitly",
+    "kind": "screened"
+  },
+  "lead:laminar projects": {
+    "firstSeen": "2026-12-07T19:39:52.758Z",
+    "label": "LEAD",
+    "title": "Laminar Projects",
+    "kind": "reported"
+  },
+  "lead:twilio": {
+    "firstSeen": "2026-12-07T19:39:52.758Z",
+    "label": "LEAD",
+    "title": "Twilio",
+    "kind": "screened"
+  },
+  "lead:evio pharmacy solutions": {
+    "firstSeen": "2026-12-07T19:39:52.758Z",
+    "label": "LEAD",
+    "title": "Evio Pharmacy Solutions",
+    "kind": "reported"
   }
 }
