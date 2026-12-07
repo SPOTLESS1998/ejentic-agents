@@ -3400,5 +3400,21 @@
     ],
     "score": 8,
     "createdAt": "2026-12-06T21:13:16.278Z"
+  },
+  "2026-12-07:evening": {
+    "date": "2026-12-07",
+    "slot": "evening",
+    "cycleDay": 2,
+    "theme": "The Holistic Approach",
+    "pillar": "INSPIRE",
+    "topic": "Data Nurturing (Soil Quality) — your AI is only as good as your data, and why we prioritize data hygiene.",
+    "angle": "Connecting data hygiene (soil quality) to responsible AI development, drawing on the principle that governance, testing, and data quality decide whether agentic systems bear fruit or fail in production.",
+    "xPost": "As Elena Rodriguez notes, data hygiene is a moral duty. Your AI agent is only as good as the soil it grows in. Clean, secure data is the foundation of trustworthy automation. #EjenticAI #EthicalAI",
+    "linkedinPost": "As evening settles and we reflect on how we build, it is worth remembering a simple truth: the soil decides the harvest.\n\nIn our work building autonomous systems and secure internal knowledge vaults, we see many teams rush to deploy advanced AI frameworks while ignoring the quality of their underlying data. But as our Lead ML Engineer Elena Rodriguez reminds us, data hygiene is not just a technical step — it is a moral duty.\n\nAn autonomous agent is only as reliable as the information it digests. If you plant poor data, you harvest hallucinations, bias, and costly production failures. True AI maturity in 2026 isn't just about choosing the right architecture; it is about rigorous data governance, testing, and care before a single model goes live.\n\nWe believe Africa can lead the world in AI by building human-centric, responsible systems from the ground up. And that starts with rich, clean soil.\n\nHow is your team evaluating the health of your data before scaling your automation workflows?\n\n#EjenticAI #EthicalAI #RAG #AIAgents #AfricanInnovation",
+    "citedSourceUrls": [
+      "https://www.linkedin.com/pulse/ai-agent-frameworks-2026-how-choose-build-scale-agentic-systems-ew8qf"
+    ],
+    "score": 8,
+    "createdAt": "2026-12-07T00:05:33.972Z"
   }
 }
