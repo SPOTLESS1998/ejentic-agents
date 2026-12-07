@@ -3416,5 +3416,21 @@
     ],
     "score": 8,
     "createdAt": "2026-12-07T00:05:33.972Z"
+  },
+  "2026-12-07:morning": {
+    "date": "2026-12-07",
+    "slot": "morning",
+    "cycleDay": 2,
+    "theme": "The Holistic Approach",
+    "pillar": "EDUCATE",
+    "topic": "Why tech needs a \"herbalist\" approach — we look at businesses as ecosystems, diagnosing root causes before prescribing AI.",
+    "angle": "Using a herbalist's ecosystem diagnosis approach rather than hastily prescribing AI tools helps businesses solve root operational issues in 2026.",
+    "xPost": "Why tech needs a 'herbalist' approach: Instead of handing out generic tech prescriptions, we look at businesses as living ecosystems, diagnosing root causes before prescribing AI. #EjenticAI #BusinessAutomation",
+    "linkedinPost": "Ever noticed how many businesses rush to buy AI tools before they even know what's actually broken?\n\nIt is why tech desperately needs a 'herbalist' approach. Instead of handing out generic tech prescriptions, we look at businesses as living ecosystems.\n\nAdopting AI just to keep up solves nothing if the underlying process is fundamentally flawed. You have to understand the root cause of an operational bottleneck before you bolt an LLM or an autonomous workflow onto it.\n\nDiagnosis before prescription changes everything. When you treat a business like an ecosystem, AI stops feeling like a forced gimmick and starts acting like a natural extension of your team.\n\nHow does your team usually diagnose a workflow issue before adding new software?\n\n#EjenticAI #AIAgents #BusinessAutomation #FutureOfWork",
+    "citedSourceUrls": [
+      "https://www.linkedin.com/pulse/how-ai-transforming-businesses-2026-from-automation-growth-choudhary-fcohe"
+    ],
+    "score": 8,
+    "createdAt": "2026-12-07T21:26:00.222Z"
   }
 }
