@@ -352,3 +352,4 @@
 {"agent":"content","reported":1,"degraded":false,"aborted":[],"ts":"2026-12-07T00:05:33.977Z"}
 {"agent":"job","found":48,"screened":18,"reported":3,"degraded":false,"aborted":[],"ts":"2026-12-07T19:39:54.359Z"}
 {"agent":"scholarship","found":48,"screened":22,"reported":3,"degraded":false,"aborted":[],"ts":"2026-12-07T20:07:22.172Z"}
+{"agent":"research","found":30,"screened":10,"reported":5,"degraded":false,"aborted":[],"ts":"2026-12-07T20:21:56.151Z"}
