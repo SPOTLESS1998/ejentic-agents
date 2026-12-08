@@ -358,3 +358,4 @@
 {"agent":"content","reported":1,"degraded":false,"aborted":[],"ts":"2026-12-08T02:54:53.838Z"}
 {"agent":"content","reported":1,"degraded":false,"aborted":[],"ts":"2026-12-08T06:03:47.057Z"}
 {"agent":"job","found":47,"screened":15,"reported":4,"degraded":false,"aborted":[],"ts":"2026-12-08T18:32:00.978Z"}
+{"agent":"scholarship","found":48,"screened":12,"reported":3,"degraded":false,"aborted":[],"ts":"2026-12-08T18:58:29.178Z"}
