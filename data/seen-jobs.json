@@ -522,10 +522,10 @@
     "kind": "reported"
   },
   "lead:aweber": {
-    "firstSeen": "2026-11-05T14:41:37.987Z",
+    "firstSeen": "2026-12-08T18:31:59.187Z",
     "label": "LEAD",
     "title": "AWeber",
-    "kind": "screened"
+    "kind": "reported"
   },
   "lead:seahub asia": {
     "firstSeen": "2026-11-05T14:41:37.987Z",
@@ -2220,7 +2220,7 @@
     "kind": "screened"
   },
   "lead:netbox labs": {
-    "firstSeen": "2026-11-14T13:34:21.410Z",
+    "firstSeen": "2026-12-08T18:31:59.187Z",
     "label": "LEAD",
     "title": "NetBox Labs",
     "kind": "screened"
@@ -2574,10 +2574,10 @@
     "kind": "screened"
   },
   "lead:fivetran": {
-    "firstSeen": "2026-11-24T17:48:45.231Z",
+    "firstSeen": "2026-12-08T18:31:59.187Z",
     "label": "LEAD",
     "title": "Fivetran",
-    "kind": "screened"
+    "kind": "reported"
   },
   "https://remoteok.com/remote-jobs/remote-senior-software-engineer-ai-science-platform-reddit-1138093": {
     "firstSeen": "2026-11-25T17:16:28.965Z",
@@ -3585,6 +3585,78 @@
     "firstSeen": "2026-12-07T19:39:52.758Z",
     "label": "LEAD",
     "title": "Evio Pharmacy Solutions",
+    "kind": "reported"
+  },
+  "https://remoteok.com/remote-jobs/remote-ai-incubation-platform-specialist-snowflake-1138719": {
+    "firstSeen": "2026-12-08T18:31:45.879Z",
+    "label": "JOB",
+    "title": "AI Incubation & Platform Specialist",
+    "kind": "screened"
+  },
+  "https://remoteok.com/remote-jobs/remote-sr-product-manager-ai-builder-intermedia-1138703": {
+    "firstSeen": "2026-12-08T18:31:45.879Z",
+    "label": "JOB",
+    "title": "Sr. Product Manager - AI Builder",
+    "kind": "screened"
+  },
+  "https://remoteok.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-sweden-remote-grafana-labs-1138682": {
+    "firstSeen": "2026-12-08T18:31:45.879Z",
+    "label": "JOB",
+    "title": "Staff AI Engineer - Grafana AI/ML | Sweden | Remote",
+    "kind": "screened"
+  },
+  "https://news.ycombinator.com/item?id=50807923": {
+    "firstSeen": "2026-12-08T18:31:45.879Z",
+    "label": "JOB",
+    "title": "Head of AI",
+    "kind": "screened"
+  },
+  "https://news.ycombinator.com/item?id=50800554": {
+    "firstSeen": "2026-12-08T18:31:45.879Z",
+    "label": "JOB",
+    "title": "AI Product Engineer, M&A",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/168033-lead-data-scientist-causal-inference-clinical-outcomes-contractor": {
+    "firstSeen": "2026-12-08T18:31:45.879Z",
+    "label": "JOB",
+    "title": "Lead Data Scientist, Causal Inference & Clinical Outcomes Contractor",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/168017-ai-compiler-engineer": {
+    "firstSeen": "2026-12-08T18:31:45.879Z",
+    "label": "JOB",
+    "title": "AI Compiler Engineer",
+    "kind": "screened"
+  },
+  "lead:ecp": {
+    "firstSeen": "2026-12-08T18:31:59.187Z",
+    "label": "LEAD",
+    "title": "ECP",
+    "kind": "screened"
+  },
+  "lead:angi": {
+    "firstSeen": "2026-12-08T18:31:59.187Z",
+    "label": "LEAD",
+    "title": "ANGI",
+    "kind": "reported"
+  },
+  "lead:sapio sciences": {
+    "firstSeen": "2026-12-08T18:31:59.187Z",
+    "label": "LEAD",
+    "title": "Sapio Sciences",
+    "kind": "screened"
+  },
+  "lead:alertmedia": {
+    "firstSeen": "2026-12-08T18:31:59.187Z",
+    "label": "LEAD",
+    "title": "AlertMedia",
+    "kind": "screened"
+  },
+  "lead:skimmer": {
+    "firstSeen": "2026-12-08T18:31:59.187Z",
+    "label": "LEAD",
+    "title": "Skimmer",
     "kind": "reported"
   }
 }
