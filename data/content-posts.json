@@ -3432,5 +3432,21 @@
     ],
     "score": 8,
     "createdAt": "2026-12-07T21:26:00.222Z"
+  },
+  "2026-12-08:afternoon": {
+    "date": "2026-12-08",
+    "slot": "afternoon",
+    "cycleDay": 3,
+    "theme": "The Problem with Basic AI",
+    "pillar": "SHOWCASE",
+    "topic": "Introducing the Air-Gapped RAG Vault — our internal knowledge base offer: employees query private SOPs securely.",
+    "angle": "Using production cost lessons (like cutting bloated context) to introduce our Air-Gapped RAG Vault: secure, private internal knowledge bases that give employees instant answers without data leaks.",
+    "xPost": "SOPs trapped in a drawer slow teams down. Public AI risks data leaks. Our Air-Gapped RAG Vault lets employees query private documents securely and get answers in seconds. No leaks, zero bloat. Book a free consultation #EjenticAI #AIAgents",
+    "linkedinPost": "Most internal search tools either leak company data or drag down productivity with bloated context and slow retrieval. When employees have to hunt through a mess of documents just to find a single standard operating procedure, turnaround times crawl.\n\nThat is why we built the Air-Gapped RAG Vault.\n\nBefore: Valuable SOPs and private company documents sit in dusty drawers or scattered drives, while teams waste hours searching or risk data leaks trying to use public tools.\n\nAfter: A secure, internal knowledge base where employees can query private documents directly and get precise answers in seconds—with zero data leaks.\n\nAs our Chief Architect David Chen notes, we build for seamless, resilient systems with graceful degradation. Your team gets instant access, and your sensitive data never leaves your secure perimeter.\n\nReady to give your team fast, secure answers without the risk? Book a free consultation\n\n#EjenticAI #RAG #AIAgents #Automation #EthicalAI",
+    "citedSourceUrls": [
+      "https://bigdataboutique.com/blog/llm-cost-optimization-techniques"
+    ],
+    "score": 8,
+    "createdAt": "2026-12-08T02:54:53.833Z"
   }
 }
