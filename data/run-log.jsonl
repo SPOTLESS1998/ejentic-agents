@@ -365,3 +365,4 @@
 {"agent":"content","reported":1,"degraded":false,"aborted":[],"ts":"2026-12-09T03:36:00.864Z"}
 {"agent":"job","found":40,"screened":16,"reported":4,"degraded":false,"aborted":[],"ts":"2026-12-09T21:05:57.443Z"}
 {"agent":"scholarship","found":48,"screened":10,"reported":2,"degraded":false,"aborted":[],"ts":"2026-12-09T21:34:51.097Z"}
+{"agent":"research","found":30,"screened":6,"reported":3,"degraded":false,"aborted":[],"ts":"2026-12-09T21:54:28.243Z"}
