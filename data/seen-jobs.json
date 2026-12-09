@@ -804,7 +804,7 @@
     "kind": "screened"
   },
   "lead:clickup": {
-    "firstSeen": "2026-11-27T16:42:21.203Z",
+    "firstSeen": "2026-12-09T21:05:56.099Z",
     "label": "LEAD",
     "title": "ClickUp",
     "kind": "screened"
@@ -2508,7 +2508,7 @@
     "kind": "reported"
   },
   "lead:carrot": {
-    "firstSeen": "2026-11-22T14:37:38.157Z",
+    "firstSeen": "2026-12-09T21:05:56.099Z",
     "label": "LEAD",
     "title": "Carrot",
     "kind": "screened"
@@ -2808,10 +2808,10 @@
     "kind": "screened"
   },
   "lead:nielseniq": {
-    "firstSeen": "2026-11-29T15:36:14.233Z",
+    "firstSeen": "2026-12-09T21:05:56.099Z",
     "label": "LEAD",
     "title": "NielsenIQ",
-    "kind": "screened"
+    "kind": "reported"
   },
   "lead:trm labs": {
     "firstSeen": "2026-11-29T15:36:14.233Z",
@@ -3657,6 +3657,84 @@
     "firstSeen": "2026-12-08T18:31:59.187Z",
     "label": "LEAD",
     "title": "Skimmer",
+    "kind": "reported"
+  },
+  "https://remoteok.com/remote-jobs/remote-strategic-solutions-engineer-east-glean-1138745": {
+    "firstSeen": "2026-12-09T21:05:46.465Z",
+    "label": "JOB",
+    "title": "Strategic Solutions Engineer, East",
+    "kind": "screened"
+  },
+  "https://remoteok.com/remote-jobs/remote-senior-project-manager-automation-ai-transformation-ensono-1138743": {
+    "firstSeen": "2026-12-09T21:05:46.465Z",
+    "label": "JOB",
+    "title": "Senior Project Manager, Automation & AI Transformation",
+    "kind": "screened"
+  },
+  "https://remoteok.com/remote-jobs/remote-senior-solutions-engineer-acquisition-west-coast-remote-grafana-labs-1138739": {
+    "firstSeen": "2026-12-09T21:05:46.465Z",
+    "label": "JOB",
+    "title": "Senior Solutions Engineer, Acquisition | West Coast | Remote",
+    "kind": "screened"
+  },
+  "https://remoteok.com/remote-jobs/remote-senior-program-manager-enterprise-technology-ai-gitlab-1138738": {
+    "firstSeen": "2026-12-09T21:05:46.465Z",
+    "label": "JOB",
+    "title": "Senior Program Manager, Enterprise Technology & AI",
+    "kind": "screened"
+  },
+  "https://news.ycombinator.com/item?id=50818380": {
+    "firstSeen": "2026-12-09T21:05:46.465Z",
+    "label": "JOB",
+    "title": "Senior Full Stack Developer (AI-first)",
+    "kind": "screened"
+  },
+  "https://news.ycombinator.com/item?id=50812696": {
+    "firstSeen": "2026-12-09T21:05:46.465Z",
+    "label": "JOB",
+    "title": "Data Engineer",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/168212-applied-ai-architect-public-sector-state-local-government": {
+    "firstSeen": "2026-12-09T21:05:46.465Z",
+    "label": "JOB",
+    "title": "Applied AI Architect, Public Sector (State & Local Government)",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/168206-applied-ai-architect-public-sector-govtech": {
+    "firstSeen": "2026-12-09T21:05:46.465Z",
+    "label": "JOB",
+    "title": "Applied AI Architect, Public Sector (GovTech)",
+    "kind": "screened"
+  },
+  "lead:loadsmart": {
+    "firstSeen": "2026-12-09T21:05:56.099Z",
+    "label": "LEAD",
+    "title": "Loadsmart",
+    "kind": "screened"
+  },
+  "lead:valsoft corporation": {
+    "firstSeen": "2026-12-09T21:05:56.099Z",
+    "label": "LEAD",
+    "title": "Valsoft Corporation",
+    "kind": "reported"
+  },
+  "lead:tailscale": {
+    "firstSeen": "2026-12-09T21:05:56.099Z",
+    "label": "LEAD",
+    "title": "Tailscale",
+    "kind": "reported"
+  },
+  "lead:tracebit": {
+    "firstSeen": "2026-12-09T21:05:56.099Z",
+    "label": "LEAD",
+    "title": "Tracebit",
+    "kind": "screened"
+  },
+  "lead:evolver": {
+    "firstSeen": "2026-12-09T21:05:56.099Z",
+    "label": "LEAD",
+    "title": "Evolver",
     "kind": "reported"
   }
 }
