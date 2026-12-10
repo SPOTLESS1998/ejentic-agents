@@ -3525,5 +3525,21 @@
     "citedSourceUrls": [],
     "score": 8,
     "createdAt": "2026-12-10T04:02:17.497Z"
+  },
+  "2026-12-10:evening": {
+    "date": "2026-12-10",
+    "slot": "evening",
+    "cycleDay": 5,
+    "theme": "The Invisible Hand of Automation",
+    "pillar": "INSPIRE",
+    "topic": "Societal Impact: Shifting the Nature of Work — when humans don’t do repetitive tasks, we unlock creativity and complex problem-solving.",
+    "angle": "Using insights on employee satisfaction and workflow automation to argue that automation liberates human creativity rather than causing layoffs.",
+    "xPost": "Wakanda-inspired vision teaches us that tech must elevate people. 9 in 10 employees confirm automation removes the grind, letting us focus on complex problem-solving and true creativity. That is the ethical future of work. #EjenticAI #FutureOfWork",
+    "linkedinPost": "There is a persistent myth that business automation is about replacing people. The data tells a different story. Studies show that 9 in 10 employees report higher job satisfaction when automation removes repetitive, manual work from their plates.\n\nAt Ejentic AI, our vision is rooted in a human-centric approach. We believe technology should augment our people, not replace them. When you take away the endless admin, data entry, and routine sorting, you don't eliminate jobs—you unleash human creativity and complex problem-solving.\n\nInspired by a Wakanda-like belief in what African innovation can achieve, we build systems that respect our data and empower our workforce to focus on what truly moves the needle. Automation isn't about doing less; it's about making space for what humans do best.\n\nHow is your team shifting from repetitive tasks to high-value work this year?\n\n#EjenticAI #FutureOfWork #EthicalAI #AfricanInnovation #Automation",
+    "citedSourceUrls": [
+      "https://msquare.pro/case-studies/business-automation-in-2026"
+    ],
+    "score": 4,
+    "createdAt": "2026-12-10T07:31:41.472Z"
   }
 }
