@@ -2880,10 +2880,10 @@
     "kind": "screened"
   },
   "lead:tremendous": {
-    "firstSeen": "2026-11-30T19:17:25.168Z",
+    "firstSeen": "2026-12-10T22:49:51.388Z",
     "label": "LEAD",
     "title": "Tremendous",
-    "kind": "screened"
+    "kind": "reported"
   },
   "lead:qualified digital": {
     "firstSeen": "2026-11-30T19:17:25.168Z",
@@ -3735,6 +3735,102 @@
     "firstSeen": "2026-12-09T21:05:56.099Z",
     "label": "LEAD",
     "title": "Evolver",
+    "kind": "reported"
+  },
+  "https://remoteok.com/remote-jobs/remote-ai-research-engineer-multi-modal-agents-tether-operations-limited-1138810": {
+    "firstSeen": "2026-12-10T22:49:47.931Z",
+    "label": "JOB",
+    "title": "AI Research Engineer (Multi-Modal Agents)",
+    "kind": "screened"
+  },
+  "https://remoteok.com/remote-jobs/remote-core-systems-automation-engineer-intermedia-1138803": {
+    "firstSeen": "2026-12-10T22:49:47.931Z",
+    "label": "JOB",
+    "title": "Core Systems Automation Engineer",
+    "kind": "screened"
+  },
+  "https://news.ycombinator.com/item?id=50838670": {
+    "firstSeen": "2026-12-10T22:49:47.931Z",
+    "label": "JOB",
+    "title": "Applied AI Engineer",
+    "kind": "reported"
+  },
+  "https://jobicy.com/jobs/168353-senior-software-engineer-backend-ai-agent": {
+    "firstSeen": "2026-12-10T22:49:47.931Z",
+    "label": "JOB",
+    "title": "Senior Software Engineer, Backend (AI Agent)",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/168300-sr-data-scientist-business-analytics": {
+    "firstSeen": "2026-12-10T22:49:47.931Z",
+    "label": "JOB",
+    "title": "Sr. Data Scientist, Business Analytics",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/168269-applied-researcher-scientific-ai": {
+    "firstSeen": "2026-12-10T22:49:47.931Z",
+    "label": "JOB",
+    "title": "Applied Researcher - Scientific AI",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/168265-applied-researcher-forward-deployed-rl": {
+    "firstSeen": "2026-12-10T22:49:47.931Z",
+    "label": "JOB",
+    "title": "Applied Researcher - Forward-Deployed RL",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/168260-applied-researcher-agentic-rl": {
+    "firstSeen": "2026-12-10T22:49:47.931Z",
+    "label": "JOB",
+    "title": "Applied Researcher - Agentic RL",
+    "kind": "screened"
+  },
+  "lead:m-files": {
+    "firstSeen": "2026-12-10T22:49:51.388Z",
+    "label": "LEAD",
+    "title": "M-Files",
+    "kind": "reported"
+  },
+  "lead:intermedia": {
+    "firstSeen": "2026-12-10T22:49:51.388Z",
+    "label": "LEAD",
+    "title": "Intermedia",
+    "kind": "screened"
+  },
+  "lead:alternative funding group (afg)": {
+    "firstSeen": "2026-12-10T22:49:51.388Z",
+    "label": "LEAD",
+    "title": "Alternative Funding Group (AFG)",
+    "kind": "screened"
+  },
+  "lead:titan": {
+    "firstSeen": "2026-12-10T22:49:51.388Z",
+    "label": "LEAD",
+    "title": "TITAN",
+    "kind": "screened"
+  },
+  "lead:thumbtack": {
+    "firstSeen": "2026-12-10T22:49:51.388Z",
+    "label": "LEAD",
+    "title": "Thumbtack",
+    "kind": "screened"
+  },
+  "lead:cuebox": {
+    "firstSeen": "2026-12-10T22:49:51.388Z",
+    "label": "LEAD",
+    "title": "CueBox",
+    "kind": "reported"
+  },
+  "lead:rocket money": {
+    "firstSeen": "2026-12-10T22:49:51.388Z",
+    "label": "LEAD",
+    "title": "Rocket Money",
+    "kind": "screened"
+  },
+  "lead:autofi": {
+    "firstSeen": "2026-12-10T22:49:51.388Z",
+    "label": "LEAD",
+    "title": "AutoFi",
     "kind": "reported"
   }
 }
