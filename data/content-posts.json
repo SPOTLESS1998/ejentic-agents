@@ -3511,5 +3511,19 @@
     ],
     "score": 8,
     "createdAt": "2026-12-09T23:05:31.210Z"
+  },
+  "2026-12-10:afternoon": {
+    "date": "2026-12-10",
+    "slot": "afternoon",
+    "cycleDay": 5,
+    "theme": "The Invisible Hand of Automation",
+    "pillar": "SHOWCASE",
+    "topic": "Enterprise Workflow Automation — case study: connecting Stripe, a CRM, and an LLM to automate invoicing and lead routing.",
+    "angle": "Demonstrating concrete enterprise architecture by connecting Stripe, a CRM, and an LLM to automate invoicing and lead routing.",
+    "xPost": "Stop losing hours to manual data entry. We wire Stripe, your CRM, and custom LLMs together to automate invoicing and lead routing the moment payment hits. Zero dropped leads, zero billing lag. Let’s map your pipeline. ejentic.ai/consult #EjenticAI #Automation",
+    "linkedinPost": "Enterprise operations stall when billing and CRM data live in silos. Our engineering team builds resilient architectures that bridge Stripe, your CRM, and custom LLMs to completely automate invoicing and lead routing.\n\nHere is the exact mechanism: when a transaction clears in Stripe, the LLM extracts context, categorizes the account, updates the CRM instantly, and triggers the invoice. Manual copy-pasting is eliminated entirely.\n\nThe result is zero billing lag and immediate lead routing for your sales team, protecting revenue velocity as you scale.\n\nWhere is your current workflow bottlenecked? Book a technical consultation to map out your custom pipeline.\n\n#EjenticAI #Automation #AIAutomation #EnterpriseTech #WorkflowAutomation",
+    "citedSourceUrls": [],
+    "score": 8,
+    "createdAt": "2026-12-10T04:02:17.497Z"
   }
 }
