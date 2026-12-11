@@ -95,28 +95,10 @@
     "title": "Senior Independent AI Engineer / Architect",
     "kind": "screened"
   },
-  "https://www.themuse.com/jobs/gevernova/compliance-innovation-ai-lead": {
-    "firstSeen": "2026-09-12T03:04:27.834Z",
-    "label": "JOB",
-    "title": "Compliance Innovation & AI Lead",
-    "kind": "screened"
-  },
   "https://www.themuse.com/jobs/crowdstrike/software-engineer-product-security-security-automation-remote": {
     "firstSeen": "2026-10-12T15:29:43.882Z",
     "label": "JOB",
     "title": "Software Engineer, Product Security - Security Automation (Remote)",
-    "kind": "screened"
-  },
-  "https://remoteok.com/remote-jobs/remote-principal-data-engineer-vomela-1136860": {
-    "firstSeen": "2026-09-12T03:04:27.834Z",
-    "label": "JOB",
-    "title": "Principal Data Engineer",
-    "kind": "screened"
-  },
-  "https://remoteok.com/remote-jobs/remote-senior-data-engineer-lemon-io-1136594": {
-    "firstSeen": "2026-09-12T03:04:27.834Z",
-    "label": "JOB",
-    "title": "Senior Data Engineer",
     "kind": "screened"
   },
   "lead:harper": {
@@ -3832,5 +3814,65 @@
     "label": "LEAD",
     "title": "AutoFi",
     "kind": "reported"
+  },
+  "https://remoteok.com/remote-jobs/remote-senior-security-ai-solutions-engineer-the-nielsen-company-1138844": {
+    "firstSeen": "2026-12-11T23:34:18.569Z",
+    "label": "JOB",
+    "title": "Senior Security AI Solutions Engineer",
+    "kind": "screened"
+  },
+  "https://remoteok.com/remote-jobs/remote-forward-deployed-product-manager-new-verticals-midstream-health-1138826": {
+    "firstSeen": "2026-12-11T23:34:18.569Z",
+    "label": "JOB",
+    "title": "Forward Deployed Product Manager New Verticals",
+    "kind": "screened"
+  },
+  "https://remoteok.com/remote-jobs/remote-product-solutions-engineer-oscilar-1138825": {
+    "firstSeen": "2026-12-11T23:34:18.569Z",
+    "label": "JOB",
+    "title": "Product Solutions Engineer",
+    "kind": "screened"
+  },
+  "https://news.ycombinator.com/item?id=50858355": {
+    "firstSeen": "2026-12-11T23:34:18.569Z",
+    "label": "JOB",
+    "title": "Head of Engineering, Head of Applied AI, Lead Full Stack Engineer",
+    "kind": "reported"
+  },
+  "lead:rithum": {
+    "firstSeen": "2026-12-11T23:34:20.373Z",
+    "label": "LEAD",
+    "title": "Rithum",
+    "kind": "reported"
+  },
+  "lead:lifted": {
+    "firstSeen": "2026-12-11T23:34:20.373Z",
+    "label": "LEAD",
+    "title": "Lifted",
+    "kind": "reported"
+  },
+  "lead:supabase": {
+    "firstSeen": "2026-12-11T23:34:20.373Z",
+    "label": "LEAD",
+    "title": "Supabase",
+    "kind": "screened"
+  },
+  "lead:chomps": {
+    "firstSeen": "2026-12-11T23:34:20.373Z",
+    "label": "LEAD",
+    "title": "Chomps",
+    "kind": "screened"
+  },
+  "lead:agile defense": {
+    "firstSeen": "2026-12-11T23:34:20.373Z",
+    "label": "LEAD",
+    "title": "Agile Defense",
+    "kind": "screened"
+  },
+  "lead:temporal technologies": {
+    "firstSeen": "2026-12-11T23:34:20.373Z",
+    "label": "LEAD",
+    "title": "Temporal Technologies",
+    "kind": "screened"
   }
 }
