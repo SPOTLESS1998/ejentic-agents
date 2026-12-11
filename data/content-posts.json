@@ -3557,5 +3557,21 @@
     ],
     "score": 8,
     "createdAt": "2026-12-11T01:07:49.666Z"
+  },
+  "2026-12-11:afternoon": {
+    "date": "2026-12-11",
+    "slot": "afternoon",
+    "cycleDay": 6,
+    "theme": "Demystifying the Buzzwords",
+    "pillar": "SHOWCASE",
+    "topic": "The Inbound Lead Concierge — our AI greets visitors 24/7, qualifies intent, and routes high-value prospects to human sales reps.",
+    "angle": "Connecting the technical reality of moving from a chatbot POC to production systems directly to our production-ready Inbound Lead Concierge product that captures 24/7 leads reliably.",
+    "xPost": "Anyone can build a chatbot demo in hours. Scaling it reliably to capture 2am leads without breaking is where engineering matters. Meet the Inbound Lead Concierge by Ejentic AI. Watch it work: https://youtu.be/4DcFtp6amjs. Book a free consultation",
+    "linkedinPost": "Anyone can connect an LLM API to a basic chatbot UI in a few hours. That is your proof of concept. But the gap between a demo and a reliable production system is where engineering matters.\n\nMost projects fail when user traffic scales, API costs spike, or data privacy gaps appear. At Ejentic AI, we bridge that gap with production-grade architecture that delivers predictable results.\n\nTake our Inbound Lead Concierge. It greets website visitors 24/7, qualifies intent instantly, and routes high-value prospects straight to human sales reps so no opportunity is missed at 2 AM.\n\nAs our Chief Architect David Chen notes, resilient systems require robust fallbacks and uptime rather than just clever prompts.\n\nWatch the system in action: https://youtu.be/4DcFtp6amjs\n\nBook a free consultation\n\n#EjenticAI #AIAgents #Automation #CustomerExperience #ROI",
+    "citedSourceUrls": [
+      "https://medium.com/@mdhasan65472/from-poc-to-production-how-to-build-a-production-ready-llm-system-in-2026-821779f9df40"
+    ],
+    "score": 8,
+    "createdAt": "2026-12-11T06:31:35.343Z"
   }
 }
