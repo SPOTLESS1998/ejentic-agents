@@ -3573,5 +3573,19 @@
     ],
     "score": 8,
     "createdAt": "2026-12-11T06:31:35.343Z"
+  },
+  "2026-12-11:evening": {
+    "date": "2026-12-11",
+    "slot": "evening",
+    "cycleDay": 6,
+    "theme": "Demystifying the Buzzwords",
+    "pillar": "INSPIRE",
+    "topic": "Ethical AI — algorithmic transparency, preventing bias, and our commitment to equitable outcomes.",
+    "angle": "Using research on market growth in AI adoption to emphasize Elena Rodriguez's focus on responsible AI, bias checks, and ethical deployment in African tech.",
+    "xPost": "When building AI that speaks our languages and shapes our businesses, responsibility isn't an afterthought. Elena Rodriguez leads our bias checks and data hygiene because ethical AI means protecting our people, not just automating them. 🌍 #EjenticAI #EthicalAI",
+    "linkedinPost": "As AI integration grows rapidly across global markets, the real question isn't just how fast we can automate—it's who the system serves and who it leaves behind.\n\nAt Ejentic AI, our Lead ML Engineer Elena Rodriguez treats data hygiene, evaluation before shipping, and rigorous bias checks as a moral duty. True innovation in Africa means building systems that respect our data, speak our languages, and augment our people.\n\nEthics in technology is not a compliance checklist. It is who we are when nobody is watching, and our commitment to equitable outcomes anchors every agent we deploy.\n\nHow is your organization ensuring transparency in its AI workflows?\n\n#EjenticAI #EthicalAI #AfricanInnovation #FutureOfWork #AIAutomation",
+    "citedSourceUrls": [],
+    "score": 8,
+    "createdAt": "2026-12-11T09:07:44.207Z"
   }
 }
