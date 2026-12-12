@@ -1,19 +1,4 @@
 {
-  "https://medium.com/codetodeploy/8-llm-cost-optimization-techniques-every-ai-engineer-should-know-a45a1cb1d838": {
-    "firstSeen": "2026-09-12T06:00:21.075Z",
-    "label": "RESEARCH",
-    "title": "8 LLM Cost Optimization Techniques Every AI Engineer Should Know"
-  },
-  "https://www.youtube.com/watch?v=pzntpznj4e0": {
-    "firstSeen": "2026-09-12T06:00:21.075Z",
-    "label": "RESEARCH",
-    "title": "LLM Cost Optimization: Token Economics for Agentic FinOps"
-  },
-  "https://sbecouncil.org/2026/04/25/the-ai-tools-small-businesses-are-using": {
-    "firstSeen": "2026-09-12T11:22:59.030Z",
-    "label": "RESEARCH",
-    "title": "SUCCESS STRATEGIES: The AI Tools Small Businesses Are Using"
-  },
   "https://www.crescendo.ai/blog/ai-in-business-examples": {
     "firstSeen": "2026-09-13T12:26:31.603Z",
     "label": "RESEARCH",
@@ -1183,5 +1168,60 @@
     "firstSeen": "2026-12-10T23:40:05.163Z",
     "label": "RESEARCH",
     "title": "From POC to Production: How to Build a Production-Ready LLM System in ..."
+  },
+  "https://www.youtube.com/watch?v=ghpb2t0ygse": {
+    "firstSeen": "2026-12-12T00:00:28.810Z",
+    "label": "RESEARCH",
+    "title": "Learn Agentic AI in 2026 With These 7 Steps"
+  },
+  "https://r2techcorp.com/blog/top-10-agentic-ai-frameworks-2026": {
+    "firstSeen": "2026-12-12T00:00:28.810Z",
+    "label": "RESEARCH",
+    "title": "Agentic AI Frameworks: Top 10 Options in 2026"
+  },
+  "https://www.codestoresolutions.com/ai-development/agentic-ai-frameworks-2026": {
+    "firstSeen": "2026-12-12T00:00:28.810Z",
+    "label": "RESEARCH",
+    "title": "Agentic AI Frameworks 2026: The Complete Guide"
+  },
+  "https://www.sitepoint.com/agentic-ai-2026-developers": {
+    "firstSeen": "2026-12-12T00:00:28.810Z",
+    "label": "RESEARCH",
+    "title": "Agentic AI in 2026: What Every Developer Needs to Know About ..."
+  },
+  "https://www.stackone.com/blog/ai-agent-tools-landscape-2026": {
+    "firstSeen": "2026-12-12T00:00:28.810Z",
+    "label": "RESEARCH",
+    "title": "120+ Agentic AI Tools Mapped Across 11 Categories [2026]"
+  },
+  "https://www.concourse.ai/insights/agentic-ai-tools": {
+    "firstSeen": "2026-12-12T00:00:28.810Z",
+    "label": "RESEARCH",
+    "title": "10 Best Agentic AI Tools in 2026"
+  },
+  "https://datatalks.club/wiki/llm-cost-optimization": {
+    "firstSeen": "2026-12-12T00:00:28.810Z",
+    "label": "RESEARCH",
+    "title": "LLM Cost Optimization"
+  },
+  "https://www.youtube.com/watch?v=iyzl5xb6x6i": {
+    "firstSeen": "2026-12-12T00:00:28.810Z",
+    "label": "RESEARCH",
+    "title": "Engineering Techniques to Reduce Cost of LLMs in Production [webinar]"
+  },
+  "https://www.pwc.com/us/en/services/ai/ai-predictions.html": {
+    "firstSeen": "2026-12-12T00:00:28.810Z",
+    "label": "RESEARCH",
+    "title": "2027 AI business predictions: Five trends to watch"
+  },
+  "https://www.youtube.com/watch?v=x_x7we1jbrg": {
+    "firstSeen": "2026-12-12T00:00:28.810Z",
+    "label": "RESEARCH",
+    "title": "The 6 Most Profitable AI Businesses to Start in 2026"
+  },
+  "https://www.hyperneuron.io/blog/ai-automation-for-small-business": {
+    "firstSeen": "2026-12-12T00:00:28.810Z",
+    "label": "RESEARCH",
+    "title": "How AI Automation is Revolutionizing Small Business Operations in 2026"
   }
 }
