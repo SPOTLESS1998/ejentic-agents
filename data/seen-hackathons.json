@@ -1,19 +1,4 @@
 {
-  "https://www.reddit.com/r/hackathon/comments/1v8xfl4/web3_and_ai_hackathons_starting_this_august": {
-    "firstSeen": "2026-09-13T12:45:13.591Z",
-    "label": "HACKATHON",
-    "title": "Web3 and AI hackathons starting this August - Reddit"
-  },
-  "https://dorahacks.io/blog/events": {
-    "firstSeen": "2026-09-13T12:45:13.591Z",
-    "label": "HACKATHON",
-    "title": "DoraHacks Blog"
-  },
-  "https://www.facebook.com/delhitech.in/posts/the-wait-is-over-the-build-begins-now-ai-web3-builders-hackathon-2026-is-happeni/1520182936793285": {
-    "firstSeen": "2026-09-13T12:45:13.591Z",
-    "label": "HACKATHON",
-    "title": "The wait is over. The build begins now. AI & Web3 Builders Hackathon ..."
-  },
   "https://ethglobal.com/events/openagents": {
     "firstSeen": "2026-09-14T14:09:13.825Z",
     "label": "HACKATHON",
@@ -1103,5 +1088,35 @@
     "firstSeen": "2026-12-12T00:35:05.866Z",
     "label": "HACKATHON",
     "title": "BNB Chain Launches \"Build the Era\" Hackathon to Find the Official ..."
+  },
+  "https://dorahacks.io/hackathon": {
+    "firstSeen": "2026-12-12T23:09:48.028Z",
+    "label": "HACKATHON",
+    "title": "Hackathons for Frontier Tech - AI, Quantum, Crypto, BioTech"
+  },
+  "https://hackathon.genai.works/event/open-agent-hackathon-2026": {
+    "firstSeen": "2026-12-12T23:09:48.028Z",
+    "label": "HACKATHON",
+    "title": "Open Agent Hackathon 2026"
+  },
+  "https://dorahacks.io": {
+    "firstSeen": "2026-12-12T23:09:48.028Z",
+    "label": "HACKATHON",
+    "title": "DoraHacks: Everyone is a Builder — Hackathon Infrastructure ..."
+  },
+  "https://devpost.com/hackathons": {
+    "firstSeen": "2026-12-12T23:09:48.028Z",
+    "label": "HACKATHON",
+    "title": "New & upcoming hackathons"
+  },
+  "https://www.bnbchain.org/en/hackathons/smart-money-era": {
+    "firstSeen": "2026-12-12T23:09:48.028Z",
+    "label": "HACKATHON",
+    "title": "The Smart Money Era: Build the Era - BNB Chain Hackathon"
+  },
+  "https://ethglobal.com": {
+    "firstSeen": "2026-12-12T23:09:48.028Z",
+    "label": "HACKATHON",
+    "title": "ETHGlobal"
   }
 }
