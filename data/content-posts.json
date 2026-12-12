@@ -3601,5 +3601,21 @@
     "citedSourceUrls": [],
     "score": 8,
     "createdAt": "2026-12-12T01:10:38.760Z"
+  },
+  "2026-12-12:afternoon": {
+    "date": "2026-12-12",
+    "slot": "afternoon",
+    "cycleDay": 7,
+    "theme": "Weekly Recap & Engagement",
+    "pillar": "SHOWCASE",
+    "topic": "Demo Reel — a short video snippet of our \"Watch Agents in Action\" prototypes (Lead Gen or Multilingual Support).",
+    "angle": "Connecting enterprise AI agent orchestration and workflow design directly to proven ROI via our live multi-agent prototype demo.",
+    "xPost": "Want to see autonomous agents in action? Watch our lead-gen and multilingual support prototypes handle complex tasks in real time: https://youtu.be/gbXhZMTdnkM #EjenticAI #AIAgents",
+    "linkedinPost": "Scaling enterprise operations requires robust orchestration frameworks, clear state management, and seamless tool integration to handle complex workflows without losing control.\n\nAt Ejentic AI, we design autonomous workflows and enterprise automation that reduce operational costs, minimize error rates, and accelerate turnaround times. Whether connecting CRMs and LLM pipelines or deploying secure internal document query vaults, our systems are built for real production environments.\n\nCurious what autonomous operations look like on the ground? Watch our prototype demo handling live support and prospecting: https://youtu.be/gbXhZMTdnkM\n\nHow is your team orchestrating AI agents this quarter?\n\n#EjenticAI #AIAgents #Automation #AIAutomation",
+    "citedSourceUrls": [
+      "https://youtu.be/gbXhZMTdnkM"
+    ],
+    "score": 8,
+    "createdAt": "2026-12-12T06:29:09.615Z"
   }
 }
