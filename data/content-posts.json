@@ -3587,5 +3587,19 @@
     "citedSourceUrls": [],
     "score": 8,
     "createdAt": "2026-12-11T09:07:44.207Z"
+  },
+  "2026-12-12:morning": {
+    "date": "2026-12-12",
+    "slot": "morning",
+    "cycleDay": 7,
+    "theme": "Weekly Recap & Engagement",
+    "pillar": "EDUCATE",
+    "topic": "Q&A Sunday — answer the top 3 most common questions businesses ask us about getting started with AI.",
+    "angle": "Answering the top three business questions about getting started with AI—cost, staffing fears, and where to begin—using plain English and zero hype.",
+    "xPost": "Q&A Sunday: What businesses ask us most about getting started with AI. Cost? Start small with targeted workflows. Will it replace staff? No, it augments teams. Where to begin? Focus on high-friction bottlenecks like customer support or internal docs. #EjenticAI #AIAgents",
+    "linkedinPost": "Every week, business leaders ask us the same three questions when considering AI. Let's tackle them honestly, with zero hype. \n\n1. What does it actually cost? You do not need a massive Silicon Valley budget. The best approach is starting with a single, high-friction bottleneck—like an inbound lead concierge or internal knowledge base—rather than trying to overhaul your entire operation at once.\n\n2. Will it replace my team? No. Systems like our autonomous multilingual agents or air-rag vaults are built to augment your people, handling repetitive triage so your staff can focus on high-value human work.\n\n3. Where do we even begin? Start by looking at where your team loses the most time: manual data entry, routing customer inquiries, or searching through private SOPs. Build there first.\n\nAI should feel invisible, effortless, and practical. What is your biggest hesitation when looking at automation?\n\n#EjenticAI #AIAgents #Automation #FutureOfWork #CustomerExperience",
+    "citedSourceUrls": [],
+    "score": 8,
+    "createdAt": "2026-12-12T01:10:38.760Z"
   }
 }
