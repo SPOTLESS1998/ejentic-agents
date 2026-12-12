@@ -3617,5 +3617,19 @@
     ],
     "score": 8,
     "createdAt": "2026-12-12T06:29:09.615Z"
+  },
+  "2026-12-12:evening": {
+    "date": "2026-12-12",
+    "slot": "evening",
+    "cycleDay": 7,
+    "theme": "Weekly Recap & Engagement",
+    "pillar": "INSPIRE",
+    "topic": "The Week Ahead — a teaser of next week’s discussions, focusing on specific industry use-cases.",
+    "angle": "Connecting our Wakanda-inspired vision of ethical, human-centric AI systems to practical industry use-cases coming up in Week 2.",
+    "xPost": "We believe Africa can lead in AI by building human-centric systems that respect our data. Next week, we’re breaking down practical AI workflows across key industries. What sector should we tackle first? #EjenticAI #AfricanTech",
+    "linkedinPost": "We believe Africa — starting right here in Nigeria — can lead the world in AI. Not by copying Silicon Valley, but by building ethical, human-centric systems that speak our languages, respect our data, and augment our people instead of replacing them.\n\nTechnology is at its best when it solves real problems rather than just running on autopilot. That means building workflows that interpret context, protect privacy through architectures like our Air-Gapped RAG Vault, and genuinely serve businesses without losing the human touch.\n\nLooking ahead at Week 2, we are shifting our focus to specific industry use-cases. We'll explore how autonomous agents and intelligent workflows transform sectors like customer service, finance, operations, and sales — moving beyond the hype into production systems that actually work.\n\nWhat industry vertical are you most eager to see automated next week?\n\n#EjenticAI #NigeriaTech #AfricanTech #AIAutomation #EthicalAI",
+    "citedSourceUrls": [],
+    "score": 8,
+    "createdAt": "2026-12-12T09:22:52.724Z"
   }
 }
