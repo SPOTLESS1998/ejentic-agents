@@ -384,3 +384,4 @@
 {"agent":"content","reported":1,"degraded":false,"aborted":[],"ts":"2026-12-12T01:10:38.765Z"}
 {"agent":"content","reported":1,"degraded":false,"aborted":[],"ts":"2026-12-12T06:29:09.620Z"}
 {"agent":"content","reported":1,"degraded":false,"aborted":[],"ts":"2026-12-12T09:22:52.728Z"}
+{"agent":"job","found":35,"screened":13,"reported":4,"degraded":false,"aborted":[],"ts":"2026-12-12T22:14:20.560Z"}

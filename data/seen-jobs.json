@@ -119,12 +119,6 @@
     "title": "Copenhagen Optimization",
     "kind": "screened"
   },
-  "https://www.themuse.com/jobs/kyndryl/associate-product-manager-agentic-modernization": {
-    "firstSeen": "2026-09-13T11:55:17.713Z",
-    "label": "JOB",
-    "title": "Associate Product Manager - Agentic Modernization",
-    "kind": "screened"
-  },
   "https://remotive.com/remote-jobs/artificial-intelligence/ai-response-evaluator-2091126": {
     "firstSeen": "2026-10-04T12:24:15.062Z",
     "label": "JOB",
@@ -1728,7 +1722,7 @@
     "kind": "screened"
   },
   "lead:elevenlabs": {
-    "firstSeen": "2026-12-02T02:37:14.492Z",
+    "firstSeen": "2026-12-12T22:14:18.865Z",
     "label": "LEAD",
     "title": "ElevenLabs",
     "kind": "screened"
@@ -3874,5 +3868,77 @@
     "label": "LEAD",
     "title": "Temporal Technologies",
     "kind": "screened"
+  },
+  "https://jobicy.com/jobs/168696-applied-researcher-sovereign-ai": {
+    "firstSeen": "2026-12-12T22:14:15.583Z",
+    "label": "JOB",
+    "title": "Applied Researcher - Sovereign AI",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/168656-principal-machine-learning-engineer-4": {
+    "firstSeen": "2026-12-12T22:14:15.583Z",
+    "label": "JOB",
+    "title": "Principal Machine Learning Engineer",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/168651-director-digital-analytics-experimentation-automation": {
+    "firstSeen": "2026-12-12T22:14:15.583Z",
+    "label": "JOB",
+    "title": "Director, Digital Analytics, Experimentation, & Automation",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/168644-senior-data-engineer-12": {
+    "firstSeen": "2026-12-12T22:14:15.583Z",
+    "label": "JOB",
+    "title": "Senior Data Engineer",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/168642-applied-scientist-4": {
+    "firstSeen": "2026-12-12T22:14:15.583Z",
+    "label": "JOB",
+    "title": "Applied Scientist",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/168577-director-of-engineering-agentic-engineering": {
+    "firstSeen": "2026-12-12T22:14:15.583Z",
+    "label": "JOB",
+    "title": "Director of Engineering, Agentic Engineering",
+    "kind": "screened"
+  },
+  "lead:qad, inc.": {
+    "firstSeen": "2026-12-12T22:14:18.865Z",
+    "label": "LEAD",
+    "title": "QAD, Inc.",
+    "kind": "reported"
+  },
+  "lead:tripactions": {
+    "firstSeen": "2026-12-12T22:14:18.865Z",
+    "label": "LEAD",
+    "title": "TripActions",
+    "kind": "reported"
+  },
+  "lead:britecore": {
+    "firstSeen": "2026-12-12T22:14:18.865Z",
+    "label": "LEAD",
+    "title": "BriteCore",
+    "kind": "screened"
+  },
+  "lead:ifit": {
+    "firstSeen": "2026-12-12T22:14:18.865Z",
+    "label": "LEAD",
+    "title": "iFIT",
+    "kind": "screened"
+  },
+  "lead:safelease": {
+    "firstSeen": "2026-12-12T22:14:18.865Z",
+    "label": "LEAD",
+    "title": "SafeLease",
+    "kind": "reported"
+  },
+  "lead:bugcrowd": {
+    "firstSeen": "2026-12-12T22:14:18.865Z",
+    "label": "LEAD",
+    "title": "Bugcrowd",
+    "kind": "reported"
   }
 }
