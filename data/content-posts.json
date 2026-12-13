@@ -3631,5 +3631,21 @@
     "citedSourceUrls": [],
     "score": 8,
     "createdAt": "2026-12-12T09:22:52.724Z"
+  },
+  "2026-12-13:evening": {
+    "date": "2026-12-13",
+    "slot": "evening",
+    "cycleDay": 8,
+    "theme": "Finance",
+    "pillar": "INSPIRE",
+    "topic": "Trust and security in Fintech.",
+    "angle": "Trust and data security must anchor financial automation, balancing agentic efficiency with ethical responsibility.",
+    "xPost": "In fintech, automation without trust is worthless. Building autonomous systems means respecting data and protecting our people. #EjenticAI #EthicalAI",
+    "linkedinPost": "As financial institutions race toward agentic AI, more than half of companies are deploying autonomous systems to handle complex workloads. But the rush for ROI can easily overshadow a harder truth: automation without ironclad trust is worthless.\n\nAt Ejentic AI, our vision is deeply rooted in responsibility. We believe African technology can lead the world by building ethical, human-centric systems that respect our data and augment our people instead of replacing them.\n\nWhether it is securing private internal documents behind an air-gapped vault or designing resilient workflows that guard sensitive financial transactions, trust is not an afterthought. Our Chief Architect David Chen focuses on resilient systems with graceful fallbacks, while our Lead ML Engineer Elena Rodriguez treats data hygiene and bias checks as a moral duty.\n\nReal innovation protects the people it serves.\n\nHow is your organization balancing the speed of automation with the necessity of trust?\n\n#EjenticAI #EthicalAI #RAG #FutureOfWork #AIAutomation",
+    "citedSourceUrls": [
+      "https://www.edstellar.com/blog/ai-agent-frameworks"
+    ],
+    "score": 8,
+    "createdAt": "2026-12-13T07:28:53.852Z"
   }
 }
