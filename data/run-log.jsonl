@@ -389,3 +389,4 @@
 {"agent":"hackathon","found":29,"screened":6,"reported":0,"degraded":false,"aborted":[],"reason":"Nothing passed screening today.","ts":"2026-12-12T23:09:48.359Z"}
 {"agent":"content","reported":0,"degraded":false,"aborted":["Gemini returned an empty draft"],"reason":"Drafting threw for a reason other than quota — see the recorded error.","ts":"2026-12-13T05:09:58.995Z"}
 {"agent":"content","reported":1,"degraded":false,"aborted":[],"ts":"2026-12-13T07:28:53.856Z"}
+{"agent":"job","found":36,"screened":11,"reported":1,"degraded":false,"aborted":[],"ts":"2026-12-13T21:41:53.228Z"}

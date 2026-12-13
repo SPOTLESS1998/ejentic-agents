@@ -2112,7 +2112,7 @@
     "kind": "reported"
   },
   "lead:updater": {
-    "firstSeen": "2026-11-13T14:37:17.600Z",
+    "firstSeen": "2026-12-13T21:41:51.870Z",
     "label": "LEAD",
     "title": "Updater",
     "kind": "screened"
@@ -2616,7 +2616,7 @@
     "kind": "screened"
   },
   "lead:lyra health": {
-    "firstSeen": "2026-11-26T16:56:29.150Z",
+    "firstSeen": "2026-12-13T21:41:51.870Z",
     "label": "LEAD",
     "title": "Lyra Health",
     "kind": "screened"
@@ -3940,5 +3940,59 @@
     "label": "LEAD",
     "title": "Bugcrowd",
     "kind": "reported"
+  },
+  "https://news.ycombinator.com/item?id=50880351": {
+    "firstSeen": "2026-12-13T21:41:50.658Z",
+    "label": "JOB",
+    "title": "AI Writing Specialist",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/168806-director-of-data-science-credit": {
+    "firstSeen": "2026-12-13T21:41:50.658Z",
+    "label": "JOB",
+    "title": "Director of Data Science, Credit",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/168805-senior-software-engineer-machine-learning-remote-us": {
+    "firstSeen": "2026-12-13T21:41:50.658Z",
+    "label": "JOB",
+    "title": "Senior Software Engineer - Machine Learning (Remote US)",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/168792-principal-solutions-engineer": {
+    "firstSeen": "2026-12-13T21:41:50.658Z",
+    "label": "JOB",
+    "title": "Principal Solutions Engineer",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/168787-director-of-data-science": {
+    "firstSeen": "2026-12-13T21:41:50.658Z",
+    "label": "JOB",
+    "title": "Director of Data Science",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/168784-principal-applied-scientist-grounded-model-training-remote-us": {
+    "firstSeen": "2026-12-13T21:41:50.658Z",
+    "label": "JOB",
+    "title": "Principal Applied Scientist, Grounded Model Training (Remote, US)",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/161669-engineering-manager-mlops-analytics-2": {
+    "firstSeen": "2026-12-13T21:41:50.658Z",
+    "label": "JOB",
+    "title": "Engineering Manager - MLOps & Analytics",
+    "kind": "screened"
+  },
+  "lead:agenthub": {
+    "firstSeen": "2026-12-13T21:41:51.870Z",
+    "label": "LEAD",
+    "title": "AgentHub",
+    "kind": "reported"
+  },
+  "lead:legion intelligence": {
+    "firstSeen": "2026-12-13T21:41:51.870Z",
+    "label": "LEAD",
+    "title": "Legion Intelligence",
+    "kind": "screened"
   }
 }
