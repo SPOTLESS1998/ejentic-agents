@@ -390,3 +390,4 @@
 {"agent":"content","reported":0,"degraded":false,"aborted":["Gemini returned an empty draft"],"reason":"Drafting threw for a reason other than quota — see the recorded error.","ts":"2026-12-13T05:09:58.995Z"}
 {"agent":"content","reported":1,"degraded":false,"aborted":[],"ts":"2026-12-13T07:28:53.856Z"}
 {"agent":"job","found":36,"screened":11,"reported":1,"degraded":false,"aborted":[],"ts":"2026-12-13T21:41:53.228Z"}
+{"agent":"scholarship","found":44,"screened":2,"reported":1,"degraded":false,"aborted":[],"ts":"2026-12-13T22:07:49.230Z"}
