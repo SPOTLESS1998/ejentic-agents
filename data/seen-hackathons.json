@@ -1,14 +1,4 @@
 {
-  "https://ethglobal.com/events/openagents": {
-    "firstSeen": "2026-09-14T14:09:13.825Z",
-    "label": "HACKATHON",
-    "title": "Open Agents - ETHGlobal"
-  },
-  "https://x.com/hackindiaxyz": {
-    "firstSeen": "2026-09-14T14:09:13.825Z",
-    "label": "HACKATHON",
-    "title": "HackIndia (@HackIndiaXYZ) / X"
-  },
   "https://www.facebook.com/groups/thaipgassociatesociety/posts/3367921293419116": {
     "firstSeen": "2026-09-16T12:38:11.208Z",
     "label": "HACKATHON",
@@ -1118,5 +1108,30 @@
     "firstSeen": "2026-12-12T23:09:48.028Z",
     "label": "HACKATHON",
     "title": "ETHGlobal"
+  },
+  "https://www.risein.com/earn": {
+    "firstSeen": "2026-12-13T22:54:35.421Z",
+    "label": "HACKATHON",
+    "title": "Get paid to build in Web3 & AI — hackathons, bounties, grants & jobs"
+  },
+  "https://info.microsoft.com/agents-league-hackathon-registration.html": {
+    "firstSeen": "2026-12-13T22:54:35.421Z",
+    "label": "HACKATHON",
+    "title": "Agents League Hackathon"
+  },
+  "https://the-great-agent-hackathon.devpost.com": {
+    "firstSeen": "2026-12-13T22:54:35.421Z",
+    "label": "HACKATHON",
+    "title": "The Great Agent Hackathon: Build AI agents for the enterprise - Devpost"
+  },
+  "https://dorahacks.io/blog/events": {
+    "firstSeen": "2026-12-13T22:54:35.421Z",
+    "label": "HACKATHON",
+    "title": "DoraHacks Blog"
+  },
+  "https://x.com/riseinweb3/with_replies": {
+    "firstSeen": "2026-12-13T22:54:35.421Z",
+    "label": "HACKATHON",
+    "title": "Replies by ✨ Rise In Web3 (@riseinweb3) ..."
   }
 }
