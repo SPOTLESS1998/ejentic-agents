@@ -3647,5 +3647,19 @@
     ],
     "score": 8,
     "createdAt": "2026-12-13T07:28:53.852Z"
+  },
+  "2026-12-14:evening": {
+    "date": "2026-12-14",
+    "slot": "evening",
+    "cycleDay": 9,
+    "theme": "HR & Recruiting",
+    "pillar": "INSPIRE",
+    "topic": "Sentiment analysis for employee well-being.",
+    "angle": "Connecting agentic AI frameworks and sentiment analysis to human-centric HR practices, ensuring technology listens so leaders can act while strictly protecting employee privacy.",
+    "xPost": "True innovation means building AI that protects people, not replaces them. Our vision for HR uses sentiment analysis for employee well-being—technology that listens strictly anonymously, so leaders can genuinely care. #EjenticAI #EthicalAI",
+    "linkedinPost": "In building the future of work across Nigeria and the continent, we often talk about automation, lead generation, and RAG vaults. But technology must ultimately serve our people.\n\nThat is why our vision for HR and recruiting centers on human-centric AI. When we look at employee well-being, we believe in sentiment analysis designed with absolute care for privacy—strictly anonymized.\n\nElena Rodriguez, our Lead ML Engineer, often reminds us that data hygiene and responsible AI are moral duties. Technology should listen carefully to workplace sentiment so that leaders can act with empathy and understanding, not surveillance.\n\nWe believe Africa can lead the world in AI by building ethical, human-centric systems that augment our people. \n\nHow is your organization balancing data-driven insights with genuine employee privacy?\n\n#EjenticAI #EthicalAI #FutureOfWork #AfricanInnovation #NigeriaTech",
+    "citedSourceUrls": [],
+    "score": 8,
+    "createdAt": "2026-12-14T07:41:05.812Z"
   }
 }
