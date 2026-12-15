@@ -3661,5 +3661,19 @@
     "citedSourceUrls": [],
     "score": 8,
     "createdAt": "2026-12-14T07:41:05.812Z"
+  },
+  "2026-12-15:morning": {
+    "date": "2026-12-15",
+    "slot": "morning",
+    "cycleDay": 10,
+    "theme": "Operations & Logistics",
+    "pillar": "EDUCATE",
+    "topic": "Supply chain fragility — the pandemic showed us what happens when operations run on spreadsheets and prayer.",
+    "angle": "Using autonomous agents and robust workflows to move African logistics beyond spreadsheets and fragile manual handoffs.",
+    "xPost": "The pandemic proved African supply chains cannot run on spreadsheets and prayer. How resilient are your operations when disruptions hit? #EjenticAI #SupplyChain",
+    "linkedinPost": "The pandemic showed us exactly what happens when operations run on spreadsheets and prayer. Supply chains break down, goods get stuck, and businesses scramble.\n\nAcross Nigeria and the wider continent, logistics rely heavily on manual coordination, phone calls, and disconnected tracking tools. When a bottleneck occurs upstream, it takes days for teams to notice and react.\n\nTrue resilience isn't about working harder; it is about building autonomous workflows that connect your inventory, CRM, and communication channels in real time. Systems that flag bottlenecks before they halt delivery.\n\nAt Ejentic AI, our Chief Architect David Chen builds resilient systems with proper fallbacks and graceful degradation, ensuring your operations keep moving even when things break.\n\nHow does your team handle unexpected supply chain friction today?\n\n#EjenticAI #Automation #FutureOfWork #AfricanTech #SupplyChain",
+    "citedSourceUrls": [],
+    "score": 8,
+    "createdAt": "2026-12-15T04:30:48.951Z"
   }
 }
