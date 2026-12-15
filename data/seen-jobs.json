@@ -149,12 +149,6 @@
     "title": "Sleek",
     "kind": "reported"
   },
-  "lead:prop firm match global â fzco": {
-    "firstSeen": "2026-09-15T11:46:17.020Z",
-    "label": "LEAD",
-    "title": "Prop Firm Match Global â FZCO",
-    "kind": "reported"
-  },
   "lead:extrahop": {
     "firstSeen": "2026-11-15T13:57:41.874Z",
     "label": "LEAD",
@@ -702,10 +696,10 @@
     "kind": "screened"
   },
   "lead:edb": {
-    "firstSeen": "2026-11-18T15:42:20.035Z",
+    "firstSeen": "2026-12-15T01:50:28.015Z",
     "label": "LEAD",
     "title": "EDB",
-    "kind": "screened"
+    "kind": "reported"
   },
   "lead:hubstaff": {
     "firstSeen": "2026-10-19T13:20:52.830Z",
@@ -3252,10 +3246,10 @@
     "kind": "screened"
   },
   "lead:grafana labs": {
-    "firstSeen": "2026-12-04T14:54:14.399Z",
+    "firstSeen": "2026-12-15T01:50:28.015Z",
     "label": "LEAD",
     "title": "Grafana Labs",
-    "kind": "screened"
+    "kind": "reported"
   },
   "lead:cribl": {
     "firstSeen": "2026-12-04T14:54:14.399Z",
@@ -3993,6 +3987,54 @@
     "firstSeen": "2026-12-13T21:41:51.870Z",
     "label": "LEAD",
     "title": "Legion Intelligence",
+    "kind": "screened"
+  },
+  "https://remoteok.com/remote-jobs/remote-ai-software-engineer-ensono-1138911": {
+    "firstSeen": "2026-12-15T01:50:22.338Z",
+    "label": "JOB",
+    "title": "AI Software Engineer",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/168938-ai-principal-technical-consultant-ai-services": {
+    "firstSeen": "2026-12-15T01:50:22.338Z",
+    "label": "JOB",
+    "title": "AI Principal Technical Consultant, AI Services",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/168934-ai-principal-consultant-ai-services": {
+    "firstSeen": "2026-12-15T01:50:22.338Z",
+    "label": "JOB",
+    "title": "AI Principal Consultant, AI Services",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/168905-senior-software-engineer-product-ai-2": {
+    "firstSeen": "2026-12-15T01:50:22.338Z",
+    "label": "JOB",
+    "title": "Senior Software Engineer, Product/AI",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/168893-strategy-ops-lead-applied-ai-2": {
+    "firstSeen": "2026-12-15T01:50:22.338Z",
+    "label": "JOB",
+    "title": "Strategy & Ops Lead, Applied AI",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/168891-software-engineer-ai-tooling-infrastructure": {
+    "firstSeen": "2026-12-15T01:50:22.338Z",
+    "label": "JOB",
+    "title": "Software Engineer - AI Tooling Infrastructure",
+    "kind": "screened"
+  },
+  "lead:spendai": {
+    "firstSeen": "2026-12-15T01:50:28.015Z",
+    "label": "LEAD",
+    "title": "SpendAi",
+    "kind": "screened"
+  },
+  "lead:ahead": {
+    "firstSeen": "2026-12-15T01:50:28.015Z",
+    "label": "LEAD",
+    "title": "AHEAD",
     "kind": "screened"
   }
 }
