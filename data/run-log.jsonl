@@ -402,3 +402,4 @@
 {"agent":"content","reported":1,"degraded":false,"aborted":[],"ts":"2026-12-15T04:30:48.957Z"}
 {"agent":"content","reported":0,"degraded":false,"aborted":["Gemini HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\":"],"reason":"Drafting threw for a reason other than quota — see the recorded error.","ts":"2026-12-15T10:44:17.171Z"}
 {"agent":"content","reported":1,"degraded":false,"aborted":[],"ts":"2026-12-15T13:50:19.016Z"}
+{"agent":"job","found":28,"screened":14,"reported":2,"degraded":false,"aborted":[],"ts":"2026-12-16T02:21:33.130Z"}

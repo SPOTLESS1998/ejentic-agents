@@ -1236,10 +1236,10 @@
     "kind": "screened"
   },
   "lead:kyndryl": {
-    "firstSeen": "2026-10-30T12:58:56.029Z",
+    "firstSeen": "2026-12-16T02:21:32.267Z",
     "label": "LEAD",
     "title": "Kyndryl",
-    "kind": "screened"
+    "kind": "reported"
   },
   "lead:superside": {
     "firstSeen": "2026-10-30T12:58:56.029Z",
@@ -1998,7 +1998,7 @@
     "kind": "screened"
   },
   "lead:shyftoff": {
-    "firstSeen": "2026-12-05T15:40:09.634Z",
+    "firstSeen": "2026-12-16T02:21:32.267Z",
     "label": "LEAD",
     "title": "ShyftOff",
     "kind": "screened"
@@ -3300,13 +3300,13 @@
     "kind": "screened"
   },
   "https://news.ycombinator.com/item?id=50769237": {
-    "firstSeen": "2026-12-05T15:40:05.915Z",
+    "firstSeen": "2026-12-16T02:21:29.952Z",
     "label": "JOB",
     "title": "Software Engineer (AI / Automation)",
     "kind": "screened"
   },
   "https://news.ycombinator.com/item?id=50763415": {
-    "firstSeen": "2026-12-05T15:40:05.915Z",
+    "firstSeen": "2026-12-16T02:21:29.952Z",
     "label": "JOB",
     "title": "VPE, Manager - AI Agents,Sr/Staff Software Engineers, Data Scientist, FDE, PM",
     "kind": "screened"
@@ -4036,5 +4036,65 @@
     "label": "LEAD",
     "title": "AHEAD",
     "kind": "screened"
+  },
+  "https://news.ycombinator.com/item?id=50905278": {
+    "firstSeen": "2026-12-16T02:21:29.952Z",
+    "label": "JOB",
+    "title": "Founding Backend Engineer (Go), Founding AI Engineer",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/169192-sr-analyst-ai-analytics": {
+    "firstSeen": "2026-12-16T02:21:29.952Z",
+    "label": "JOB",
+    "title": "Sr Analyst, AI Analytics",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/169169-account-executive-ai-factory": {
+    "firstSeen": "2026-12-16T02:21:29.952Z",
+    "label": "JOB",
+    "title": "Account Executive, AI Factory",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/169115-senior-director-of-forward-deployed-engineering": {
+    "firstSeen": "2026-12-16T02:21:29.952Z",
+    "label": "JOB",
+    "title": "Senior Director of Forward Deployed Engineering",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/169112-forward-deployed-engineer-20": {
+    "firstSeen": "2026-12-16T02:21:29.952Z",
+    "label": "JOB",
+    "title": "Forward Deployed Engineer",
+    "kind": "screened"
+  },
+  "lead:eversana": {
+    "firstSeen": "2026-12-16T02:21:32.267Z",
+    "label": "LEAD",
+    "title": "EVERSANA",
+    "kind": "screened"
+  },
+  "lead:adobe": {
+    "firstSeen": "2026-12-16T02:21:32.267Z",
+    "label": "LEAD",
+    "title": "Adobe",
+    "kind": "screened"
+  },
+  "lead:starloom ai": {
+    "firstSeen": "2026-12-16T02:21:32.267Z",
+    "label": "LEAD",
+    "title": "Starloom AI",
+    "kind": "screened"
+  },
+  "lead:affiliate group": {
+    "firstSeen": "2026-12-16T02:21:32.267Z",
+    "label": "LEAD",
+    "title": "Affiliate Group",
+    "kind": "screened"
+  },
+  "lead:crossfit": {
+    "firstSeen": "2026-12-16T02:21:32.267Z",
+    "label": "LEAD",
+    "title": "CrossFit",
+    "kind": "reported"
   }
 }
