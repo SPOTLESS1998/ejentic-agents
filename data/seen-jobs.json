@@ -4096,5 +4096,77 @@
     "label": "LEAD",
     "title": "CrossFit",
     "kind": "reported"
+  },
+  "https://remoteok.com/remote-jobs/remote-staff-engineer-ai-native-commerce-reign-1139015": {
+    "firstSeen": "2026-12-16T17:16:24.382Z",
+    "label": "JOB",
+    "title": "Staff Engineer AI Native Commerce",
+    "kind": "screened"
+  },
+  "https://remoteok.com/remote-jobs/remote-senior-sde-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-1139002": {
+    "firstSeen": "2026-12-16T17:16:24.382Z",
+    "label": "JOB",
+    "title": "Senior SDE - Customer Engineering | Automation Testing - Selenium  | Pre-sales & Post-sales |",
+    "kind": "screened"
+  },
+  "https://remoteok.com/remote-jobs/remote-senior-forward-deployed-engineer-post-training-nvidia-1138990": {
+    "firstSeen": "2026-12-16T17:16:24.382Z",
+    "label": "JOB",
+    "title": "Senior Forward Deployed Engineer, Post-Training",
+    "kind": "screened"
+  },
+  "https://remoteok.com/remote-jobs/remote-lead-engineer-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-1138989": {
+    "firstSeen": "2026-12-16T17:16:24.382Z",
+    "label": "JOB",
+    "title": "Lead Engineer - Customer Engineering | Automation Testing - Selenium  | Pre-sales & Post-sales",
+    "kind": "screened"
+  },
+  "https://remoteok.com/remote-jobs/remote-staff-product-designer-ai-agents-oscilar-1138976": {
+    "firstSeen": "2026-12-16T17:16:24.382Z",
+    "label": "JOB",
+    "title": "Staff Product Designer, AI Agents",
+    "kind": "screened"
+  },
+  "https://remoteok.com/remote-jobs/remote-engineering-internal-ai-transformation-elevenlabs-1138974": {
+    "firstSeen": "2026-12-16T17:16:24.382Z",
+    "label": "JOB",
+    "title": "Engineering - Internal AI Transformation",
+    "kind": "screened"
+  },
+  "https://news.ycombinator.com/item?id=50916734": {
+    "firstSeen": "2026-12-16T17:16:24.382Z",
+    "label": "JOB",
+    "title": "Software Engineer – AI Projects",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/169437-staff-product-manager-growth-automation-sales-effectiveness": {
+    "firstSeen": "2026-12-16T17:16:24.382Z",
+    "label": "JOB",
+    "title": "Staff Product Manager, Growth Automation & Sales Effectiveness",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/169406-director-servicing-ai-strategic-projects": {
+    "firstSeen": "2026-12-16T17:16:24.382Z",
+    "label": "JOB",
+    "title": "Director, Servicing AI & Strategic Projects",
+    "kind": "screened"
+  },
+  "lead:workiva": {
+    "firstSeen": "2026-12-16T17:16:33.297Z",
+    "label": "LEAD",
+    "title": "Workiva",
+    "kind": "screened"
+  },
+  "lead:kayzen": {
+    "firstSeen": "2026-12-16T17:16:33.297Z",
+    "label": "LEAD",
+    "title": "Kayzen",
+    "kind": "reported"
+  },
+  "lead:crescent": {
+    "firstSeen": "2026-12-16T17:16:33.297Z",
+    "label": "LEAD",
+    "title": "Crescent",
+    "kind": "reported"
   }
 }

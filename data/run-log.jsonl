@@ -409,3 +409,4 @@
 {"agent":"content","reported":1,"degraded":false,"aborted":[],"ts":"2026-12-16T03:29:19.744Z"}
 {"agent":"content","reported":1,"degraded":false,"aborted":[],"ts":"2026-12-16T06:27:25.690Z"}
 {"agent":"content","reported":1,"degraded":false,"aborted":[],"ts":"2026-12-16T08:28:10.900Z"}
+{"agent":"job","found":32,"screened":12,"reported":2,"degraded":false,"aborted":[],"ts":"2026-12-16T17:16:34.617Z"}
