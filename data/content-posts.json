@@ -3705,5 +3705,21 @@
     ],
     "score": 5,
     "createdAt": "2026-12-16T03:29:19.739Z"
+  },
+  "2026-12-16:afternoon": {
+    "date": "2026-12-16",
+    "slot": "afternoon",
+    "cycleDay": 11,
+    "theme": "Customer Service",
+    "pillar": "SHOWCASE",
+    "topic": "The multi-agent architecture: Researcher, Writer, Editor bots working together.",
+    "angle": "Using role-based multi-agent architecture like CrewAI to power our publishing workflow, proving how specialized agents handle research, writing, and editing seamlessly.",
+    "xPost": "How we build reliable customer service: role-based multi-agent architectures. Our Researcher, Writer, and Editor bots work in a structured pipeline just like a human team, cutting errors and turnaround time. #EjenticAI #AIAgents",
+    "linkedinPost": "When building autonomous customer-service workflows, a single monolithic prompt rarely cuts it in production.\n\nThat is why we design multi-agent architectures—such as role-based setups popularized by frameworks like CrewAI—where specialized bots handle distinct stages of a task.\n\nIn our own publishing workflow, separate Researcher, Writer, and Editor agents collaborate in a structured pipeline. The researcher gathers data, the writer drafts the response, and the editor checks tone and constraints before anything ships.\n\nThis division of labor reduces hallucinations, lowers error rates, and keeps turnaround times fast. It is the same resilient, multi-step orchestration we deploy for enterprise customer service and RAG pipelines.\n\nCurious how multi-agent automation can transform your operations?\n\nBook a free consultation\n\n#EjenticAI #AIAgents #Automation #BuildWithAI #CustomerExperience",
+    "citedSourceUrls": [
+      "https://shop.zimaspace.com/blogs/tech-ai-hub/top-10-ai-agent-frameworks-worth-trying-in-2026?srsltid=ay6e9639a27g68acau-vfqxiauv8xpyq8ae4p7yeb4t4mclhw5iciken"
+    ],
+    "score": 8,
+    "createdAt": "2026-12-16T06:27:25.685Z"
   }
 }
