@@ -3689,5 +3689,21 @@
     "citedSourceUrls": [],
     "score": 8,
     "createdAt": "2026-12-15T13:50:19.010Z"
+  },
+  "2026-12-16:morning": {
+    "date": "2026-12-16",
+    "slot": "morning",
+    "cycleDay": 11,
+    "theme": "Customer Service",
+    "pillar": "EDUCATE",
+    "topic": "The cost of a lost lead at 2 AM — nobody answers, the buyer moves on.",
+    "angle": "Relating the cost of missing 2 AM customer inquiries to the reality of human working hours versus 24/7 buyer expectations.",
+    "xPost": "What is the real cost of a lost lead at 2 AM? When a high-intent buyer visits your site and nobody answers, they move to a competitor who does. Unanswered inquiries mean unpaid invoices. #EjenticAI #AIAgents",
+    "linkedinPost": "What is the real cost of a lost lead at 2 AM?\n\nWhen a potential client visits your site late at night, they are often ready to buy or ask a critical question. If nobody answers, they simply close the tab and move on to a competitor who does.\n\nMost local service businesses and consultancies rely strictly on a 9-to-5 team. That leaves a massive gap during evening and overnight hours when modern buyers still browse and research.\n\nUnanswered inquiries are not just missed messages. They are silent leaks that turn directly into unpaid invoices.\n\nHow does your business handle after-hours customer intent?\n\n#EjenticAI #AIAgents #BusinessOperations #CustomerExperience #SmallBusiness",
+    "citedSourceUrls": [
+      "https://www.salesforce.com/ap/blog/small-business-trends"
+    ],
+    "score": 5,
+    "createdAt": "2026-12-16T03:29:19.739Z"
   }
 }
