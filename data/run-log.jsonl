@@ -412,3 +412,4 @@
 {"agent":"job","found":32,"screened":12,"reported":2,"degraded":false,"aborted":[],"ts":"2026-12-16T17:16:34.617Z"}
 {"agent":"scholarship","found":45,"screened":0,"reported":0,"degraded":false,"aborted":[],"reason":"Nothing was screened: every result the search returned was already in the seen-store. This zero says there was nothing NEW, not that nothing matched.","ts":"2026-12-16T17:30:07.761Z"}
 {"agent":"research","found":30,"screened":0,"reported":0,"degraded":false,"aborted":[],"reason":"Nothing was screened: every result the search returned was already in the seen-store. This zero says there was nothing NEW, not that nothing matched.","ts":"2026-12-16T17:40:34.770Z"}
+{"agent":"hackathon","found":29,"screened":2,"reported":0,"degraded":false,"aborted":[],"reason":"Nothing passed screening today.","ts":"2026-12-16T18:01:31.700Z"}
