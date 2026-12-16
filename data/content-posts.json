@@ -3721,5 +3721,19 @@
     ],
     "score": 8,
     "createdAt": "2026-12-16T06:27:25.685Z"
+  },
+  "2026-12-16:evening": {
+    "date": "2026-12-16",
+    "slot": "evening",
+    "cycleDay": 11,
+    "theme": "Customer Service",
+    "pillar": "INSPIRE",
+    "topic": "Empathetic AI design.",
+    "angle": "Using efficient system architecture and routing lightweight models for routine interactions ensures our customer service agents remain fast, reliable, and deeply empathetic without inflating inference costs.",
+    "xPost": "Empathy is a design choice. When a customer service agent handles a complaint with care, it builds more loyalty than no complaint at all. #EjenticAI #CustomerExperience",
+    "linkedinPost": "Empathy isn't just a feeling. In AI design, empathy is an architectural decision.\n\nWhen a customer reaches out with a complaint, how that system responds sets the tone for the entire relationship. A well-designed autonomous agent doesn't just answer questions or log tickets—it listens, validates, and responds with cultural nuance and respect. In fact, a complaint handled with genuine care often builds more long-term brand loyalty than having no complaint at all.\n\nAt Ejentic AI, our multilingual customer service agents are built to understand context, speak local languages like Nigerian Pidgin, Hausa, Yoruba, and Igbo, and treat every user interaction with human-centric care. Because technology should augment our people, not replace them.\n\nHow is your business designing empathy into digital touchpoints?\n\n#EjenticAI #CustomerExperience #EthicalAI #NigeriaTech #AIAgents",
+    "citedSourceUrls": [],
+    "score": 9,
+    "createdAt": "2026-12-16T08:28:10.895Z"
   }
 }
