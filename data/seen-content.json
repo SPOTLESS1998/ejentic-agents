@@ -1,14 +1,4 @@
 {
-  "2026-09-18:afternoon": {
-    "firstSeen": "2026-09-18T17:02:45.001Z",
-    "label": "CONTENT",
-    "title": "Day 12 afternoon"
-  },
-  "2026-09-18:evening": {
-    "firstSeen": "2026-09-18T20:50:26.845Z",
-    "label": "CONTENT",
-    "title": "Day 12 evening"
-  },
   "2026-09-19:morning": {
     "firstSeen": "2026-09-19T12:17:23.387Z",
     "label": "CONTENT",
@@ -1098,5 +1088,10 @@
     "firstSeen": "2026-12-17T14:52:59.343Z",
     "label": "CONTENT",
     "title": "Day 12 morning"
+  },
+  "2026-12-17:evening": {
+    "firstSeen": "2026-12-17T21:57:38.017Z",
+    "label": "CONTENT",
+    "title": "Day 12 evening"
   }
 }

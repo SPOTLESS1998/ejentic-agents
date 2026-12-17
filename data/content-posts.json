@@ -3749,5 +3749,19 @@
     "citedSourceUrls": [],
     "score": null,
     "createdAt": "2026-12-17T14:52:59.344Z"
+  },
+  "2026-12-17:evening": {
+    "date": "2026-12-17",
+    "slot": "evening",
+    "cycleDay": 12,
+    "theme": "Marketing & Sales",
+    "pillar": "INSPIRE",
+    "topic": "Data privacy in marketing.",
+    "angle": "Connecting data privacy in marketing to our human-centric vision where personalization never becomes surveillance.",
+    "xPost": "True personalization in marketing should respect your users, not surveil them. We build AI systems that protect data privacy while scaling your business. #EjenticAI #EthicalAI",
+    "linkedinPost": "In modern marketing, there is a fine line between personalization and surveillance. When businesses rush to adopt AI-driven campaigns, data privacy often becomes an afterthought.\n\nAt Ejentic AI, we believe that technology should augment human dignity, not compromise it. Personalization should never mean treating your customers as mere data points to be harvested.\n\nThat is why our autonomous workflows and customer agents are built with strict data governance at their core. We ensure that customer interactions remain secure and compliant without losing the human touch.\n\nTechnology should protect people, not exploit them. How is your team balancing marketing personalization with user privacy?\n\n#EjenticAI #EthicalAI #CustomerExperience #FutureOfWork",
+    "citedSourceUrls": [],
+    "score": 8,
+    "createdAt": "2026-12-17T21:57:38.018Z"
   }
 }
