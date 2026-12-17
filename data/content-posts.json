@@ -3735,5 +3735,19 @@
     "citedSourceUrls": [],
     "score": 9,
     "createdAt": "2026-12-16T08:28:10.895Z"
+  },
+  "2026-12-17:morning": {
+    "date": "2026-12-17",
+    "slot": "morning",
+    "cycleDay": 12,
+    "theme": "Marketing & Sales",
+    "pillar": "EDUCATE",
+    "topic": "Why cold outreach is dying — and what is replacing it.",
+    "angle": "Explaining how autonomous lead-generation agents replace low-converting cold email blasts with dynamic, personalized web research and outreach.",
+    "xPost": "Why is cold outreach failing? Generic blasts are just digital noise. The shift is toward autonomous agents that research prospects individually and tailor the pitch. Relevance has replaced sheer volume. #EjenticAI #FutureOfWork",
+    "linkedinPost": "Why is traditional cold outreach dying out?\n\nIf your team is still sending hundreds of identical email blasts every week, you already know the answer. Inboxes are oversaturated, and generic messaging goes straight to the trash. Volume is no longer an advantage; relevance is.\n\nThe modern approach replacing old-school cold outreach is agentic automation. Instead of human teams spending hours manually hunting for prospects and copy-pasting pitches, autonomous lead-generation systems can scan the web, identify relevant signals, and craft tailored messaging at scale.\n\nThis doesn't mean removing the human touch. It means letting autonomous workflows handle the heavy lifting of prospect research and initial context-gathering, so your team steps in only when there is genuine intent.\n\nHow is your sales team adapting to the shift from mass blasts to hyper-relevance?\n\n#EjenticAI #AIAgents #Automation #FutureOfWork #AIAutomation",
+    "citedSourceUrls": [],
+    "score": null,
+    "createdAt": "2026-12-17T14:52:59.344Z"
   }
 }
