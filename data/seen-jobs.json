@@ -83,12 +83,6 @@
     "title": "AI Response Analyst",
     "kind": "screened"
   },
-  "https://remotive.com/remote-jobs/software-development/senior-data-engineer-2091097": {
-    "firstSeen": "2026-09-18T11:18:13.416Z",
-    "label": "JOB",
-    "title": "Senior Data Engineer",
-    "kind": "screened"
-  },
   "https://remotive.com/remote-jobs/software-development/senior-independent-ai-engineer-architect-1919266": {
     "firstSeen": "2026-10-09T13:20:25.476Z",
     "label": "JOB",
@@ -540,10 +534,10 @@
     "kind": "reported"
   },
   "lead:motive": {
-    "firstSeen": "2026-10-16T16:07:25.340Z",
+    "firstSeen": "2026-12-17T13:10:08.718Z",
     "label": "LEAD",
     "title": "Motive",
-    "kind": "reported"
+    "kind": "screened"
   },
   "https://remoteok.com/remote-jobs/remote-associate-data-scientist-algaecal-1137531": {
     "firstSeen": "2026-10-27T12:15:54.536Z",
@@ -4167,6 +4161,36 @@
     "firstSeen": "2026-12-16T17:16:33.297Z",
     "label": "LEAD",
     "title": "Crescent",
+    "kind": "reported"
+  },
+  "https://jobicy.com/jobs/169517-automation-engineer": {
+    "firstSeen": "2026-12-17T13:09:58.826Z",
+    "label": "JOB",
+    "title": "Automation Engineer",
+    "kind": "screened"
+  },
+  "lead:thomson reuters": {
+    "firstSeen": "2026-12-17T13:10:08.718Z",
+    "label": "LEAD",
+    "title": "Thomson Reuters",
+    "kind": "screened"
+  },
+  "lead:rfa": {
+    "firstSeen": "2026-12-17T13:10:08.718Z",
+    "label": "LEAD",
+    "title": "RFA",
+    "kind": "reported"
+  },
+  "lead:valdera": {
+    "firstSeen": "2026-12-17T13:10:08.718Z",
+    "label": "LEAD",
+    "title": "Valdera",
+    "kind": "screened"
+  },
+  "lead:palmstreet": {
+    "firstSeen": "2026-12-17T13:10:08.718Z",
+    "label": "LEAD",
+    "title": "Palmstreet",
     "kind": "reported"
   }
 }
