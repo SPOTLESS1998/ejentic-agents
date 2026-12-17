@@ -415,3 +415,4 @@
 {"agent":"hackathon","found":29,"screened":2,"reported":0,"degraded":false,"aborted":[],"reason":"Nothing passed screening today.","ts":"2026-12-16T18:01:31.700Z"}
 {"agent":"job","found":35,"screened":6,"reported":2,"degraded":false,"aborted":[],"ts":"2026-12-17T13:10:09.572Z"}
 {"agent":"scholarship","found":44,"screened":1,"reported":0,"degraded":false,"aborted":[],"reason":"Nothing passed screening today.","ts":"2026-12-17T13:40:47.494Z"}
+{"agent":"research","found":30,"screened":3,"reported":2,"degraded":false,"aborted":[],"ts":"2026-12-17T13:53:43.973Z"}
