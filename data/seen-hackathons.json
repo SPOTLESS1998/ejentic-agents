@@ -1153,5 +1153,25 @@
     "firstSeen": "2026-12-16T18:01:31.224Z",
     "label": "HACKATHON",
     "title": "ETHOnline 2026 Finalist"
+  },
+  "https://lablab.build/ai-hackathons": {
+    "firstSeen": "2026-12-17T14:26:07.851Z",
+    "label": "HACKATHON",
+    "title": "AI Hackathons | lablab.build"
+  },
+  "https://www.solo.io/blog/celebrating-the-winners-of-the-2026-hackathon-for-mcp-ai-agents": {
+    "firstSeen": "2026-12-17T14:26:07.851Z",
+    "label": "HACKATHON",
+    "title": "Celebrating the Winners of the 2026 Hackathon for MCP & AI Agents"
+  },
+  "https://cloud.google.com/resources/agents-for-impact-2026": {
+    "firstSeen": "2026-12-17T14:26:07.851Z",
+    "label": "HACKATHON",
+    "title": "Agents for Impact"
+  },
+  "https://devpost.com": {
+    "firstSeen": "2026-12-17T14:26:07.851Z",
+    "label": "HACKATHON",
+    "title": "Devpost - The home for hackathons"
   }
 }
