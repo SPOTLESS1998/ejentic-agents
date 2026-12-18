@@ -3528,7 +3528,7 @@
     "kind": "screened"
   },
   "lead:straitly": {
-    "firstSeen": "2026-12-07T19:39:52.758Z",
+    "firstSeen": "2026-12-18T12:50:23.452Z",
     "label": "LEAD",
     "title": "Straitly",
     "kind": "screened"
@@ -4192,5 +4192,71 @@
     "label": "LEAD",
     "title": "Palmstreet",
     "kind": "reported"
+  },
+  "https://remoteok.com/remote-jobs/remote-ai-business-architect-global-performance-solutions-guidewire-1139100": {
+    "firstSeen": "2026-12-18T12:50:18.049Z",
+    "label": "JOB",
+    "title": "AI Business Architect -Global Performance Solutions",
+    "kind": "screened"
+  },
+  "https://remoteok.com/remote-jobs/remote-agentic-growth-conversion-specialist-remote-decile-group-1139067": {
+    "firstSeen": "2026-12-18T12:50:18.049Z",
+    "label": "JOB",
+    "title": "Agentic Growth & Conversion Specialist (Remote)",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/169696-forward-deployed-engineer-us": {
+    "firstSeen": "2026-12-18T12:50:18.049Z",
+    "label": "JOB",
+    "title": "Forward Deployed Engineer (US)",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/169695-director-sales-gtm-business-partner-growth-productivity-ai-transformation": {
+    "firstSeen": "2026-12-18T12:50:18.049Z",
+    "label": "JOB",
+    "title": "Director, Sales GTM Business Partner (Growth, Productivity & AI Transformation)",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/162943-data-science-extern": {
+    "firstSeen": "2026-12-18T12:50:18.049Z",
+    "label": "JOB",
+    "title": "Data Science Extern",
+    "kind": "screened"
+  },
+  "lead:nvidia": {
+    "firstSeen": "2026-12-18T12:50:23.452Z",
+    "label": "LEAD",
+    "title": "NVIDIA",
+    "kind": "screened"
+  },
+  "lead:cdw": {
+    "firstSeen": "2026-12-18T12:50:23.452Z",
+    "label": "LEAD",
+    "title": "CDW",
+    "kind": "screened"
+  },
+  "lead:ynab": {
+    "firstSeen": "2026-12-18T12:50:23.452Z",
+    "label": "LEAD",
+    "title": "YNAB",
+    "kind": "screened"
+  },
+  "lead:tendo": {
+    "firstSeen": "2026-12-18T12:50:23.452Z",
+    "label": "LEAD",
+    "title": "Tendo",
+    "kind": "screened"
+  },
+  "lead:armorcode inc.": {
+    "firstSeen": "2026-12-18T12:50:23.452Z",
+    "label": "LEAD",
+    "title": "ArmorCode Inc.",
+    "kind": "screened"
+  },
+  "lead:manifest cyber": {
+    "firstSeen": "2026-12-18T12:50:23.452Z",
+    "label": "LEAD",
+    "title": "Manifest Cyber",
+    "kind": "screened"
   }
 }
