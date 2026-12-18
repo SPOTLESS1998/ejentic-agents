@@ -3791,5 +3791,19 @@
     "citedSourceUrls": [],
     "score": 8,
     "createdAt": "2026-12-18T18:03:10.150Z"
+  },
+  "2026-12-18:evening": {
+    "date": "2026-12-18",
+    "slot": "evening",
+    "cycleDay": 13,
+    "theme": "Legal & Compliance",
+    "pillar": "INSPIRE",
+    "topic": "Governance and Accountability.",
+    "angle": "Connecting governance and accountability to ethical AI by treating traceability as non-negotiable.",
+    "xPost": "An AI decision you can’t audit is a liability. Elena Rodriguez reminds us that traceability is non-negotiable. #EjenticAI #EthicalAI",
+    "linkedinPost": "We believe Africa can lead the world in AI by building ethical, human-centric systems that respect our data and augment our people.\n\nBut a vision without guardrails is just a wish. Elena Rodriguez, our Lead ML Engineer, views evaluation and data hygiene as a moral duty. In production systems—whether handling customer data or internal workflows—governance and accountability matter.\n\nAn AI decision you can’t audit is a liability. Traceability is non-negotiable for us.\n\nHow is your organization auditing its automated decisions?\n\n#EjenticAI #EthicalAI #AfricanInnovation #FutureOfWork",
+    "citedSourceUrls": [],
+    "score": 9,
+    "createdAt": "2026-12-18T21:51:24.114Z"
   }
 }
