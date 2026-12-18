@@ -3777,5 +3777,19 @@
     "citedSourceUrls": [],
     "score": 8,
     "createdAt": "2026-12-18T14:41:28.631Z"
+  },
+  "2026-12-18:afternoon": {
+    "date": "2026-12-18",
+    "slot": "afternoon",
+    "cycleDay": 13,
+    "theme": "Legal & Compliance",
+    "pillar": "SHOWCASE",
+    "topic": "How Hybrid RAG instantly finds indemnity clauses in uploaded PDFs.",
+    "angle": "Using our Air-Gapped RAG Vault for rapid, clause-level legal document retrieval without data leakage.",
+    "xPost": "Finding an indemnity clause across hundreds of heavy contracts shouldn't take hours. Our Air-Gapped RAG Vault delivers clause-level retrieval in seconds while keeping your data secure on-prem. Book a free consultation #EjenticAI #AIAgents",
+    "linkedinPost": "Reviewing bulky contracts for critical liability terms usually eats up hours of billable time. When legal teams need to find specific indemnity clauses buried across hundreds of uploaded PDFs, manual searching is a bottleneck.\n\nOur Air-Gapped RAG Vault solves this by bringing secure, local document intelligence to your internal workflows. Instead of keyword guessing, your team can query private SOPs and legal vaults in plain language.\n\nChief Architect David Chen built our systems for resilient, secure operations where your sensitive corporate data never leaves your infrastructure. The result is clause-level retrieval in seconds, completely on-premise, eliminating data leaks while slashing review cycles.\n\nReady to secure and speed up your internal legal review process?\n\nBook a free consultation\n\n#EjenticAI #AIAutomation #RAG #FutureOfWork #EthicalAI",
+    "citedSourceUrls": [],
+    "score": 8,
+    "createdAt": "2026-12-18T18:03:10.150Z"
   }
 }
