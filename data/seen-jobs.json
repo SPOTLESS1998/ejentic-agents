@@ -203,23 +203,11 @@
     "title": "Sanctuary Computer Inc",
     "kind": "screened"
   },
-  "lead:hey contact heroes gmbh": {
-    "firstSeen": "2026-09-20T11:27:52.382Z",
-    "label": "LEAD",
-    "title": "hey contact heroes GmbH",
-    "kind": "reported"
-  },
   "lead:kpi solutions": {
     "firstSeen": "2026-10-11T12:53:27.916Z",
     "label": "LEAD",
     "title": "KPI Solutions",
     "kind": "screened"
-  },
-  "lead:jumpcloud": {
-    "firstSeen": "2026-09-20T11:27:52.382Z",
-    "label": "LEAD",
-    "title": "JumpCloud",
-    "kind": "reported"
   },
   "https://remoteok.com/remote-jobs/remote-senior-growth-product-manager-ai-native-magic-eden-1137414": {
     "firstSeen": "2026-11-16T15:50:25.675Z",
@@ -660,7 +648,7 @@
     "kind": "reported"
   },
   "lead:assetwatch": {
-    "firstSeen": "2026-10-18T11:09:24.930Z",
+    "firstSeen": "2026-12-19T12:13:41.442Z",
     "label": "LEAD",
     "title": "AssetWatch",
     "kind": "reported"
@@ -2244,7 +2232,7 @@
     "kind": "screened"
   },
   "lead:upbound": {
-    "firstSeen": "2026-11-18T15:42:20.035Z",
+    "firstSeen": "2026-12-19T12:13:41.442Z",
     "label": "LEAD",
     "title": "UpBound",
     "kind": "screened"
@@ -3162,7 +3150,7 @@
     "kind": "reported"
   },
   "lead:branch": {
-    "firstSeen": "2026-12-03T07:27:01.000Z",
+    "firstSeen": "2026-12-19T12:13:41.442Z",
     "label": "LEAD",
     "title": "Branch",
     "kind": "screened"
@@ -3570,7 +3558,7 @@
     "kind": "screened"
   },
   "https://news.ycombinator.com/item?id=50807923": {
-    "firstSeen": "2026-12-08T18:31:45.879Z",
+    "firstSeen": "2026-12-19T12:13:37.272Z",
     "label": "JOB",
     "title": "Head of AI",
     "kind": "screened"
@@ -4258,5 +4246,71 @@
     "label": "LEAD",
     "title": "Manifest Cyber",
     "kind": "screened"
+  },
+  "https://remoteok.com/remote-jobs/remote-director-of-ai-operations-appgate-cybersecurity-inc-1139215": {
+    "firstSeen": "2026-12-19T12:13:37.272Z",
+    "label": "JOB",
+    "title": "Director of AI Operations",
+    "kind": "screened"
+  },
+  "https://remoteok.com/remote-jobs/remote-senior-manager-ai-enabled-operations-tilt-1139157": {
+    "firstSeen": "2026-12-19T12:13:37.272Z",
+    "label": "JOB",
+    "title": "Senior Manager, AI-Enabled Operations",
+    "kind": "screened"
+  },
+  "https://remoteok.com/remote-jobs/remote-senior-backend-engineer-python-ai-platform-ai-model-services-gitlab-1139129": {
+    "firstSeen": "2026-12-19T12:13:37.272Z",
+    "label": "JOB",
+    "title": "Senior Backend Engineer (Python), AI Platform: AI Model Services",
+    "kind": "screened"
+  },
+  "https://remoteok.com/remote-jobs/remote-director-data-science-calm-com-1139127": {
+    "firstSeen": "2026-12-19T12:13:37.272Z",
+    "label": "JOB",
+    "title": "Director, Data Science",
+    "kind": "screened"
+  },
+  "https://remoteok.com/remote-jobs/remote-senior-software-engineer-ai-enablement-ninjaone-1139116": {
+    "firstSeen": "2026-12-19T12:13:37.272Z",
+    "label": "JOB",
+    "title": "Senior Software Engineer AI Enablement",
+    "kind": "screened"
+  },
+  "https://remoteok.com/remote-jobs/remote-senior-product-manager-ai-services-cdw-1139108": {
+    "firstSeen": "2026-12-19T12:13:37.272Z",
+    "label": "JOB",
+    "title": "Senior Product Manager - AI Services",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/169937-solutions-engineer-6": {
+    "firstSeen": "2026-12-19T12:13:37.272Z",
+    "label": "JOB",
+    "title": "Solutions Engineer",
+    "kind": "screened"
+  },
+  "lead:appgate cybersecurity, inc.": {
+    "firstSeen": "2026-12-19T12:13:41.442Z",
+    "label": "LEAD",
+    "title": "AppGate Cybersecurity, Inc.",
+    "kind": "screened"
+  },
+  "lead:tilt": {
+    "firstSeen": "2026-12-19T12:13:41.442Z",
+    "label": "LEAD",
+    "title": "Tilt",
+    "kind": "screened"
+  },
+  "lead:aviary health": {
+    "firstSeen": "2026-12-19T12:13:41.442Z",
+    "label": "LEAD",
+    "title": "Aviary Health",
+    "kind": "screened"
+  },
+  "lead:glacier": {
+    "firstSeen": "2026-12-19T12:13:41.442Z",
+    "label": "LEAD",
+    "title": "Glacier",
+    "kind": "reported"
   }
 }
