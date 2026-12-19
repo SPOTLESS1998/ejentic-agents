@@ -1,9 +1,4 @@
 {
-  "2026-09-20:afternoon": {
-    "firstSeen": "2026-09-20T16:45:41.269Z",
-    "label": "CONTENT",
-    "title": "Day 14 afternoon"
-  },
   "2026-09-20:evening": {
     "firstSeen": "2026-09-20T20:43:32.674Z",
     "label": "CONTENT",
@@ -1093,5 +1088,10 @@
     "firstSeen": "2026-12-19T13:51:47.170Z",
     "label": "CONTENT",
     "title": "Day 14 morning"
+  },
+  "2026-12-19:afternoon": {
+    "firstSeen": "2026-12-19T17:32:29.681Z",
+    "label": "CONTENT",
+    "title": "Day 14 afternoon"
   }
 }

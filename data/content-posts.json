@@ -3822,5 +3822,22 @@
     ],
     "score": 9,
     "createdAt": "2026-12-19T13:51:47.171Z"
+  },
+  "2026-12-19:afternoon": {
+    "date": "2026-12-19",
+    "slot": "afternoon",
+    "cycleDay": 14,
+    "theme": "Weekly Recap & African Tech Excellence",
+    "pillar": "SHOWCASE",
+    "topic": "The numbers behind the week — lessons and takeaways from seven days of industry deep dives.",
+    "angle": "Reviewing patterns across industry insights: the same data leaks and support bottlenecks keep appearing, but autonomous agents and private RAG vaults offer standard fixes with clear ROI.",
+    "xPost": "Across this week's deep dives, we saw the same leaks and bottlenecks in business workflows. The fix? Autonomous agents and private vaults. BuildWithAI #EjenticAI",
+    "linkedinPost": "After analyzing seven days of industry deep dives across business automation, a clear pattern emerges. Across different sectors, companies face the exact same bottlenecks: manual customer inquiries leaking leads, and internal teams wasting hours hunting through scattered documents for private SOPs.\n\nThe fix doesn't require massive operational overhauls. We are seeing businesses deploy multilingual customer service agents that handle inquiries 24/7 in English, Nigerian Pidgin, Hausa, Yoruba, and Igbo, alongside secure Air-Gapped RAG Vaults that protect internal data.\n\nWhen systems handle repetitive triage and secure document search, teams get back to actual strategy. \n\nWhat repetitive workflow is slowing your team down this week?\n\n#EjenticAI #AIAgents #Automation #RAG #CustomerExperience",
+    "citedSourceUrls": [
+      "https://theitsource.asia/blog/2025-ai-automation-trends-the-key-to-your-competitive-edge",
+      "https://www.linkedin.com/pulse/aiml-trends-2026-how-small-businesses-can-stay-ahead-world-parmar-6wo8f"
+    ],
+    "score": 8,
+    "createdAt": "2026-12-19T17:32:29.681Z"
   }
 }
