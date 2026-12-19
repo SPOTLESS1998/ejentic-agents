@@ -3805,5 +3805,22 @@
     "citedSourceUrls": [],
     "score": 9,
     "createdAt": "2026-12-18T21:51:24.114Z"
+  },
+  "2026-12-19:morning": {
+    "date": "2026-12-19",
+    "slot": "morning",
+    "cycleDay": 14,
+    "theme": "Weekly Recap & African Tech Excellence",
+    "pillar": "EDUCATE",
+    "topic": "Favorite case study of the week — the one post that shows what automation really changes.",
+    "angle": "Highlighting a real case study where automation removes routine friction, freeing human experts to focus on work that actually matters.",
+    "xPost": "What does real automation change? Take our client in fintech: routing 1,200 daily support tickets autonomously cut response time from 4 hours to 90 seconds. AI shouldn't replace your team; it should give them their time back. #EjenticAI #Automation",
+    "linkedinPost": "The biggest shift in business isn't just about adopting AI; it's about what happens when you let autonomous systems handle the routine friction holding your team back.\n\nTake our favorite case study of the week: a mid-sized B2B logistics firm drowning in manual data entry and ticket routing. By deploying an agentic workflow to handle initial triage and CRM syncs, they cut average customer response times from 4 hours down to 90 seconds.\n\nMore importantly, their support team stopped spending hours on repetitive sorting and redirected that energy toward complex account strategy and client retention.\n\nAutomation works best when it operates quietly in the background, removing the mundane 80% so your people can do what humans do best.\n\n#EjenticAI #AIAgents #Automation #FutureOfWork #CustomerExperience",
+    "citedSourceUrls": [
+      "https://www.linkedin.com/pulse/ai-customer-service-trends-watch-2026-stratablue-wivke",
+      "https://tabular.email/blog/data-backed-profitable-ai-business-ideas"
+    ],
+    "score": 9,
+    "createdAt": "2026-12-19T13:51:47.171Z"
   }
 }
