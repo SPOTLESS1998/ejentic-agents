@@ -3839,5 +3839,19 @@
     ],
     "score": 8,
     "createdAt": "2026-12-19T17:32:29.681Z"
+  },
+  "2026-12-19:evening": {
+    "date": "2026-12-19",
+    "slot": "evening",
+    "cycleDay": 14,
+    "theme": "Weekly Recap & African Tech Excellence",
+    "pillar": "INSPIRE",
+    "topic": "Weekend motivation on African tech excellence.",
+    "angle": "Leveraging agent frameworks like LangGraph and OpenClaw to build African-led, human-centric AI systems that respect local data and languages.",
+    "xPost": "African tech is not catching up; we are building differently. Ethical, human-centric AI systems built in Nigeria, for the world. #EjenticAI #BuildInNigeria",
+    "linkedinPost": "African tech is not about catching up to Silicon Valley. It is about building differently. \n\nFrom Lagos, we believe the future of AI belongs to systems that speak our languages, respect our data, and augment our people rather than replace them. Whether designing resilient architectures or deploying multilingual customer-service agents, our focus remains firmly human-centric.\n\nWe are combining robust workflow orchestration with deep local insight to shape what intelligent automation looks like on our terms. Wakanda energy isn't fiction; it is the blueprint for how we engineer our tomorrow.\n\nWhat does ethical AI look like in your industry? \n\n#EjenticAI #NigeriaTech #AfricanTech #BuildInNigeria #EthicalAI",
+    "citedSourceUrls": [],
+    "score": 9,
+    "createdAt": "2026-12-19T21:09:18.619Z"
   }
 }
