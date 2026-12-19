@@ -1,9 +1,4 @@
 {
-  "https://dorahacks-blockchain-hackathon.devpost.com/rules": {
-    "firstSeen": "2026-09-20T12:26:25.344Z",
-    "label": "HACKATHON",
-    "title": "Rules - DoraHacks - Blockchain For Future Hackathon - Devpost"
-  },
   "https://devpost.com/c/artificial-intelligence": {
     "firstSeen": "2026-09-21T14:15:18.845Z",
     "label": "HACKATHON",
@@ -1273,5 +1268,55 @@
     "firstSeen": "2026-12-18T13:57:51.924Z",
     "label": "HACKATHON",
     "title": "Hackathon Portal - t.co / X"
+  },
+  "https://appery.io/appery-ai-hackathon": {
+    "firstSeen": "2026-12-19T13:18:35.027Z",
+    "label": "HACKATHON",
+    "title": "Build the Future and Win Your Share of $8000"
+  },
+  "https://web3voyager.com/blog/web3-hackathons-april-2026": {
+    "firstSeen": "2026-12-19T13:18:35.027Z",
+    "label": "HACKATHON",
+    "title": "Web3 Hackathons to Join in April 2026: Open Applications & Key ..."
+  },
+  "https://www.hackathonradar.com/database/hackathon/ai-agent-hackathon-by-beta-fund-70k-cash-prizes-2026": {
+    "firstSeen": "2026-12-19T13:18:35.027Z",
+    "label": "HACKATHON",
+    "title": "AI Agent Hackathon by Beta Fund: $70K Cash Prizes"
+  },
+  "https://www.reddit.com/r/aibuilders/comments/1t66st9/global_online_hackathon_for_building_ai_agents": {
+    "firstSeen": "2026-12-19T13:18:35.027Z",
+    "label": "HACKATHON",
+    "title": "Global online hackathon for building AI agents with perception + memory (May 16–18, 2026)"
+  },
+  "https://hacklist.io/hackathon/8b0762b2-e1f0-4c88-89c8-71d8b244f49f": {
+    "firstSeen": "2026-12-19T13:18:35.027Z",
+    "label": "HACKATHON",
+    "title": "Open Agent Hackathon 2026 | HackList"
+  },
+  "https://dorahacks.io/buidl/32675/milestones": {
+    "firstSeen": "2026-12-19T13:18:35.027Z",
+    "label": "HACKATHON",
+    "title": "AI Internet-Meritocracy | Buidls"
+  },
+  "https://dvhacks2026.devpost.com": {
+    "firstSeen": "2026-12-19T13:18:35.027Z",
+    "label": "HACKATHON",
+    "title": "DVHacks (January 17th-February 1st, Participation Prizes): Join us for 2 weeks of coding where you can use your skills to solve real world problems! - Devpost"
+  },
+  "https://x.com/mantle_official/status/2053841123593130365": {
+    "firstSeen": "2026-12-19T13:18:35.027Z",
+    "label": "HACKATHON",
+    "title": "Mantle Squad Bounty: Build & Boost"
+  },
+  "https://x.com/buidlbox": {
+    "firstSeen": "2026-12-19T13:18:35.027Z",
+    "label": "HACKATHON",
+    "title": "buidlbox"
+  },
+  "https://x.com/hackquest_": {
+    "firstSeen": "2026-12-19T13:18:35.027Z",
+    "label": "HACKATHON",
+    "title": "HackQuest (@HackQuest_) / X"
   }
 }
