@@ -3869,5 +3869,19 @@
     ],
     "score": 8,
     "createdAt": "2026-12-20T17:41:48.376Z"
+  },
+  "2026-12-20:evening": {
+    "date": "2026-12-20",
+    "slot": "evening",
+    "cycleDay": 15,
+    "theme": "Privacy by Architecture",
+    "pillar": "INSPIRE",
+    "topic": "Sarah Jenkins on why UI/UX makes or breaks AI adoption.",
+    "angle": "Connecting Sarah Jenkins' UX-first philosophy on human-centric AI to the broader mission of building intuitive, invisible technology.",
+    "xPost": "If users have to think about the AI, we failed. True tech feels invisible. — Sarah Jenkins, Head of Design & Experience at Ejentic AI. #EjenticAI #AIAgents",
+    "linkedinPost": "When building artificial intelligence for businesses across Africa and beyond, the temptation is always to show off the technology. To make the mechanics loud, complex, and obvious.\n\nAt Ejentic AI, our Head of Design & Experience, Sarah Jenkins, rejects that entirely. Her focus is simple: \"If users have to think about the AI, we failed.\"\n\nTechnology should not feel like an obstacle course. Whether it is an autonomous customer service agent speaking Nigerian Pidgin, Hausa, Yoruba, Igbo, or English, or an internal knowledge base handling sensitive documents, the interaction must feel effortless. It should mirror natural human conversation, not a software command prompt.\n\nWe believe Africa can lead the world in AI not by copying Silicon Valley, but by building human-centric systems that augment our people instead of replacing them. That starts with design that gets out of the way.\n\nHow is your organization prioritizing user experience in your current automation strategy?\n\n#EjenticAI #AIAgents #DesignThinking #AfricanTech #FutureOfWork",
+    "citedSourceUrls": [],
+    "score": 9,
+    "createdAt": "2026-12-20T21:27:15.795Z"
   }
 }
