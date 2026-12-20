@@ -3853,5 +3853,21 @@
     "citedSourceUrls": [],
     "score": 9,
     "createdAt": "2026-12-19T21:09:18.619Z"
+  },
+  "2026-12-20:afternoon": {
+    "date": "2026-12-20",
+    "slot": "afternoon",
+    "cycleDay": 15,
+    "theme": "Privacy by Architecture",
+    "pillar": "SHOWCASE",
+    "topic": "A day in the life of Nova (our front-end agent).",
+    "angle": "Following a day in the life of Nova, our front-end agent, showcasing how she handles greeting, qualifying intent, and routing high-value leads 24/7.",
+    "xPost": "Meet Nova: our front-end agent who never sleeps. She greets, qualifies intent, and routes high-value prospects 24/7. Watch her in action: https://youtu.be/gbXhZMTdnkM #EjenticAI #AIAgents",
+    "linkedinPost": "A day in the life of Nova, our front-end agent, looks a lot like tireless, seamless lead management.\n\nNova starts her shift before the office opens. While your team is offline, she greets website visitors instantly, qualifies their intent through natural conversation, and logs the crucial details.\n\nInstead of letting high-value prospects bounce after hours, Nova routes them straight to the right human sales team with full context ready to go. She works around the clock to ensure no qualified opportunity slips through the cracks.\n\nWatch Nova in action: https://youtu.be/gbXhZMTdnkM\n\nHow is your current website handling after-hours lead qualification?\n\n#EjenticAI #AIAgents #Automation #CustomerExperience #ROI",
+    "citedSourceUrls": [
+      "https://youtu.be/gbXhZMTdnkM"
+    ],
+    "score": 8,
+    "createdAt": "2026-12-20T17:41:48.376Z"
   }
 }
