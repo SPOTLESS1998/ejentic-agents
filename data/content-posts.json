@@ -3883,5 +3883,19 @@
     "citedSourceUrls": [],
     "score": 9,
     "createdAt": "2026-12-20T21:27:15.795Z"
+  },
+  "2026-12-21:morning": {
+    "date": "2026-12-21",
+    "slot": "morning",
+    "cycleDay": 16,
+    "theme": "Resilience Engineering",
+    "pillar": "EDUCATE",
+    "topic": "How prompt engineering actually works — demystified.",
+    "angle": "Demystifying prompt engineering through the lens of operational resilience and clear context, context, constraints, examples, and verification.",
+    "xPost": "Prompt engineering isn't magic. It's method: context, constraints, examples, and verification. Build reliable AI workflows. #EjenticAI #AIAgents",
+    "linkedinPost": "Prompt engineering isn't magic. It's just a method.\n\nWhen we build autonomous agents and workflows at Ejentic AI, we don't rely on guesswork. Getting reliable results from language models comes down to four basic components: context, constraints, examples, and verification.\n\nContext sets the scene. Constraints define the guardrails. Examples show the desired format. Verification checks the output before it reaches your customer or internal systems.\n\nTreating AI prompts with this level of engineering rigor turns unpredictable text generation into resilient business automation. No hype, just clear method.\n\n#EjenticAI #AIAgents #Automation #BuildWithAI #RAG",
+    "citedSourceUrls": [],
+    "score": 9,
+    "createdAt": "2026-12-21T17:35:49.774Z"
   }
 }

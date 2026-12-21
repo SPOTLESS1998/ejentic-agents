@@ -442,3 +442,4 @@
 {"agent":"job","found":43,"screened":20,"reported":1,"degraded":false,"aborted":[],"ts":"2026-12-21T15:28:42.455Z"}
 {"agent":"scholarship","found":45,"screened":23,"reported":0,"degraded":false,"aborted":["Gemini HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\":"],"reason":"A pass threw — this zero is not real information. See the recorded error.","ts":"2026-12-21T16:01:45.733Z"}
 {"agent":"hackathon","found":29,"screened":7,"reported":2,"degraded":false,"aborted":[],"ts":"2026-12-21T16:55:46.752Z"}
+{"agent":"content","reported":1,"degraded":false,"aborted":[],"ts":"2026-12-21T17:35:49.780Z"}
