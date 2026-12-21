@@ -95,12 +95,6 @@
     "title": "Software Engineer, Product Security - Security Automation (Remote)",
     "kind": "screened"
   },
-  "lead:harper": {
-    "firstSeen": "2026-09-22T11:41:49.252Z",
-    "label": "LEAD",
-    "title": "Harper",
-    "kind": "screened"
-  },
   "lead:thatchers cider": {
     "firstSeen": "2026-10-12T15:29:44.383Z",
     "label": "LEAD",
@@ -432,7 +426,7 @@
     "kind": "reported"
   },
   "lead:crowdstrike": {
-    "firstSeen": "2026-10-16T16:07:25.340Z",
+    "firstSeen": "2026-12-21T15:28:41.562Z",
     "label": "LEAD",
     "title": "CrowdStrike",
     "kind": "screened"
@@ -2586,7 +2580,7 @@
     "kind": "reported"
   },
   "lead:ethena": {
-    "firstSeen": "2026-11-26T16:56:29.150Z",
+    "firstSeen": "2026-12-21T15:28:41.562Z",
     "label": "LEAD",
     "title": "Ethena",
     "kind": "screened"
@@ -2688,7 +2682,7 @@
     "kind": "reported"
   },
   "lead:discord": {
-    "firstSeen": "2026-11-28T15:34:11.984Z",
+    "firstSeen": "2026-12-21T15:28:41.562Z",
     "label": "LEAD",
     "title": "Discord",
     "kind": "screened"
@@ -2790,7 +2784,7 @@
     "kind": "reported"
   },
   "lead:hims &#038; hers": {
-    "firstSeen": "2026-11-29T15:36:14.233Z",
+    "firstSeen": "2026-12-21T15:28:41.562Z",
     "label": "LEAD",
     "title": "hims &#038; hers",
     "kind": "screened"
@@ -2970,10 +2964,10 @@
     "kind": "reported"
   },
   "lead:eleos health": {
-    "firstSeen": "2026-12-02T02:37:14.492Z",
+    "firstSeen": "2026-12-21T15:28:41.562Z",
     "label": "LEAD",
     "title": "Eleos Health",
-    "kind": "screened"
+    "kind": "reported"
   },
   "lead:mural": {
     "firstSeen": "2026-12-02T02:37:14.492Z",
@@ -3636,13 +3630,13 @@
     "kind": "screened"
   },
   "https://news.ycombinator.com/item?id=50818380": {
-    "firstSeen": "2026-12-09T21:05:46.465Z",
+    "firstSeen": "2026-12-21T15:28:24.266Z",
     "label": "JOB",
     "title": "Senior Full Stack Developer (AI-first)",
     "kind": "screened"
   },
   "https://news.ycombinator.com/item?id=50812696": {
-    "firstSeen": "2026-12-09T21:05:46.465Z",
+    "firstSeen": "2026-12-21T15:28:24.266Z",
     "label": "JOB",
     "title": "Data Engineer",
     "kind": "screened"
@@ -3750,7 +3744,7 @@
     "kind": "screened"
   },
   "lead:alternative funding group (afg)": {
-    "firstSeen": "2026-12-10T22:49:51.388Z",
+    "firstSeen": "2026-12-21T15:28:41.562Z",
     "label": "LEAD",
     "title": "Alternative Funding Group (AFG)",
     "kind": "screened"
@@ -4312,5 +4306,77 @@
     "label": "LEAD",
     "title": "Glacier",
     "kind": "reported"
+  },
+  "https://remoteok.com/remote-jobs/remote-senior-manager-product-design-ai-buildertrend-1139332": {
+    "firstSeen": "2026-12-21T15:28:24.266Z",
+    "label": "JOB",
+    "title": "Senior Manager, Product Design - AI",
+    "kind": "screened"
+  },
+  "https://remoteok.com/remote-jobs/remote-staff-backend-engineer-python-ai-platform-evaluations-gitlab-1139294": {
+    "firstSeen": "2026-12-21T15:28:24.266Z",
+    "label": "JOB",
+    "title": "Staff Backend Engineer (Python), AI Platform: Evaluations",
+    "kind": "screened"
+  },
+  "https://remoteok.com/remote-jobs/remote-software-engineer-iii-ai-sdlc-engineer-remote-crowdstrike-1139276": {
+    "firstSeen": "2026-12-21T15:28:24.266Z",
+    "label": "JOB",
+    "title": "Software Engineer III - AI SDLC Engineer (Remote)",
+    "kind": "screened"
+  },
+  "https://remoteok.com/remote-jobs/remote-ai-solutions-specialist-editor-thomson-reuters-1139269": {
+    "firstSeen": "2026-12-21T15:28:24.266Z",
+    "label": "JOB",
+    "title": "AI Solutions Specialist Editor",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/170303-data-engineer-9": {
+    "firstSeen": "2026-12-21T15:28:24.266Z",
+    "label": "JOB",
+    "title": "Data Engineer",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/170297-qa-automation-engineer-oracle-erp": {
+    "firstSeen": "2026-12-21T15:28:24.266Z",
+    "label": "JOB",
+    "title": "QA Automation Engineer, Oracle ERP",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/170293-people-ai-operations-specialist": {
+    "firstSeen": "2026-12-21T15:28:24.266Z",
+    "label": "JOB",
+    "title": "People AI Operations Specialist",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/170290-sdet-agentic-ai-desktop-apps": {
+    "firstSeen": "2026-12-21T15:28:24.266Z",
+    "label": "JOB",
+    "title": "SDET, Agentic AI (Desktop Apps)",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/170238-senior-machine-learning-scientist-retention-product": {
+    "firstSeen": "2026-12-21T15:28:24.266Z",
+    "label": "JOB",
+    "title": "Senior Machine Learning Scientist, Retention & Product",
+    "kind": "screened"
+  },
+  "lead:highlevel": {
+    "firstSeen": "2026-12-21T15:28:41.562Z",
+    "label": "LEAD",
+    "title": "HighLevel",
+    "kind": "screened"
+  },
+  "lead:cookunity": {
+    "firstSeen": "2026-12-21T15:28:41.562Z",
+    "label": "LEAD",
+    "title": "CookUnity",
+    "kind": "screened"
+  },
+  "lead:lantern": {
+    "firstSeen": "2026-12-21T15:28:41.562Z",
+    "label": "LEAD",
+    "title": "Lantern",
+    "kind": "screened"
   }
 }
