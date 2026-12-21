@@ -3897,5 +3897,19 @@
     "citedSourceUrls": [],
     "score": 9,
     "createdAt": "2026-12-21T17:35:49.774Z"
+  },
+  "2026-12-21:afternoon": {
+    "date": "2026-12-21",
+    "slot": "afternoon",
+    "cycleDay": 16,
+    "theme": "Resilience Engineering",
+    "pillar": "SHOWCASE",
+    "topic": "How our fallback system works if a model goes down.",
+    "angle": "Showcasing our Multilingual Bot and RAG pipeline offers while highlighting enterprise uptime and our fallback system resilience.",
+    "xPost": "When your primary LLM goes down, your multilingual bots and RAG pipelines shouldn't. Our instant fallback architecture reroutes traffic in milliseconds so users never notice. Built for enterprise reliability. Let's talk about your setup. #EjenticAI #AIAgents",
+    "linkedinPost": "When deploying enterprise Multilingual Bots or RAG pipelines, relying on a single model endpoint is a major single point of failure. If your primary LLM goes down during a customer interaction, your business operations shouldn't stall.\n\nThat is why our architecture is built with instant fallback resilience. If your primary model experiences latency spikes or outages, traffic reroutes to a secondary backup model in milliseconds.\n\nThe end user never notices a disruption. Your multilingual support continues seamlessly, and your knowledge retrieval pipelines stay online when you need them most.\n\nWe build production-ready automation and intelligent agents engineered for continuous enterprise uptime.\n\nReady to secure your AI infrastructure?\n\n#EjenticAI #AIAgents #Automation #EnterpriseAI #AIEngineering",
+    "citedSourceUrls": [],
+    "score": 9,
+    "createdAt": "2026-12-21T21:37:55.736Z"
   }
 }
