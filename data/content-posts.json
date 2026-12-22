@@ -3941,5 +3941,21 @@
     "citedSourceUrls": [],
     "score": 9,
     "createdAt": "2026-12-22T15:34:28.195Z"
+  },
+  "2026-12-22:afternoon": {
+    "date": "2026-12-22",
+    "slot": "afternoon",
+    "cycleDay": 17,
+    "theme": "RAG, Internally",
+    "pillar": "SHOWCASE",
+    "topic": "Meet our multilingual support agent — how it switches between Pidgin, Hausa, Yoruba & Igbo mid-conversation.",
+    "angle": "Showcasing how our multilingual customer service agent handles seamless mid-conversation switching across Nigerian languages to deliver enterprise ROI.",
+    "xPost": "How does your support agent handle a customer switching from English to Pidgin mid-chat? Ours adapts instantly. See our multilingual agents in action: https://youtu.be/gbXhZMTdnkM #EjenticAI #AIAgents",
+    "linkedinPost": "Enterprise customer service in Africa needs to reflect how people actually speak. A customer might start a conversation in English, switch to Nigerian Pidgin to make a point, and transition to Yoruba or Igbo seamlessly.\n\nHere is what that looks like in practice with our autonomous multilingual support agents:\n\nUser: \"Hi, I need help tracking my delivery.\" (English)\nAgent: \"Hello! I can help with that. Wetin be your order number?\" (Pidgin)\nUser: \"E dey here, 45892.\" (Pidgin)\nAgent: \"E ma se, I don see am. Your package dey transit and go arrive tomorrow morning.\"\n\nBuilt for websites, apps, and social media, these agents greet clients, answer questions, log complaints, and capture leads while respecting local context. They ensure your business never loses a customer to language barriers.\n\nWatch our agents in action: https://youtu.be/gbXhZMTdnkM\n\nBook a free consultation\n\n#EjenticAI #AIAgents #CustomerExperience #TechInAfrica #BuildInNigeria",
+    "citedSourceUrls": [
+      "https://youtu.be/gbXhZMTdnkM"
+    ],
+    "score": 9,
+    "createdAt": "2026-12-22T19:52:46.008Z"
   }
 }
