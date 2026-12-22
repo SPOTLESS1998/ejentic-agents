@@ -3927,5 +3927,19 @@
     ],
     "score": 9,
     "createdAt": "2026-12-22T00:23:24.923Z"
+  },
+  "2026-12-22:morning": {
+    "date": "2026-12-22",
+    "slot": "morning",
+    "cycleDay": 17,
+    "theme": "RAG, Internally",
+    "pillar": "EDUCATE",
+    "topic": "Anatomy of a RAG pipeline: from PDF to instant answers.",
+    "angle": "Explaining the practical mechanics of a RAG pipeline from PDF to vector database storage to retrieval, ensuring private enterprise documents are queried securely without data leaks.",
+    "xPost": "Ever wonder how a messy 50-page PDF becomes an instant, precise answer in seconds? It's not magic—it's chunking, vector embeddings, and a secure RAG pipeline at work. Stop guessing, start searching securely. #EjenticAI #RAG",
+    "linkedinPost": "Picture this: a new hire needs to find a specific compliance rule buried inside a 200-page internal PDF, but sending sensitive company data to a public AI model is a hard no. How do you solve this without building a search tool from scratch?\n\nThe answer lies in a Retrieval-Augmented Generation pipeline. Here is the anatomy of how it actually works from end to end:\n\nFirst, raw documents are sliced into manageable text chunks. Next, those pieces are converted into numerical vector embeddings that capture deep semantic meaning. These vectors are then indexed and stored in a secure database.\n\nWhen a user asks a question, the system retrieves only the most relevant chunks. The language model then crafts an accurate answer grounded strictly in those sources, complete with citations.\n\nWhen implemented with proper data governance, your team can query private SOPs and confidential files safely, eliminating guesswork and hallucinations.\n\nHow is your team currently handling internal knowledge retrieval?\n\n#EjenticAI #AIAgents #RAG #AIAutomation #FutureOfWork",
+    "citedSourceUrls": [],
+    "score": 9,
+    "createdAt": "2026-12-22T15:34:28.195Z"
   }
 }
