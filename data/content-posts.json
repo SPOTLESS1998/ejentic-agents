@@ -3911,5 +3911,21 @@
     "citedSourceUrls": [],
     "score": 9,
     "createdAt": "2026-12-21T21:37:55.736Z"
+  },
+  "2026-12-22:evening": {
+    "date": "2026-12-22",
+    "slot": "evening",
+    "cycleDay": 17,
+    "theme": "RAG, Internally",
+    "pillar": "INSPIRE",
+    "topic": "Elena Rodriguez on evaluating AI before it ships.",
+    "angle": "Grounding 2026 AI trends in Elena Rodriguez's philosophy of rigorous pre-shipment evaluation and ethical deployment.",
+    "xPost": "We don't just ship AI and hope for the best. As our Lead ML Engineer Elena Rodriguez says, 'We test agents like pilots — simulations before passengers.' #EjenticAI #EthicalAI",
+    "linkedinPost": "By 2026, generative AI is becoming standard across industries, but success relies entirely on how we build and test these systems. Too many deployments rush forward, treating AI as a quick fix rather than a permanent operational shift.\n\nAt Ejentic AI, our approach is rooted in responsibility. We believe Africa can lead the world in AI by building human-centric systems that augment our people instead of replacing them.\n\nThat means rigorous testing before anything goes live. As our Lead ML Engineer Elena Rodriguez puts it: 'We test agents like pilots — simulations before passengers.' Evaluation, bias checks, and data hygiene aren't afterthoughts; they are a moral duty.\n\nHow is your organization evaluating its AI systems before they meet your customers?\n\n#EjenticAI #EthicalAI #FutureOfWork #AfricanInnovation #AIAgents",
+    "citedSourceUrls": [
+      "https://www.linkedin.com/pulse/ai-customer-service-trends-watch-2026-stratablue-wivke"
+    ],
+    "score": 9,
+    "createdAt": "2026-12-22T00:23:24.923Z"
   }
 }
