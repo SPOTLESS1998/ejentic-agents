@@ -2160,7 +2160,7 @@
     "kind": "reported"
   },
   "lead:customer.io": {
-    "firstSeen": "2026-11-14T13:34:21.410Z",
+    "firstSeen": "2026-12-22T14:06:10.292Z",
     "label": "LEAD",
     "title": "Customer.io",
     "kind": "screened"
@@ -2328,7 +2328,7 @@
     "kind": "screened"
   },
   "https://jobicy.com/jobs/163629-applied-ai-data-scientist": {
-    "firstSeen": "2026-11-21T14:41:18.946Z",
+    "firstSeen": "2026-12-22T14:06:00.578Z",
     "label": "JOB",
     "title": "Applied AI Data Scientist",
     "kind": "screened"
@@ -2760,7 +2760,7 @@
     "kind": "reported"
   },
   "lead:trm labs": {
-    "firstSeen": "2026-11-29T15:36:14.233Z",
+    "firstSeen": "2026-12-22T14:06:10.292Z",
     "label": "LEAD",
     "title": "TRM Labs",
     "kind": "screened"
@@ -3756,10 +3756,10 @@
     "kind": "screened"
   },
   "lead:thumbtack": {
-    "firstSeen": "2026-12-10T22:49:51.388Z",
+    "firstSeen": "2026-12-22T14:06:10.292Z",
     "label": "LEAD",
     "title": "Thumbtack",
-    "kind": "screened"
+    "kind": "reported"
   },
   "lead:cuebox": {
     "firstSeen": "2026-12-10T22:49:51.388Z",
@@ -4378,5 +4378,101 @@
     "label": "LEAD",
     "title": "Lantern",
     "kind": "screened"
+  },
+  "https://remoteok.com/remote-jobs/remote-sr-automation-qa-engineer-thomson-reuters-1139357": {
+    "firstSeen": "2026-12-22T14:06:00.578Z",
+    "label": "JOB",
+    "title": "Sr. Automation QA Engineer",
+    "kind": "screened"
+  },
+  "https://remoteok.com/remote-jobs/remote-sr-director-technical-program-management-ai-systems-remote-crowdstrike-1139352": {
+    "firstSeen": "2026-12-22T14:06:00.578Z",
+    "label": "JOB",
+    "title": "Sr. Director, Technical Program Management - AI Systems (Remote)",
+    "kind": "screened"
+  },
+  "https://remoteok.com/remote-jobs/remote-manager-senior-manager-forward-deployed-engineering-databricks-1139346": {
+    "firstSeen": "2026-12-22T14:06:00.578Z",
+    "label": "JOB",
+    "title": "Manager/Senior Manager, Forward Deployed Engineering",
+    "kind": "screened"
+  },
+  "https://remoteok.com/remote-jobs/remote-sr-machine-learning-scientist-r14403-oportun-1139344": {
+    "firstSeen": "2026-12-22T14:06:00.578Z",
+    "label": "JOB",
+    "title": "Sr. Machine Learning Scientist (R14403)",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/170426-senior-forward-deployed-engineer-digital-ai-sovereignty": {
+    "firstSeen": "2026-12-22T14:06:00.578Z",
+    "label": "JOB",
+    "title": "Senior Forward-Deployed Engineer, Digital & AI Sovereignty",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/170403-senior-ai-engineer-talent": {
+    "firstSeen": "2026-12-22T14:06:00.578Z",
+    "label": "JOB",
+    "title": "Senior AI Engineer - Talent",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/170379-principal-machine-learning-engineer-data-mining": {
+    "firstSeen": "2026-12-22T14:06:00.578Z",
+    "label": "JOB",
+    "title": "Principal Machine Learning Engineer, Data Mining",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/170378-engineering-manager-machine-learning-lidar-perception": {
+    "firstSeen": "2026-12-22T14:06:00.578Z",
+    "label": "JOB",
+    "title": "Engineering Manager, Machine Learning – LiDAR Perception",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/170359-ai-solutions-engineer-public-sector-2": {
+    "firstSeen": "2026-12-22T14:06:00.578Z",
+    "label": "JOB",
+    "title": "AI Solutions Engineer, Public Sector",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/163658-senior-data-scientist-applied-ml": {
+    "firstSeen": "2026-12-22T14:06:00.578Z",
+    "label": "JOB",
+    "title": "Senior Data Scientist (Applied ML)",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/163656-sr-data-scientist-forward-deployed": {
+    "firstSeen": "2026-12-22T14:06:00.578Z",
+    "label": "JOB",
+    "title": "Sr. Data Scientist, Forward-Deployed",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/163663-senior-technical-product-manager-ai": {
+    "firstSeen": "2026-12-22T14:06:00.578Z",
+    "label": "JOB",
+    "title": "Senior Technical Product Manager, AI",
+    "kind": "screened"
+  },
+  "lead:oportun": {
+    "firstSeen": "2026-12-22T14:06:10.292Z",
+    "label": "LEAD",
+    "title": "Oportun",
+    "kind": "screened"
+  },
+  "lead:motional": {
+    "firstSeen": "2026-12-22T14:06:10.292Z",
+    "label": "LEAD",
+    "title": "Motional",
+    "kind": "screened"
+  },
+  "lead:torc robotics": {
+    "firstSeen": "2026-12-22T14:06:10.292Z",
+    "label": "LEAD",
+    "title": "Torc Robotics",
+    "kind": "screened"
+  },
+  "lead:spark advisors": {
+    "firstSeen": "2026-12-22T14:06:10.292Z",
+    "label": "LEAD",
+    "title": "Spark Advisors",
+    "kind": "reported"
   }
 }
