@@ -3991,5 +3991,19 @@
     ],
     "score": 8,
     "createdAt": "2026-12-23T19:32:09.239Z"
+  },
+  "2026-12-23:evening": {
+    "date": "2026-12-23",
+    "slot": "evening",
+    "cycleDay": 18,
+    "theme": "How We Test",
+    "pillar": "INSPIRE",
+    "topic": "Sarah Jenkins on designing conversations, not screens.",
+    "angle": "Sarah Jenkins' philosophy on designing conversations over screens aligns with Ejentic AI's human-centric vision for African-led technology.",
+    "xPost": "\"AI should feel invisible and effortless. We're designing conversations, not screens.\" - Sarah Jenkins, Head of Design & Experience. #EjenticAI #FutureOfWork",
+    "linkedinPost": "We spend our lives staring at screens, tapping buttons, and navigating complex interfaces just to get basic tasks done.\n\nAt Ejentic AI, our Head of Design & Experience, Sarah Jenkins, believes it should be different. She is obsessed with the idea that AI should feel invisible and effortless. Conversations, not screens.\n\nWhen our autonomous agents greet a customer in English, Nigerian Pidgin, Hausa, Yoruba, or Igbo, they aren't forcing people to adapt to rigid software. They meet people where they already are: in natural dialogue.\n\nThis is the heart of our Wakanda-inspired vision. We are building ethical, human-centric systems in Nigeria that respect our data, speak our languages, and augment our people instead of replacing them.\n\nHow can your business make technology feel more human this week?\n\n#EjenticAI #AIAgents #AfricanTech #CustomerExperience #WakandaForever",
+    "citedSourceUrls": [],
+    "score": 9,
+    "createdAt": "2026-12-23T22:48:35.210Z"
   }
 }
