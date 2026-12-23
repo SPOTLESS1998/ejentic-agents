@@ -3974,5 +3974,22 @@
     ],
     "score": 9,
     "createdAt": "2026-12-23T15:31:09.121Z"
+  },
+  "2026-12-23:afternoon": {
+    "date": "2026-12-23",
+    "slot": "afternoon",
+    "cycleDay": 18,
+    "theme": "How We Test",
+    "pillar": "SHOWCASE",
+    "topic": "The agent toolbox we reach for (and why the boring choice usually wins).",
+    "angle": "Using insights on LLM cost optimization and intelligent routing to show why reliable, boring components win in our enterprise agent stacks.",
+    "xPost": "That $500 beta chatbot easily scales to $15k/month if you route every simple query to an expensive model. We build agent stacks that use intelligent routing and caching to cut waste by up to 60%. Boring, reliable choices win. #EjenticAI #AIAgents",
+    "linkedinPost": "When businesses first deploy AI agents, they often start with an expensive, all-in-one model for every single query. That chatbot that cost $500 in beta quietly balloons to $15,000 a month at scale. Finance notices.\n\nThe fix isn't hype or complex rewrites. It is boring, disciplined engineering. At Ejentic AI, the agent toolbox we reach for relies on intelligent model routing, strict context caps, caching, and robust fallbacks.\n\nSimple tasks like FAQ lookups go to smaller, faster models. Medium and complex queries escalate only when necessary. By optimizing the whole workflow instead of burning tokens on redundant calls, production teams routinely cut operational costs by 40 to 60 percent without sacrificing response quality.\n\nAs our Chief Architect David Chen emphasizes, resilient systems rely on graceful degradation and clean unit economics, not runaway token spend.\n\nBook a free consultation\n\n#EjenticAI #AIAgents #Automation #AIAutomation #ROI",
+    "citedSourceUrls": [
+      "https://harnessrouter.ai/blog/llm-cost-optimization",
+      "https://www.ai-agentsplus.com/blog/ai-agent-cost-optimization-strategies-2026"
+    ],
+    "score": 8,
+    "createdAt": "2026-12-23T19:32:09.239Z"
   }
 }
