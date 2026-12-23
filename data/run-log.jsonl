@@ -450,3 +450,4 @@
 {"agent":"research","found":30,"screened":10,"reported":3,"degraded":false,"aborted":[],"ts":"2026-12-22T14:43:09.200Z"}
 {"agent":"content","reported":1,"degraded":false,"aborted":[],"ts":"2026-12-22T15:34:28.200Z"}
 {"agent":"content","reported":1,"degraded":false,"aborted":[],"ts":"2026-12-22T19:52:46.014Z"}
+{"agent":"job","found":37,"screened":14,"reported":3,"degraded":false,"aborted":[],"ts":"2026-12-23T13:52:39.095Z"}

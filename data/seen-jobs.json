@@ -618,7 +618,7 @@
     "kind": "reported"
   },
   "lead:smithrx": {
-    "firstSeen": "2026-10-18T11:09:24.930Z",
+    "firstSeen": "2026-12-23T13:52:37.630Z",
     "label": "LEAD",
     "title": "SmithRx",
     "kind": "reported"
@@ -2982,7 +2982,7 @@
     "kind": "reported"
   },
   "lead:quest analytics": {
-    "firstSeen": "2026-12-02T02:37:14.492Z",
+    "firstSeen": "2026-12-23T13:52:37.630Z",
     "label": "LEAD",
     "title": "Quest Analytics",
     "kind": "screened"
@@ -4474,5 +4474,77 @@
     "label": "LEAD",
     "title": "Spark Advisors",
     "kind": "reported"
+  },
+  "https://remoteok.com/remote-jobs/remote-principal-product-manager-ai-systems-remote-crowdstrike-1139401": {
+    "firstSeen": "2026-12-23T13:52:33.287Z",
+    "label": "JOB",
+    "title": "Principal Product Manager, AI Systems (Remote)",
+    "kind": "screened"
+  },
+  "https://remoteok.com/remote-jobs/remote-sr-data-scientist-ii-applied-ai-ml-remote-crowdstrike-1139400": {
+    "firstSeen": "2026-12-23T13:52:33.287Z",
+    "label": "JOB",
+    "title": "Sr. Data Scientist II, Applied AI/ML (Remote)",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/170810-principal-product-designer-ai-experience": {
+    "firstSeen": "2026-12-23T13:52:33.287Z",
+    "label": "JOB",
+    "title": "Principal Product Designer (AI Experience)",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/170781-engineering-manager-i-creatives-ai": {
+    "firstSeen": "2026-12-23T13:52:33.287Z",
+    "label": "JOB",
+    "title": "Engineering Manager I, Creatives AI",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/170747-senior-data-engineer-15": {
+    "firstSeen": "2026-12-23T13:52:33.287Z",
+    "label": "JOB",
+    "title": "Senior Data Engineer",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/170728-senior-software-engineer-ii-mobile-on-app-ads-ai-native": {
+    "firstSeen": "2026-12-23T13:52:33.287Z",
+    "label": "JOB",
+    "title": "Senior Software Engineer II, Mobile - On App Ads (AI Native)",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/170723-senior-site-reliability-engineer-ii-infrastructure-ai-native": {
+    "firstSeen": "2026-12-23T13:52:33.287Z",
+    "label": "JOB",
+    "title": "Senior Site Reliability Engineer II, Infrastructure (AI Native)",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/170711-senior-data-engineer-ads-data-ai-native-2": {
+    "firstSeen": "2026-12-23T13:52:33.287Z",
+    "label": "JOB",
+    "title": "Senior Data Engineer, Ads Data (AI Native)",
+    "kind": "screened"
+  },
+  "lead:xsolla": {
+    "firstSeen": "2026-12-23T13:52:37.630Z",
+    "label": "LEAD",
+    "title": "Xsolla",
+    "kind": "screened"
+  },
+  "lead:panopto": {
+    "firstSeen": "2026-12-23T13:52:37.630Z",
+    "label": "LEAD",
+    "title": "Panopto",
+    "kind": "reported"
+  },
+  "lead:tekion": {
+    "firstSeen": "2026-12-23T13:52:37.630Z",
+    "label": "LEAD",
+    "title": "Tekion",
+    "kind": "reported"
+  },
+  "lead:ramp": {
+    "firstSeen": "2026-12-23T13:52:37.630Z",
+    "label": "LEAD",
+    "title": "Ramp",
+    "kind": "screened"
   }
 }
