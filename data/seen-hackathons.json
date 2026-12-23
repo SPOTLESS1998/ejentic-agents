@@ -1,14 +1,4 @@
 {
-  "https://api-cloud-ai-hackathon-2026.devpost.com": {
-    "firstSeen": "2026-09-23T12:47:07.585Z",
-    "label": "HACKATHON",
-    "title": "DevNetwork [API + Cloud + AI] Hackathon 2026: Join the nation's ..."
-  },
-  "https://ethglobal.com/showcase?events=agents": {
-    "firstSeen": "2026-09-23T12:47:07.585Z",
-    "label": "HACKATHON",
-    "title": "Find a Project - ETHGlobal"
-  },
   "https://www.encodeclub.com/programmes/kites-hackathon-ai-agentic-economy": {
     "firstSeen": "2026-09-25T12:48:23.670Z",
     "label": "HACKATHON",
@@ -1398,5 +1388,65 @@
     "firstSeen": "2026-12-21T16:55:45.083Z",
     "label": "HACKATHON",
     "title": "xAI hackathon, 500 handpicked devs. 1st place winners for each track include an all-expenses trip to Starship launch, that prize feels out of this world, this is cool😗"
+  },
+  "https://dev.meta.ai/events/global-hackathon": {
+    "firstSeen": "2026-12-23T14:56:32.595Z",
+    "label": "HACKATHON",
+    "title": "Win $1M: Meta Global AI Developer Hackathon"
+  },
+  "https://www.instagram.com/p/da47xgwti1y": {
+    "firstSeen": "2026-12-23T14:56:32.595Z",
+    "label": "HACKATHON",
+    "title": "KNOTiC on Instagram: \"*⚠️ Stop scrolling. This could be your biggest AI project of 2026.* A ..."
+  },
+  "https://www.xprize.org/news/xprize-launches-hackathon-with-2-million-prize-pool-backed-by-google": {
+    "firstSeen": "2026-12-23T14:56:32.595Z",
+    "label": "HACKATHON",
+    "title": "XPRIZE Launches Hackathon With $2 Million Prize Pool, Backed by Google"
+  },
+  "https://www.hackathonradar.com/database/hackathon/personal-agents-hackathon-2026": {
+    "firstSeen": "2026-12-23T14:56:32.595Z",
+    "label": "HACKATHON",
+    "title": "Personal Agents Hackathon — Dates & Registration"
+  },
+  "https://dorahacks.io/hackathon/portaldot-online-s1/detail": {
+    "firstSeen": "2026-12-23T14:56:32.595Z",
+    "label": "HACKATHON",
+    "title": "Portaldot Online Mini Hackathon S1"
+  },
+  "https://github.com/nickvanzo/hackathon-eth-global-2026": {
+    "firstSeen": "2026-12-23T14:56:32.595Z",
+    "label": "HACKATHON",
+    "title": "hackathon-eth-global-2026 - NickVanzo"
+  },
+  "https://ethglobal.com/showcase?events=agents&page=6": {
+    "firstSeen": "2026-12-23T14:56:32.595Z",
+    "label": "HACKATHON",
+    "title": "Find a Project"
+  },
+  "https://ethglobal.com/showcase?q=uma": {
+    "firstSeen": "2026-12-23T14:56:32.595Z",
+    "label": "HACKATHON",
+    "title": "Find a Project"
+  },
+  "https://ethglobal.com/showcase?categories=identity_credentials": {
+    "firstSeen": "2026-12-23T14:56:32.595Z",
+    "label": "HACKATHON",
+    "title": "Identity & Credentials"
+  },
+  "https://x-hackathon.devpost.com": {
+    "firstSeen": "2026-12-23T14:56:32.595Z",
+    "label": "HACKATHON",
+    "title": "Hackathon X: Create a crypto app with its own unique voting for changes feature - Devpost"
+  },
+  "https://www.instagram.com/p/dgnn2s2d9f-": {
+    "firstSeen": "2026-12-23T14:56:32.595Z",
+    "label": "HACKATHON",
+    "title": "3 high-value AI opportunities are opening or closing right now—and waiting to \"feel ready\" is ..."
+  },
+  "https://x.com/sirhi_talk": {
+    "firstSeen": "2026-12-23T14:56:32.595Z",
+    "label": "HACKATHON",
+    "title": "Sir Hi | Echoes (@SirHi_Talk) / X"
   }
 }
