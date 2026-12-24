@@ -131,12 +131,6 @@
     "title": "Technical Product Lead AI Finance App",
     "kind": "screened"
   },
-  "lead:sleek": {
-    "firstSeen": "2026-09-25T11:53:58.803Z",
-    "label": "LEAD",
-    "title": "Sleek",
-    "kind": "reported"
-  },
   "lead:extrahop": {
     "firstSeen": "2026-11-15T13:57:41.874Z",
     "label": "LEAD",
@@ -3912,7 +3906,7 @@
     "kind": "reported"
   },
   "https://news.ycombinator.com/item?id=50880351": {
-    "firstSeen": "2026-12-13T21:41:50.658Z",
+    "firstSeen": "2026-12-24T13:56:25.712Z",
     "label": "JOB",
     "title": "AI Writing Specialist",
     "kind": "screened"
@@ -4545,6 +4539,72 @@
     "firstSeen": "2026-12-23T13:52:37.630Z",
     "label": "LEAD",
     "title": "Ramp",
+    "kind": "screened"
+  },
+  "https://remoteok.com/remote-jobs/remote-vp-ai-safety-crowdstrike-1139454": {
+    "firstSeen": "2026-12-24T13:56:25.712Z",
+    "label": "JOB",
+    "title": "VP, AI Safety",
+    "kind": "screened"
+  },
+  "https://remoteok.com/remote-jobs/remote-senior-forward-deployed-engineer-vultr-1139451": {
+    "firstSeen": "2026-12-24T13:56:25.712Z",
+    "label": "JOB",
+    "title": "Senior Forward Deployed Engineer",
+    "kind": "screened"
+  },
+  "https://remoteok.com/remote-jobs/remote-solutions-engineer-management-india-bangalore-remote-broadcom-1139438": {
+    "firstSeen": "2026-12-24T13:56:25.712Z",
+    "label": "JOB",
+    "title": "Solutions Engineer Management (India, Bangalore, Remote)",
+    "kind": "screened"
+  },
+  "https://remoteok.com/remote-jobs/remote-audit-accounting-ai-solutions-specialist-thomson-reuters-1139431": {
+    "firstSeen": "2026-12-24T13:56:25.712Z",
+    "label": "JOB",
+    "title": "Audit/Accounting AI Solutions Specialist",
+    "kind": "screened"
+  },
+  "https://remoteok.com/remote-jobs/remote-senior-data-scientist-go-to-market-strategy-transformation-red-hat-1139424": {
+    "firstSeen": "2026-12-24T13:56:25.712Z",
+    "label": "JOB",
+    "title": "Senior Data Scientist, Go-To-Market Strategy & Transformation",
+    "kind": "screened"
+  },
+  "https://remoteok.com/remote-jobs/remote-manager-ai-implementation-firm-library-integrations-thomson-reuters-1139421": {
+    "firstSeen": "2026-12-24T13:56:25.712Z",
+    "label": "JOB",
+    "title": "Manager, AI Implementation (Firm Library & Integrations)",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/171138-forward-deployed-engineer-payments": {
+    "firstSeen": "2026-12-24T13:56:25.712Z",
+    "label": "JOB",
+    "title": "Forward Deployed Engineer, Payments",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/171104-associate-technical-architect-ai-agents": {
+    "firstSeen": "2026-12-24T13:56:25.712Z",
+    "label": "JOB",
+    "title": "Associate Technical Architect (AI Agents)",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/171094-account-executive-ai-specialist": {
+    "firstSeen": "2026-12-24T13:56:25.712Z",
+    "label": "JOB",
+    "title": "Account Executive (AI Specialist)",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/171061-ai-scientist": {
+    "firstSeen": "2026-12-24T13:56:25.712Z",
+    "label": "JOB",
+    "title": "AI Scientist",
+    "kind": "screened"
+  },
+  "lead:procurement sciences": {
+    "firstSeen": "2026-12-24T13:56:27.092Z",
+    "label": "LEAD",
+    "title": "Procurement Sciences",
     "kind": "screened"
   }
 }
