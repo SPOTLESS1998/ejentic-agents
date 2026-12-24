@@ -1,14 +1,4 @@
 {
-  "https://monday.com/blog/ai-agents/ai-agent-frameworks": {
-    "firstSeen": "2026-09-25T12:25:29.424Z",
-    "label": "RESEARCH",
-    "title": "AI agent frameworks that actually work for cross-functional teams in 2026"
-  },
-  "https://alpacked.io/blog/llm-deployment-cost-optimization": {
-    "firstSeen": "2026-09-25T12:25:29.424Z",
-    "label": "RESEARCH",
-    "title": "LLM Deployment Cost Optimization in 2026 - Alpacked"
-  },
   "https://www.youtube.com/watch?v=eykptpwindo&vl=en-us": {
     "firstSeen": "2026-09-27T12:35:07.798Z",
     "label": "RESEARCH",
@@ -1403,5 +1393,50 @@
     "firstSeen": "2026-12-23T14:31:13.318Z",
     "label": "RESEARCH",
     "title": "5 Most In-Demand AI Automations to Sell in 2026"
+  },
+  "https://shop.zimaspace.com/blogs/tech-ai-hub/top-10-ai-agent-frameworks-worth-trying-in-2026?srsltid=ay6e961ovf_ajmluyappjha3safrbkyi_vnpguph16px2cc5n_sx2drw": {
+    "firstSeen": "2026-12-24T14:31:27.307Z",
+    "label": "RESEARCH",
+    "title": "10 Best AI Agent Frameworks Worth Trying in 2026"
+  },
+  "https://salesone.now/learn/ai-automation-agency-clients": {
+    "firstSeen": "2026-12-24T14:31:27.307Z",
+    "label": "RESEARCH",
+    "title": "How to Get Clients for an AI Automation Agency"
+  },
+  "https://www.arvani-media.com/blog/ai-automation-agency-case-studies-5-real-agencies-earning-10kmonth-in-2026": {
+    "firstSeen": "2026-12-24T14:31:27.307Z",
+    "label": "RESEARCH",
+    "title": "5 Real Agencies Earning $10K+/Month in 2026"
+  },
+  "https://ecorpit.com/enterprise-ai-agents-production-use-cases-2026": {
+    "firstSeen": "2026-12-24T14:31:27.307Z",
+    "label": "RESEARCH",
+    "title": "7 enterprise AI agent use cases in production (2026)"
+  },
+  "https://www.tommasomariaricci.com/blog/ai-for-customer-service-guide-2026": {
+    "firstSeen": "2026-12-24T14:31:27.307Z",
+    "label": "RESEARCH",
+    "title": "AI for Customer Service: 2026 Costs, ROI and Real Limits"
+  },
+  "https://www.reddit.com/r/ai_agents/comments/1vl996j/we_reviewed_18_enterprise_ai_adoption_reports": {
+    "firstSeen": "2026-12-24T14:31:27.307Z",
+    "label": "RESEARCH",
+    "title": "We reviewed 18 enterprise AI adoption reports. Here's ..."
+  },
+  "https://www.maviklabs.com/blog/llm-cost-optimization-2026": {
+    "firstSeen": "2026-12-24T14:31:27.307Z",
+    "label": "RESEARCH",
+    "title": "LLM Cost Optimization in 2026: Routing, Caching, and ..."
+  },
+  "https://alicelabs.ai/en/insights/llm-cost-optimization-2026": {
+    "firstSeen": "2026-12-24T14:31:27.307Z",
+    "label": "RESEARCH",
+    "title": "LLM Cost Optimization 2026: Playbook With Real Prices"
+  },
+  "https://www.thanexasolutions.com/blog/how-ai-automation-is-changing-small-businesses-2026": {
+    "firstSeen": "2026-12-24T14:31:27.307Z",
+    "label": "RESEARCH",
+    "title": "AI Automation Trends for Small Business 2026: 3 Real Builds"
   }
 }
