@@ -4019,5 +4019,21 @@
     "citedSourceUrls": [],
     "score": 8,
     "createdAt": "2026-12-24T15:26:13.065Z"
+  },
+  "2026-12-24:afternoon": {
+    "date": "2026-12-24",
+    "slot": "afternoon",
+    "cycleDay": 19,
+    "theme": "Security Choices",
+    "pillar": "SHOWCASE",
+    "topic": "From missed message to booked call: anatomy of our lead concierge.",
+    "angle": "Detailing the step-by-step anatomy of our Inbound Lead Concierge from missed message to booked call, focusing on real-time intent qualification and calendar booking.",
+    "xPost": "From missed message to booked call: see how our Inbound Lead Concierge greets visitors 24/7, qualifies intent, and routes high-value prospects instantly. #EjenticAI #AIAgents",
+    "linkedinPost": "Every missed visitor on your website is lost revenue. Here is the exact anatomy of our Inbound Lead Concierge and how it turns traffic into booked calls automatically.\n\nFirst, a prospect lands on your site after hours. Instead of hitting a dead form, our autonomous agent greets them instantly and naturally. Second, it assesses intent in real time, asking the right qualifying questions based on your specific business criteria.\n\nThird, once high-value intent is confirmed, the agent syncs with your calendar and CRM, booking the consultation directly without human delay. No friction, no waiting until morning, and zero lost leads.\n\nWe build resilient systems with graceful fallbacks so every interaction remains seamless and reliable.\n\nAre you ready to stop losing leads to static contact forms?",
+    "citedSourceUrls": [
+      "https://chaseai.io/blog/how-to-start-ai-automation-agency-2026"
+    ],
+    "score": 6,
+    "createdAt": "2026-12-24T19:28:49.179Z"
   }
 }
