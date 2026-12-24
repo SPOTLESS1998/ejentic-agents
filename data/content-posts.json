@@ -4035,5 +4035,19 @@
     ],
     "score": 6,
     "createdAt": "2026-12-24T19:28:49.179Z"
+  },
+  "2026-12-24:evening": {
+    "date": "2026-12-24",
+    "slot": "evening",
+    "cycleDay": 19,
+    "theme": "Security Choices",
+    "pillar": "INSPIRE",
+    "topic": "David Chen on the unglamorous work: logs, retries, uptime.",
+    "angle": "Connecting David Chen's focus on foundational reliability—logs, retries, and uptime—to the realities of operational stability in AI deployments.",
+    "xPost": "Reliability isn't flashy. As our Chief Architect David Chen says, it's a thousand boring decisions done right: logs, retries, uptime. That’s how we build trust. #EjenticAI #FutureOfWork",
+    "linkedinPost": "In the world of AI, the flashy demos get all the attention. But true infrastructure is built in the quiet spaces.\n\nOur Chief Architect, David Chen, often reminds us of the unglamorous work that keeps systems running: deep logs, resilient retries, and relentless uptime. When you are automating critical business workflows, there is no room for elegant failures.\n\nReliability isn't a single feature. It is a thousand boring decisions done right, day after day. That is the standard we hold ourselves to at Ejentic AI as we build systems that augment our people.\n\nWhat unglamorous behind-the-scenes work keeps your operations running smoothly?\n\n#EjenticAI #AIAgents #FutureOfWork #EthicalAI #TechInAfrica",
+    "citedSourceUrls": [],
+    "score": 9,
+    "createdAt": "2026-12-24T22:44:31.003Z"
   }
 }
