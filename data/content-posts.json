@@ -4005,5 +4005,19 @@
     "citedSourceUrls": [],
     "score": 9,
     "createdAt": "2026-12-23T22:48:35.210Z"
+  },
+  "2026-12-24:morning": {
+    "date": "2026-12-24",
+    "slot": "morning",
+    "cycleDay": 19,
+    "theme": "Security Choices",
+    "pillar": "EDUCATE",
+    "topic": "Air-gapped vs. cloud RAG: choosing by risk, not hype.",
+    "angle": "Using cost optimization and risk assessment frameworks to guide security choices between cloud and air-gapped RAG systems.",
+    "xPost": "Should your company data live in the cloud or an air-gapped RAG vault? Base your security choice on data risk, not marketing hype. Regulated secrets belong in sealed environments; public knowledge thrives on scalable cloud. #EjenticAI #RAG",
+    "linkedinPost": "When building an internal knowledge base or RAG system, the biggest design choice isn't model size—it's security architecture.\n\nShould your company data live in the cloud or an air-gapped vault? The answer depends entirely on your risk profile, not industry hype.\n\nIf you handle regulated records, proprietary IP, or sensitive customer data, cloud-based retrieval exposes you to unnecessary risk. That calls for an air-gapped RAG vault: secure internal knowledge bases where employees can query private SOPs without data leaking outward.\n\nOn the other hand, for public knowledge and general operations, cloud routing and caching deliver speed and cost efficiency.\n\nSecurity architecture isn't one-size-fits-all. Match your infrastructure to your actual data risk level.\n\nHow is your organization balancing data security with AI adoption?\n\n#EjenticAI #RAG #EthicalAI #FutureOfWork #AIAutomation",
+    "citedSourceUrls": [],
+    "score": 8,
+    "createdAt": "2026-12-24T15:26:13.065Z"
   }
 }
