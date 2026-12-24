@@ -1,19 +1,4 @@
 {
-  "https://www.encodeclub.com/programmes/kites-hackathon-ai-agentic-economy": {
-    "firstSeen": "2026-09-25T12:48:23.670Z",
-    "label": "HACKATHON",
-    "title": "Kite AI Global Hackathon 2026 - Encode Club"
-  },
-  "https://www.kaggle.com/competitions/ai-builder-hackathon-2026": {
-    "firstSeen": "2026-09-25T12:48:23.670Z",
-    "label": "HACKATHON",
-    "title": "# AI Builder Hackathon 2026 | Kaggle"
-  },
-  "https://hackindia.org/2026/hackindia-ai-web3-builders-hackathon-2026": {
-    "firstSeen": "2026-09-25T12:48:23.670Z",
-    "label": "HACKATHON",
-    "title": "HackIndia AI & Web3 Builders Hackathon 2026"
-  },
   "https://www.youtube.com/watch?v=ffigbkepblu": {
     "firstSeen": "2026-09-27T13:06:25.016Z",
     "label": "HACKATHON",
@@ -1448,5 +1433,40 @@
     "firstSeen": "2026-12-23T14:56:32.595Z",
     "label": "HACKATHON",
     "title": "Sir Hi | Echoes (@SirHi_Talk) / X"
+  },
+  "https://overflow.sui.io": {
+    "firstSeen": "2026-12-24T14:53:33.157Z",
+    "label": "HACKATHON",
+    "title": "Sui | Overflow 2026"
+  },
+  "https://www.youtube.com/watch?v=r3mylgoigzs": {
+    "firstSeen": "2026-12-24T14:53:33.157Z",
+    "label": "HACKATHON",
+    "title": "Synthesis Hackathon AskJeev Demo"
+  },
+  "https://www.youtube.com/watch?v=6u8iekfh8j4": {
+    "firstSeen": "2026-12-24T14:53:33.157Z",
+    "label": "HACKATHON",
+    "title": "ColosseumPitchDeck"
+  },
+  "https://www.youtube.com/watch?v=kxc9vbokgfc": {
+    "firstSeen": "2026-12-24T14:53:33.157Z",
+    "label": "HACKATHON",
+    "title": "Blockchain 101 Marathon - Maggie Love"
+  },
+  "https://dorahacks.io/build/44921/milestones": {
+    "firstSeen": "2026-12-24T14:53:33.157Z",
+    "label": "HACKATHON",
+    "title": "SpartArena | Buidls"
+  },
+  "https://www.instagram.com/p/dhu4ixnlnmq": {
+    "firstSeen": "2026-12-24T14:53:33.157Z",
+    "label": "HACKATHON",
+    "title": "Hi Everyone pls welcome @AsiaWeb3Ai as our community ..."
+  },
+  "https://x.com/devpost/all": {
+    "firstSeen": "2026-12-24T14:53:33.157Z",
+    "label": "HACKATHON",
+    "title": "Devpost"
   }
 }

@@ -459,3 +459,4 @@
 {"agent":"content","reported":1,"degraded":false,"aborted":[],"ts":"2026-12-23T22:48:35.214Z"}
 {"agent":"job","found":34,"screened":12,"reported":0,"degraded":false,"aborted":[],"reason":"Nothing passed screening and link verification today.","ts":"2026-12-24T13:56:27.657Z"}
 {"agent":"research","found":30,"screened":9,"reported":5,"degraded":false,"aborted":[],"ts":"2026-12-24T14:31:30.699Z"}
+{"agent":"hackathon","found":28,"screened":7,"reported":2,"degraded":false,"aborted":[],"ts":"2026-12-24T14:53:34.730Z"}
