@@ -4066,5 +4066,19 @@
     ],
     "score": 9,
     "createdAt": "2026-12-25T15:28:46.477Z"
+  },
+  "2026-12-25:afternoon": {
+    "date": "2026-12-25",
+    "slot": "afternoon",
+    "cycleDay": 20,
+    "theme": "Clean Inputs, Trustworthy Outputs",
+    "pillar": "SHOWCASE",
+    "topic": "Workflow automation in the wild: Stripe + CRM + LLM, revisited step-by-step.",
+    "angle": "Using cost measurement and model routing principles from AI infrastructure to build efficient Stripe, CRM, and LLM automation pipelines with predictable ROI.",
+    "xPost": "Automating your backend shouldn't break the bank. Our Stripe + CRM + LLM workflows cut manual invoice reconciliation and lead routing down to seconds. Clean inputs, predictable unit economics. Book a free consultation #EjenticAI #AIAutomation",
+    "linkedinPost": "Most businesses lose money on automation because they treat every task with the most expensive model. When we build custom workflows like our Stripe + CRM + LLM pipelines—handling invoicing, lead routing, and reconciliation—we focus on clean inputs and strict unit economics.\n\nBy routing simple classification tasks to lighter models and reserving heavy compute only for complex reasoning, we help teams cut operational error rates and turnaround times without burning cash on redundant API calls.\n\nAs David Chen, our Chief Architect, notes, resilient systems require more than just hooking APIs together; they need graceful degradation, structured validation, and cost-aware execution.\n\nWant to see how an autonomous workflow can handle your back-office friction? Book a free consultation\n\n#EjenticAI #Automation #AIAutomation #FutureOfWork #ROI",
+    "citedSourceUrls": [],
+    "score": 9,
+    "createdAt": "2026-12-25T19:16:17.927Z"
   }
 }
