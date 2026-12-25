@@ -1,14 +1,4 @@
 {
-  "https://www.applykite.com/search/scholarships/master/all/computer-science": {
-    "firstSeen": "2026-09-26T11:42:51.446Z",
-    "label": "SCHOLARSHIP",
-    "title": "Master's Scholarships in computer science - ApplyKite"
-  },
-  "https://www.lanternpost.org/30-fully-funded-masters-scholarships-for-international-students-in-2026": {
-    "firstSeen": "2026-09-26T11:42:51.446Z",
-    "label": "SCHOLARSHIP",
-    "title": "30 Fully Funded Master's Scholarships for International ..."
-  },
   "https://www.facebook.com/scholarshiptab/videos/stop-scrolling-these-3-scholarships-could-pay-for-your-masters-degree-full-tuiti/1021561567322074": {
     "firstSeen": "2026-09-27T12:22:21.368Z",
     "label": "SCHOLARSHIP",
@@ -2213,5 +2203,30 @@
     "firstSeen": "2026-12-23T14:14:00.139Z",
     "label": "SCHOLARSHIP",
     "title": "Wellington Scholarship Program in New Zealand 2026 | Fully Funded"
+  },
+  "https://foreign.fulbrightonline.org/apply?country=nigeria": {
+    "firstSeen": "2026-12-25T14:13:09.537Z",
+    "label": "SCHOLARSHIP",
+    "title": "Foreign Fulbright Program - New Apply Page"
+  },
+  "https://foreign.fulbrightonline.org/about/foreign-student-program?country=nigeria": {
+    "firstSeen": "2026-12-25T14:13:09.537Z",
+    "label": "SCHOLARSHIP",
+    "title": "Fulbright Foreign Student Program"
+  },
+  "https://fulbrightprogram.org/apply": {
+    "firstSeen": "2026-12-25T14:13:09.537Z",
+    "label": "SCHOLARSHIP",
+    "title": "Apply for Fulbright and Explore Opportunities"
+  },
+  "https://www.utoronto.ca/news/u-t-deepen-collaboration-india-new-initiative-focused-ai-and-health": {
+    "firstSeen": "2026-12-25T14:13:09.537Z",
+    "label": "SCHOLARSHIP",
+    "title": "U of T to deepen collaboration in India with new initiative ..."
+  },
+  "https://www.facebook.com/100091911940560/posts/fully-funded-canada-scholarships-2026-top-opportunities-for-international-studen/870844195989304": {
+    "firstSeen": "2026-12-25T14:13:09.537Z",
+    "label": "SCHOLARSHIP",
+    "title": "Fully funded Canada scholarships 2026 for international ..."
   }
 }
