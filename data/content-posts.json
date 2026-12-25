@@ -4049,5 +4049,22 @@
     "citedSourceUrls": [],
     "score": 9,
     "createdAt": "2026-12-24T22:44:31.003Z"
+  },
+  "2026-12-25:morning": {
+    "date": "2026-12-25",
+    "slot": "morning",
+    "cycleDay": 20,
+    "theme": "Clean Inputs, Trustworthy Outputs",
+    "pillar": "EDUCATE",
+    "topic": "How we scrub prompt-injection and junk before AI ever sees it.",
+    "angle": "While 2026 agent frameworks like LangGraph and AutoGen connect LLMs to tools, production safety requires rigorous data hygiene—scrubbing prompts, honeypots, and hidden injections before the AI ever sees them.",
+    "xPost": "How do you stop prompt injections before an AI agent even reads them? At Ejentic AI, our Chief Architect David Chen designs resilient input pipelines that scrub payloads and hidden tokens. Clean inputs mean trustworthy outputs. #EjenticAI #AIAgents",
+    "linkedinPost": "As businesses adopt autonomous agents using frameworks like LangGraph and CrewAI, a core security challenge remains: what happens when untrusted user input meets an LLM? \n\nIf you don't sanitize your inputs, malicious payloads and hidden tokens can hijack your agentic workflows. That is why our Chief Architect, David Chen, focuses on building resilient systems with strict data hygiene.\n\nBefore any user prompt touches our LLM pipelines, it goes through rigorous scrubbing. We use honeypots, filter out injection payloads, and strip hidden tokens to ensure that the data entering the model is clean.\n\nAs our Lead ML Engineer Elena Rodriguez notes, evaluation and data hygiene are moral duties before shipping AI. Clean inputs lead to trustworthy outputs—protecting your private SOPs, customers, and business logic.\n\nHow is your team handling prompt security in your AI workflows today?\n\n#EjenticAI #AIAgents #EthicalAI #RAG #AIAutomation",
+    "citedSourceUrls": [
+      "https://www.analyticsvidhya.com/blog/2024/07/ai-agent-frameworks",
+      "https://www.datacamp.com/blog/best-ai-agents"
+    ],
+    "score": 9,
+    "createdAt": "2026-12-25T15:28:46.477Z"
   }
 }
