@@ -4080,5 +4080,19 @@
     "citedSourceUrls": [],
     "score": 9,
     "createdAt": "2026-12-25T19:16:17.927Z"
+  },
+  "2026-12-25:evening": {
+    "date": "2026-12-25",
+    "slot": "evening",
+    "cycleDay": 20,
+    "theme": "Clean Inputs, Trustworthy Outputs",
+    "pillar": "INSPIRE",
+    "topic": "Elena Rodriguez on data hygiene as a moral duty.",
+    "angle": "Connecting data hygiene to ethical AI design and operational resilience inspired by our Wakanda-inspired vision.",
+    "xPost": "Bad data in means biased answers out. Cleaning your data isn't just an engineering chore—it's a moral duty. #EjenticAI #EthicalAI",
+    "linkedinPost": "We talk a lot about agent frameworks, orchestration runtimes, and model capabilities. But building autonomous systems starts much closer to home.\n\nAs our Lead ML Engineer Elena Rodriguez puts it: data hygiene is a moral duty. \n\nWhen we deploy agents and RAG vaults for businesses across Nigeria and beyond, we know a simple rule: bad data in means biased, brittle answers out. Cleaning and structuring data isn't just an engineering chore. It is an ethical act that protects users, respects context, and ensures our systems augment people rather than mislead them.\n\nAI should be built with care, rooted in the realities of the communities it serves.\n\nHow is your team approaching data quality before scaling automation?\n\n#EjenticAI #EthicalAI #RAG #AIAgents #AfricanTech",
+    "citedSourceUrls": [],
+    "score": 9,
+    "createdAt": "2026-12-25T22:44:17.147Z"
   }
 }
