@@ -1050,10 +1050,10 @@
     "kind": "screened"
   },
   "lead:gitlab": {
-    "firstSeen": "2026-10-26T13:07:26.156Z",
+    "firstSeen": "2026-12-26T13:09:19.641Z",
     "label": "LEAD",
     "title": "GitLab",
-    "kind": "reported"
+    "kind": "screened"
   },
   "https://jobicy.com/jobs/157222-clinical-ai-nurse-sme-part-time-contract": {
     "firstSeen": "2026-10-27T12:15:54.536Z",
@@ -1962,7 +1962,7 @@
     "kind": "screened"
   },
   "lead:shyftoff": {
-    "firstSeen": "2026-12-16T02:21:32.267Z",
+    "firstSeen": "2026-12-26T13:09:19.641Z",
     "label": "LEAD",
     "title": "ShyftOff",
     "kind": "screened"
@@ -3264,13 +3264,13 @@
     "kind": "screened"
   },
   "https://news.ycombinator.com/item?id=50769237": {
-    "firstSeen": "2026-12-16T02:21:29.952Z",
+    "firstSeen": "2026-12-26T13:09:13.806Z",
     "label": "JOB",
     "title": "Software Engineer (AI / Automation)",
-    "kind": "screened"
+    "kind": "reported"
   },
   "https://news.ycombinator.com/item?id=50763415": {
-    "firstSeen": "2026-12-16T02:21:29.952Z",
+    "firstSeen": "2026-12-26T13:09:13.806Z",
     "label": "JOB",
     "title": "VPE, Manager - AI Agents,Sr/Staff Software Engineers, Data Scientist, FDE, PM",
     "kind": "screened"
@@ -4050,7 +4050,7 @@
     "kind": "screened"
   },
   "lead:affiliate group": {
-    "firstSeen": "2026-12-16T02:21:32.267Z",
+    "firstSeen": "2026-12-26T13:09:19.641Z",
     "label": "LEAD",
     "title": "Affiliate Group",
     "kind": "screened"
@@ -4695,6 +4695,72 @@
     "firstSeen": "2026-12-25T13:51:23.867Z",
     "label": "LEAD",
     "title": "Wellth",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/171758-software-engineer-marketing-ai-automation": {
+    "firstSeen": "2026-12-26T13:09:13.806Z",
+    "label": "JOB",
+    "title": "Software Engineer, Marketing AI & Automation",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/171750-legal-ai-architect": {
+    "firstSeen": "2026-12-26T13:09:13.806Z",
+    "label": "JOB",
+    "title": "Legal AI Architect",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/171742-ai-policy-manager": {
+    "firstSeen": "2026-12-26T13:09:13.806Z",
+    "label": "JOB",
+    "title": "AI Policy Manager",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/171716-general-manager-ai-test-evaluation-products": {
+    "firstSeen": "2026-12-26T13:09:13.806Z",
+    "label": "JOB",
+    "title": "General Manager, AI Test & Evaluation Products",
+    "kind": "screened"
+  },
+  "lead:jamf": {
+    "firstSeen": "2026-12-26T13:09:19.641Z",
+    "label": "LEAD",
+    "title": "Jamf",
+    "kind": "reported"
+  },
+  "lead:eve": {
+    "firstSeen": "2026-12-26T13:09:19.641Z",
+    "label": "LEAD",
+    "title": "Eve",
+    "kind": "screened"
+  },
+  "lead:luxury presence": {
+    "firstSeen": "2026-12-26T13:09:19.641Z",
+    "label": "LEAD",
+    "title": "Luxury Presence",
+    "kind": "reported"
+  },
+  "lead:jade biosciences": {
+    "firstSeen": "2026-12-26T13:09:19.641Z",
+    "label": "LEAD",
+    "title": "Jade Biosciences",
+    "kind": "screened"
+  },
+  "lead:acceleration partners": {
+    "firstSeen": "2026-12-26T13:09:19.641Z",
+    "label": "LEAD",
+    "title": "Acceleration Partners",
+    "kind": "screened"
+  },
+  "lead:popl co": {
+    "firstSeen": "2026-12-26T13:09:19.641Z",
+    "label": "LEAD",
+    "title": "Popl Co",
+    "kind": "reported"
+  },
+  "lead:kontakt.io": {
+    "firstSeen": "2026-12-26T13:09:19.641Z",
+    "label": "LEAD",
+    "title": "Kontakt.io",
     "kind": "screened"
   }
 }
