@@ -1,9 +1,4 @@
 {
-  "https://www.facebook.com/scholarshiptab/videos/stop-scrolling-these-3-scholarships-could-pay-for-your-masters-degree-full-tuiti/1021561567322074": {
-    "firstSeen": "2026-09-27T12:22:21.368Z",
-    "label": "SCHOLARSHIP",
-    "title": "Stop scrolling! These 3 scholarships could pay for your Master's degree ..."
-  },
   "https://gradstudies.ok.ubc.ca/resources/award-opportunities/master-of-data-science-scholarships": {
     "firstSeen": "2026-09-29T13:15:38.064Z",
     "label": "SCHOLARSHIP",
@@ -2228,5 +2223,15 @@
     "firstSeen": "2026-12-25T14:13:09.537Z",
     "label": "SCHOLARSHIP",
     "title": "Fully funded Canada scholarships 2026 for international ..."
+  },
+  "https://alhamdaniglobal.com/scholarships/program/1701": {
+    "firstSeen": "2026-12-26T13:38:23.483Z",
+    "label": "SCHOLARSHIP",
+    "title": "Artificial intelligence | AL-HAMDANI"
+  },
+  "https://opportunityfinder.com.ng/fulbright-scholarship-2026-fully-funded": {
+    "firstSeen": "2026-12-26T13:38:23.483Z",
+    "label": "SCHOLARSHIP",
+    "title": "Fulbright Foreign Student Program Nigeria 2026/2027"
   }
 }
