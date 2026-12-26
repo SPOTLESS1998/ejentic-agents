@@ -1,9 +1,4 @@
 {
-  "https://www.youtube.com/watch?v=eykptpwindo&vl=en-us": {
-    "firstSeen": "2026-09-27T12:35:07.798Z",
-    "label": "RESEARCH",
-    "title": "How I'd Start an AI Automation Agency From Scratch (2026) - YouTube"
-  },
   "https://www.voiceflow.com/blog/ai-agents": {
     "firstSeen": "2026-09-30T13:10:50.099Z",
     "label": "RESEARCH",
@@ -1463,5 +1458,35 @@
     "firstSeen": "2026-12-25T14:25:32.379Z",
     "label": "RESEARCH",
     "title": "The Technical Guide to Managing LLM Costs"
+  },
+  "https://www.analyticsinsight.net/artificial-intelligence/top-ai-agent-tools-and-frameworks-for-developers-in-2026": {
+    "firstSeen": "2026-12-26T13:53:43.781Z",
+    "label": "RESEARCH",
+    "title": "Top AI Agent Tools and Frameworks for Developers in 2026"
+  },
+  "https://www.analyticsinsight.net/artificial-intelligence/top-ai-agent-frameworks-for-building-loop-driven-applications-in-2026": {
+    "firstSeen": "2026-12-26T13:53:43.781Z",
+    "label": "RESEARCH",
+    "title": "Top AI Agent Frameworks for Loop-Driven Apps in 2026"
+  },
+  "https://musketeerstech.com/blogs/how-to-build-your-own-ai-agent-a-complete-guide-to-autonomous-workflow-automation-in-2026": {
+    "firstSeen": "2026-12-26T13:53:43.781Z",
+    "label": "RESEARCH",
+    "title": "Build Your Own AI Agent in 2026: 7 Steps + Working Code"
+  },
+  "https://javarevisited.wordpress.com/2025/11/04/top-10-agentic-ai-frameworks-to-build-ai-agents-in-2026": {
+    "firstSeen": "2026-12-26T13:53:43.781Z",
+    "label": "RESEARCH",
+    "title": "Top 10 Agentic AI Frameworks to build AI Agents in 2026"
+  },
+  "https://www.poniaktimes.com/ai-agent-frameworks-2026": {
+    "firstSeen": "2026-12-26T13:53:43.781Z",
+    "label": "RESEARCH",
+    "title": "AI Agent Frameworks in 2026: Choosing the Right ..."
+  },
+  "https://www.quora.com/is-starting-an-ai-automation-agency-still-worth-it-in-2026": {
+    "firstSeen": "2026-12-26T13:53:43.781Z",
+    "label": "RESEARCH",
+    "title": "Is starting an AI automation agency still worth it in 2026?"
   }
 }
