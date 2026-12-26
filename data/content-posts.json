@@ -4108,5 +4108,21 @@
     "citedSourceUrls": [],
     "score": 9,
     "createdAt": "2026-12-26T14:41:24.534Z"
+  },
+  "2026-12-26:afternoon": {
+    "date": "2026-12-26",
+    "slot": "afternoon",
+    "cycleDay": 21,
+    "theme": "Radical Transparency",
+    "pillar": "SHOWCASE",
+    "topic": "Cost design: how we keep agents inside free tiers without cutting corners.",
+    "angle": "Using intelligent routing, caching, and batching to keep enterprise AI agents within lean operational budgets without sacrificing output quality.",
+    "xPost": "How to keep enterprise AI agents inside tight budgets without cutting corners? Smart cost design: intelligent routing, caching, and verification before spend. Cut LLM costs 47-80% with zero quality loss. Book a free consultation #EjenticAI #AIAutomation",
+    "linkedinPost": "Enterprise AI shouldn't mean a runaway cloud bill. Frugal engineering is a craft. When building autonomous agents and workflows, cost design is just as critical as system architecture.\n\nBy implementing smart model routing—directing simple requests to fast, lightweight models and reserving premium reasoning tiers only for complex tasks—alongside strategic caching and batching, businesses can cut LLM spend by 47% to 80% without any degradation in user experience.\n\nOur Chief Architect David Chen focuses on resilient, seamless systems where performance meets efficiency. Verification before spend and graceful degradation ensure your operations scale smoothly without inflating margins.\n\nCurious how we optimize enterprise AI workflows for your bottom line? Book a free consultation\n\n#EjenticAI #AIAgents #Automation #AIAutomation #FutureOfWork",
+    "citedSourceUrls": [
+      "https://www.maviklabs.com/blog/llm-cost-optimization-2026"
+    ],
+    "score": 7,
+    "createdAt": "2026-12-26T17:59:46.478Z"
   }
 }
