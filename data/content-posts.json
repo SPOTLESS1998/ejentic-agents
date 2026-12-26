@@ -4094,5 +4094,19 @@
     "citedSourceUrls": [],
     "score": 9,
     "createdAt": "2026-12-25T22:44:17.147Z"
+  },
+  "2026-12-26:morning": {
+    "date": "2026-12-26",
+    "slot": "morning",
+    "cycleDay": 21,
+    "theme": "Radical Transparency",
+    "pillar": "EDUCATE",
+    "topic": "Behind the scenes: this very content is co-written by our agents (transparency post).",
+    "angle": "Using our own autonomous content pipeline as a live product demo of radical transparency.",
+    "xPost": "Want to see our AI agents in action? This very post was drafted by our research and content agents, then reviewed by a human. Our pipeline is our product demo. #EjenticAI #AIAgents",
+    "linkedinPost": "How do you build trust in AI? By letting people see how the sausage is made.\n\nToday's post is a live demo of our systems. Our research agent scans daily trends, our content agent drafts the initial copy based on those findings, and a human reviews it before publishing.\n\nWe believe in radical transparency. If we build autonomous workflows for businesses, our own operations should reflect that exact standard. No black boxes, no hype—just reliable automation that augments our team.\n\nCurious how an automated workflow could handle your internal processes or customer service? Let's talk.\n\n#EjenticAI #AIAgents #Automation #EthicalAI #FutureOfWork",
+    "citedSourceUrls": [],
+    "score": 9,
+    "createdAt": "2026-12-26T14:41:24.534Z"
   }
 }
