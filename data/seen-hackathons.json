@@ -1,14 +1,4 @@
 {
-  "https://www.youtube.com/watch?v=ffigbkepblu": {
-    "firstSeen": "2026-09-27T13:06:25.016Z",
-    "label": "HACKATHON",
-    "title": "Stablecoins, AI Agents, and the Future of On-chain Apps - YouTube"
-  },
-  "https://ai-builders-hackathon-2026.devpost.com": {
-    "firstSeen": "2026-09-27T13:06:25.016Z",
-    "label": "HACKATHON",
-    "title": "AI Builders Hackathon: Building the Future of Intelligent Systems. The ..."
-  },
   "https://dorahacks.io/blog/announcements": {
     "firstSeen": "2026-09-29T14:06:44.625Z",
     "label": "HACKATHON",
@@ -1498,5 +1488,20 @@
     "firstSeen": "2026-12-25T14:50:02.923Z",
     "label": "HACKATHON",
     "title": "Tajudeen"
+  },
+  "https://vibecodinglist.com/vibe-jams/open-agent-hackathon-2026-ai-agent-hackathon": {
+    "firstSeen": "2026-12-26T14:14:50.537Z",
+    "label": "HACKATHON",
+    "title": "Open Agent Hackathon 2026 (up to $20000 in prizes)"
+  },
+  "https://www.cariograph.com/campus_events/ai-agentic-systems-national-hackathon-2026": {
+    "firstSeen": "2026-12-26T14:14:50.537Z",
+    "label": "HACKATHON",
+    "title": "AI Agents & Autonomous Systems National Hackathon 2026"
+  },
+  "https://internshala.com/competitions/the-rise-of-ai-agents-hackathon-2026": {
+    "firstSeen": "2026-12-26T14:14:50.537Z",
+    "label": "HACKATHON",
+    "title": "The Rise of AI Agents Hackathon 2026"
   }
 }
