@@ -4124,5 +4124,19 @@
     ],
     "score": 7,
     "createdAt": "2026-12-26T17:59:46.478Z"
+  },
+  "2026-12-26:evening": {
+    "date": "2026-12-26",
+    "slot": "evening",
+    "cycleDay": 21,
+    "theme": "Radical Transparency",
+    "pillar": "INSPIRE",
+    "topic": "The builders’ roundtable — Sarah, David & Elena on what’s next.",
+    "angle": "Using the builders' roundtable perspective on resilient systems, multi-agent frameworks, and ethical AI to ground our Wakanda-inspired vision of African-led innovation.",
+    "xPost": "At our builders' roundtable, Sarah, David & Elena agree: AI must augment our people, respect our data, and speak our languages, not just run on generic frameworks. #EjenticAI #AfricanTech",
+    "linkedinPost": "Africa can lead the world in AI. Not by copying Silicon Valley, but by building ethical, human-centric systems that respect our data and augment our people.\n\nAt our latest builders' roundtable, our core team unpacked this future.\n\nSarah Jenkins reminds us that AI should feel effortless: conversations, not screens. David Chen focuses on resilient, seamless systems with robust uptime. Elena Rodriguez treats responsible AI as a moral duty, prioritizing bias checks and rigorous data hygiene.\n\nBuilding autonomous workflows means nothing if we leave human dignity and cultural resonance behind. We are building systems that respect our context and empower our communities.\n\nHow is your team ensuring your AI remains human-centric?\n\n#EjenticAI #AIAgents #AfricanTech #EthicalAI #BuildInNigeria",
+    "citedSourceUrls": [],
+    "score": 9,
+    "createdAt": "2026-12-26T21:39:57.593Z"
   }
 }
