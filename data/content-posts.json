@@ -4154,5 +4154,19 @@
     ],
     "score": 8,
     "createdAt": "2026-12-27T15:04:55.209Z"
+  },
+  "2026-12-27:afternoon": {
+    "date": "2026-12-27",
+    "slot": "afternoon",
+    "cycleDay": 22,
+    "theme": "Cost vs. Investment",
+    "pillar": "SHOWCASE",
+    "topic": "The SME vs. Enterprise Playbook, part 1: quick-win automations for small businesses.",
+    "angle": "Connecting modern agent frameworks like LangGraph and CrewAI to practical SME quick-wins such as the Inbound Lead Concierge and invoice automation for rapid ROI.",
+    "xPost": "SME tech isn't about massive builds—it's about quick-win automations. Deploy an Inbound Lead Concierge or automated invoicing in days, not months. Real ROI without the overhead. #EjenticAI #Automation",
+    "linkedinPost": "Small businesses don't need complex, multi-year software migrations to see ROI. They need quick-win automations that solve immediate bottlenecks—live in days, not months.\n\nWhether it's deploying an Inbound Lead Concierge to greet website visitors 24/7 and route high-value prospects, or connecting Stripe, CRMs, and LLMs into automated invoicing pipelines, the goal is simple: cut error rates, reduce manual overhead, and free your team to focus on growth.\n\nJust like choosing the right agent framework for orchestration, business automation requires balancing speed of deployment with operational resilience. Start with targeted workflows that deliver measurable returns immediately.\n\nWhere is your team spending the most manual hours each week? Let's talk about automating it.\n\nBook a free consultation\n\n#EjenticAI #Automation #AIAutomation #ROI #BusinessGrowth",
+    "citedSourceUrls": [],
+    "score": 9,
+    "createdAt": "2026-12-27T18:25:51.575Z"
   }
 }
