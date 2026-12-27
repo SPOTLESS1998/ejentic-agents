@@ -1068,10 +1068,10 @@
     "kind": "screened"
   },
   "lead:chainguard": {
-    "firstSeen": "2026-10-27T12:16:02.144Z",
+    "firstSeen": "2026-12-27T13:22:09.065Z",
     "label": "LEAD",
     "title": "Chainguard",
-    "kind": "reported"
+    "kind": "screened"
   },
   "lead:coursecareers": {
     "firstSeen": "2026-11-28T15:34:11.984Z",
@@ -4098,7 +4098,7 @@
     "kind": "screened"
   },
   "https://news.ycombinator.com/item?id=50916734": {
-    "firstSeen": "2026-12-16T17:16:24.382Z",
+    "firstSeen": "2026-12-27T13:22:04.786Z",
     "label": "JOB",
     "title": "Software Engineer – AI Projects",
     "kind": "screened"
@@ -4761,6 +4761,60 @@
     "firstSeen": "2026-12-26T13:09:19.641Z",
     "label": "LEAD",
     "title": "Kontakt.io",
+    "kind": "screened"
+  },
+  "https://remoteok.com/remote-jobs/remote-professional-services-technical-operations-engineer-agentic-ai-remote-crowdstrike-1139534": {
+    "firstSeen": "2026-12-27T13:22:04.786Z",
+    "label": "JOB",
+    "title": "Professional Services Technical Operations Engineer- Agentic AI (Remote)",
+    "kind": "screened"
+  },
+  "https://remoteok.com/remote-jobs/remote-staff-machine-learning-scientist-r14406-oportun-1139531": {
+    "firstSeen": "2026-12-27T13:22:04.786Z",
+    "label": "JOB",
+    "title": "Staff Machine Learning Scientist (R14406)",
+    "kind": "screened"
+  },
+  "https://remoteok.com/remote-jobs/remote-program-manager-customer-data-ai-enablement-thomson-reuters-1139529": {
+    "firstSeen": "2026-12-27T13:22:04.786Z",
+    "label": "JOB",
+    "title": "Program Manager, Customer Data & AI Enablement",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/172133-solutions-engineer-10": {
+    "firstSeen": "2026-12-27T13:22:04.786Z",
+    "label": "JOB",
+    "title": "Solutions Engineer",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/172126-research-engineer-rl-infrastructure": {
+    "firstSeen": "2026-12-27T13:22:04.786Z",
+    "label": "JOB",
+    "title": "Research Engineer - RL Infrastructure",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/172102-ai-native-erp-consultant": {
+    "firstSeen": "2026-12-27T13:22:04.786Z",
+    "label": "JOB",
+    "title": "AI-Native ERP Consultant",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/172075-staff-ai-research-engineer-2": {
+    "firstSeen": "2026-12-27T13:22:04.786Z",
+    "label": "JOB",
+    "title": "Staff AI Research Engineer",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/172010-machine-learning-phd-intern-economics": {
+    "firstSeen": "2026-12-27T13:22:04.786Z",
+    "label": "JOB",
+    "title": "Machine Learning PhD Intern, Economics",
+    "kind": "screened"
+  },
+  "lead:armada": {
+    "firstSeen": "2026-12-27T13:22:09.065Z",
+    "label": "LEAD",
+    "title": "Armada",
     "kind": "screened"
   }
 }
