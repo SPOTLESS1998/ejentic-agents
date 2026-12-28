@@ -4185,5 +4185,19 @@
     ],
     "score": 4,
     "createdAt": "2026-12-27T22:04:48.159Z"
+  },
+  "2026-12-28:morning": {
+    "date": "2026-12-28",
+    "slot": "morning",
+    "cycleDay": 23,
+    "theme": "The Playbook, Part 2",
+    "pillar": "EDUCATE",
+    "topic": "The hidden invoice: what manual processes really cost per month.",
+    "angle": "Using the labor-cost and workflow efficiency focus from current 2026 AI industry discussions to frame the hidden monthly cost of manual processes.",
+    "xPost": "What is manual work really costing your business each month? Try this simple formula: hours spent × hourly rate × 12 months. The hidden invoice is usually much higher than you think. #EjenticAI #AIAgents",
+    "linkedinPost": "We talk a lot about the cost of adopting new systems, but what about the silent tax of staying manual? \n\nLet us run a quick worksheet check on your operations today. Take a repetitive, high-touch workflow—like sorting customer inquiries, manually copying data between tools, or chasing lead follow-ups.\n\nHere is the formula for the hidden invoice: \n\nHours spent per week × average hourly rate × 12 months.\n\nWhen you map out the time lost to tasks that do not actually move the business forward, the annual leak is usually staggering. It is not just about saving time; it is about protecting your margins from entirely preventable friction.\n\nWhat manual process in your business feels like the biggest drain right now?\n\n#EjenticAI #Automation #BusinessStrategy #FutureOfWork #ROI",
+    "citedSourceUrls": [],
+    "score": 9,
+    "createdAt": "2026-12-28T18:34:15.901Z"
   }
 }
