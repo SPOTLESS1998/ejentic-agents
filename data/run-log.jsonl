@@ -484,3 +484,4 @@
 {"agent":"content","reported":1,"degraded":false,"aborted":[],"ts":"2026-12-27T15:04:55.213Z"}
 {"agent":"content","reported":1,"degraded":false,"aborted":[],"ts":"2026-12-27T18:25:51.582Z"}
 {"agent":"content","reported":1,"degraded":false,"aborted":[],"ts":"2026-12-27T22:04:48.164Z"}
+{"agent":"scholarship","found":46,"screened":6,"reported":0,"degraded":false,"aborted":["Gemini HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\":"],"reason":"A pass threw — this zero is not real information. See the recorded error.","ts":"2026-12-28T17:10:08.335Z"}
