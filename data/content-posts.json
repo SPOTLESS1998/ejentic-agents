@@ -4244,5 +4244,19 @@
     ],
     "score": 9,
     "createdAt": "2026-12-29T16:13:35.961Z"
+  },
+  "2026-12-29:afternoon": {
+    "date": "2026-12-29",
+    "slot": "afternoon",
+    "cycleDay": 24,
+    "theme": "Proof Before Promise",
+    "pillar": "SHOWCASE",
+    "topic": "Case walkthrough: from first call to working agent in 30 days.",
+    "angle": "Showcasing our 30-day enterprise implementation model for deploying RAG pipelines and multilingual bots, moving from first call to a working, connected agent that automates complex workflows.",
+    "xPost": "Most AI pilots stall because they break at the joins. Our 30-day engagement model takes you from first call to a working RAG pipeline or multilingual bot. Proof before promise. #EjenticAI #AIAgents",
+    "linkedinPost": "Most enterprise AI projects stall out because systems break at the joins. Moving from a generic prototype to a production-ready RAG pipeline, multilingual bot, or automated workflow requires a structured deployment model.\n\nAt Ejentic AI, we take businesses from first call to working, integrated agent in 30 days. Phase 1 maps your internal SOPs and data architecture. Phase 2 builds and rigorously stress-tests the autonomous workflows against your legacy systems. Phase 3 deploys with strict evaluation loops for measurable operational efficiency.\n\nResilient enterprise architecture requires robust fallbacks, secure vector databases, and seamless API integrations. We build technical solutions that reliably handle complex data retrieval and multilingual user queries without unexpected drift.\n\nReady to deploy your next enterprise AI use case?\n\n#EjenticAI #AIAgents #RAG #EnterpriseAutomation #BuildWithAI",
+    "citedSourceUrls": [],
+    "score": 7,
+    "createdAt": "2026-12-29T20:43:57.289Z"
   }
 }
