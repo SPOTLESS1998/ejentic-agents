@@ -77,12 +77,6 @@
     "title": "AI Engineer Data APIs",
     "kind": "reported"
   },
-  "https://remoteok.com/remote-jobs/remote-ai-response-analyst-imerit-technology-1137309": {
-    "firstSeen": "2026-09-29T12:56:44.365Z",
-    "label": "JOB",
-    "title": "AI Response Analyst",
-    "kind": "screened"
-  },
   "https://remotive.com/remote-jobs/software-development/senior-independent-ai-engineer-architect-1919266": {
     "firstSeen": "2026-10-09T13:20:25.476Z",
     "label": "JOB",
@@ -147,12 +141,6 @@
     "firstSeen": "2026-10-07T13:27:38.706Z",
     "label": "JOB",
     "title": "AI Trainer Image QA Evaluator",
-    "kind": "screened"
-  },
-  "https://www.themuse.com/jobs/experian/teach-lead-data-engineer-brazil-based": {
-    "firstSeen": "2026-09-29T12:56:44.365Z",
-    "label": "JOB",
-    "title": "Teach Lead Data Engineer (Brazil Based)",
     "kind": "screened"
   },
   "https://remoteok.com/remote-jobs/remote-ai-agent-engineer-sticker-mule-1137399": {
@@ -1218,7 +1206,7 @@
     "kind": "reported"
   },
   "lead:icon plc": {
-    "firstSeen": "2026-11-26T16:56:29.150Z",
+    "firstSeen": "2026-12-29T15:04:06.000Z",
     "label": "LEAD",
     "title": "ICON plc",
     "kind": "screened"
@@ -3498,7 +3486,7 @@
     "kind": "screened"
   },
   "lead:straitly": {
-    "firstSeen": "2026-12-18T12:50:23.452Z",
+    "firstSeen": "2026-12-29T15:04:06.000Z",
     "label": "LEAD",
     "title": "Straitly",
     "kind": "screened"
@@ -3540,7 +3528,7 @@
     "kind": "screened"
   },
   "https://news.ycombinator.com/item?id=50807923": {
-    "firstSeen": "2026-12-19T12:13:37.272Z",
+    "firstSeen": "2026-12-29T15:04:00.213Z",
     "label": "JOB",
     "title": "Head of AI",
     "kind": "screened"
@@ -4206,7 +4194,7 @@
     "kind": "screened"
   },
   "lead:ynab": {
-    "firstSeen": "2026-12-18T12:50:23.452Z",
+    "firstSeen": "2026-12-29T15:04:06.000Z",
     "label": "LEAD",
     "title": "YNAB",
     "kind": "screened"
@@ -4816,5 +4804,35 @@
     "label": "LEAD",
     "title": "Armada",
     "kind": "screened"
+  },
+  "https://remoteok.com/remote-jobs/remote-senior-director-of-engineering-security-solutions-ai-first-pdi-technologies-1139541": {
+    "firstSeen": "2026-12-29T15:04:00.213Z",
+    "label": "JOB",
+    "title": "Senior Director of Engineering, Security Solutions (AI-First)",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/173061-senior-manager-sales-technology-ai-enablement-2": {
+    "firstSeen": "2026-12-29T15:04:00.213Z",
+    "label": "JOB",
+    "title": "Senior Manager, Sales Technology & AI Enablement",
+    "kind": "screened"
+  },
+  "lead:labottega usa": {
+    "firstSeen": "2026-12-29T15:04:06.000Z",
+    "label": "LEAD",
+    "title": "LaBottega USA",
+    "kind": "reported"
+  },
+  "lead:oscar": {
+    "firstSeen": "2026-12-29T15:04:06.000Z",
+    "label": "LEAD",
+    "title": "Oscar",
+    "kind": "reported"
+  },
+  "lead:grin": {
+    "firstSeen": "2026-12-29T15:04:06.000Z",
+    "label": "LEAD",
+    "title": "GRIN",
+    "kind": "reported"
   }
 }
