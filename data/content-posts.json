@@ -4227,5 +4227,22 @@
     "citedSourceUrls": [],
     "score": 9,
     "createdAt": "2026-12-29T01:45:08.647Z"
+  },
+  "2026-12-29:morning": {
+    "date": "2026-12-29",
+    "slot": "morning",
+    "cycleDay": 24,
+    "theme": "Proof Before Promise",
+    "pillar": "EDUCATE",
+    "topic": "Why we show demos before we show decks.",
+    "angle": "Why we show watchable prototypes instead of slide decks: claims are cheap, but seeing agents handle multilingual support and outreach proves they work.",
+    "xPost": "Why do we show live demos before slide decks? Because claims are cheap, but working code is not. Watch our multilingual support agent handle real conversations: https://youtu.be/gbXhZMTdnkM #EjenticAI #AIAgents",
+    "linkedinPost": "Why do we show demos before we show decks?\n\nIn the AI space, anyone can put together a slide deck promising enterprise transformation. But like a printing press or an industrial tool, the value is in the execution, not the pitch.\n\nSarah Jenkins, our Head of Design & Experience, believes AI should feel invisible and effortless—conversations, not screens. You can't capture that in static bullet points. That is why we lead with working prototypes instead of promises.\n\nWhether it's an agent navigating local languages or a secure system protecting your private SOPs, seeing is believing. Claims are cheap; watchable prototypes are not.\n\nWatch our multilingual support agent in action: https://youtu.be/gbXhZMTdnkM\nAnd see our autonomous lead-generation system here: https://youtu.be/4DcFtp6amjs\n\n#EjenticAI #AIAgents #Automation #BuildWithAI #EthicalAI",
+    "citedSourceUrls": [
+      "https://youtu.be/gbXhZMTdnkM",
+      "https://youtu.be/4DcFtp6amjs"
+    ],
+    "score": 9,
+    "createdAt": "2026-12-29T16:13:35.961Z"
   }
 }
