@@ -1,9 +1,4 @@
 {
-  "https://www.voiceflow.com/blog/ai-agents": {
-    "firstSeen": "2026-09-30T13:10:50.099Z",
-    "label": "RESEARCH",
-    "title": "Enterprise AI Agents: How to Choose a Platform in 2026 - Voiceflow"
-  },
   "https://www.youtube.com/watch?v=85xapunoyqi": {
     "firstSeen": "2026-10-08T14:12:17.941Z",
     "label": "RESEARCH",
@@ -1518,5 +1513,20 @@
     "firstSeen": "2026-12-28T17:23:35.931Z",
     "label": "RESEARCH",
     "title": "AI Adoption Success Cases in Enterprises 2026 [Research]"
+  },
+  "https://hercules.app/ai-agent-adoption-statistics-small-businesses": {
+    "firstSeen": "2026-12-29T15:31:17.540Z",
+    "label": "RESEARCH",
+    "title": "15 AI agent adoption statistics for small businesses in 2026"
+  },
+  "https://thebossmagazine.com/post/5-emerging-ai-customer-service-agents-2026": {
+    "firstSeen": "2026-12-29T15:31:17.540Z",
+    "label": "RESEARCH",
+    "title": "5 Emerging AI Customer Service Agents to Watch in 2026"
+  },
+  "https://nex-automations.com/research/automation-outlook-2026": {
+    "firstSeen": "2026-12-29T15:31:17.540Z",
+    "label": "RESEARCH",
+    "title": "AI Automation Statistics 2026 and Outlook to 2030"
   }
 }
