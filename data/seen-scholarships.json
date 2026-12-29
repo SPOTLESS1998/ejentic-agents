@@ -1,9 +1,4 @@
 {
-  "https://www.facebook.com/groups/1978677362380976/posts/3530041797244517": {
-    "firstSeen": "2026-09-30T12:56:10.377Z",
-    "label": "SCHOLARSHIP",
-    "title": "What scholarships are available for international MS data science ..."
-  },
   "https://www2.fundsforngos.org/research/submissions-open-for-the-ai-for-science-masters-program-in-africa": {
     "firstSeen": "2026-10-08T13:55:05.771Z",
     "label": "SCHOLARSHIP",
@@ -2248,5 +2243,25 @@
     "firstSeen": "2026-12-27T13:52:06.294Z",
     "label": "SCHOLARSHIP",
     "title": "University of Auckland international student scholarship 2026"
+  },
+  "https://isd.pku.edu.cn/en/detail.php?id=819": {
+    "firstSeen": "2026-12-29T15:21:56.166Z",
+    "label": "SCHOLARSHIP",
+    "title": "2026 Scholarship Applications Are Now Open for ..."
+  },
+  "https://www.facebook.com/groups/1470552951794324/posts/1573573098158975": {
+    "firstSeen": "2026-12-29T15:21:56.166Z",
+    "label": "SCHOLARSHIP",
+    "title": "Which US universities offer scholarships for master's in ..."
+  },
+  "https://www.fundedlab.org/fields/cs-ai": {
+    "firstSeen": "2026-12-29T15:21:56.166Z",
+    "label": "SCHOLARSHIP",
+    "title": "Funded Computer science & AI PhD & Master's Positions 2027"
+  },
+  "https://www.scholarshiptab.com/scholarships-for/canada/fully-funded/48": {
+    "firstSeen": "2026-12-29T15:21:56.166Z",
+    "label": "SCHOLARSHIP",
+    "title": "Fully Funded scholarships for Canada students 2026-2027 ..."
   }
 }

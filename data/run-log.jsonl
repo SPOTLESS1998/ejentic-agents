@@ -491,3 +491,4 @@
 {"agent":"content","reported":1,"degraded":false,"aborted":[],"ts":"2026-12-28T23:18:32.039Z"}
 {"agent":"content","reported":1,"degraded":false,"aborted":[],"ts":"2026-12-29T01:45:08.653Z"}
 {"agent":"job","found":38,"screened":9,"reported":3,"degraded":false,"aborted":[],"ts":"2026-12-29T15:04:07.704Z"}
+{"agent":"scholarship","found":46,"screened":4,"reported":0,"degraded":false,"aborted":[],"reason":"Nothing passed screening today.","ts":"2026-12-29T15:21:56.529Z"}
