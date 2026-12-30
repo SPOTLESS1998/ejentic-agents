@@ -4272,5 +4272,22 @@
     "citedSourceUrls": [],
     "score": 9,
     "createdAt": "2026-12-30T15:46:45.987Z"
+  },
+  "2026-12-30:afternoon": {
+    "date": "2026-12-30",
+    "slot": "afternoon",
+    "cycleDay": 25,
+    "theme": "Objections, Answered",
+    "pillar": "SHOWCASE",
+    "topic": "\"We tried a chatbot and it embarrassed us\" — why agent design makes the difference.",
+    "angle": "Using industry data showing high business adoption of AI alongside risks like shadow AI and embarrassing generic chatbots to showcase how careful agent design, evaluation, and human escalation make the difference.",
+    "xPost": "\"We tried a chatbot and it embarrassed us.\" Off-the-shelf bots hallucinate and crash under pressure. Build systems with rigorous evals, tone control, and smart human escalation. Stop guessing. Book a free consultation",
+    "linkedinPost": "\"We tried a chatbot and it embarrassed us.\" We hear this constantly from leaders who bought generic bots that hallucinated policies, insulted customers, or crashed under pressure.\n\nThere is a distinct difference between a generic widget and a properly engineered autonomous agent. Without proper data hygiene, guardrails, and domain evaluation, a poorly designed tool becomes a reputational risk.\n\nAt Ejentic AI, our engineering approach solves this through rigorous evaluation before shipping, strict bias checks, and graceful fallbacks. If a query gets complex, our agents seamlessly escalate to your team with full conversation summaries.\n\nAI should speak your users' language, respect your private data inside a secure Air-Gapped RAG Vault, and protect your brand. Ready to build autonomous workflows the right way?\n\n#EjenticAI #AIAgents #Automation #CustomerExperience #EthicalAI",
+    "citedSourceUrls": [
+      "https://finance.yahoo.com/small-business/articles/report-reveals-half-small-business-130000032.html",
+      "https://nex-flow.io/blog/ai-automation-small-business-2026.html"
+    ],
+    "score": 8,
+    "createdAt": "2026-12-30T20:10:55.846Z"
   }
 }
