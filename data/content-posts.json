@@ -4289,5 +4289,19 @@
     ],
     "score": 8,
     "createdAt": "2026-12-30T20:10:55.846Z"
+  },
+  "2026-12-30:evening": {
+    "date": "2026-12-30",
+    "slot": "evening",
+    "cycleDay": 25,
+    "theme": "Objections, Answered",
+    "pillar": "INSPIRE",
+    "topic": "Direct CTA: A 30-minute conversation, zero obligation.",
+    "angle": "Using enterprise AI adoption gaps to argue for human-centric, African-led AI systems that augment local businesses rather than replacing people.",
+    "xPost": "AI adoption is lagging because companies try to copy Silicon Valley instead of building for their people. We believe Africa can lead by designing human-centric systems that speak our languages and augment our workers. Book a free consultation #EjenticAI #FutureOfWork",
+    "linkedinPost": "The gap between frontier AI capability and real-world business adoption isn't a technology problem—it is a design and trust problem. \n\nToo many companies are sold systems that try to replace their people instead of augmenting them. At Ejentic AI, our vision is inspired by a different path: building ethical, human-centric systems that speak our local languages—from Nigerian Pidgin to Yoruba, Hausa, Igbo, and English—and respect our data.\n\nAI should feel invisible and effortless. Conversations, not screens. When we build autonomous workflows and secure internal vaults, our goal is to empower African businesses to lead the world on their own terms.\n\nReady to explore what human-centric automation looks like for your operations? Book a free consultation\n\n#EjenticAI #EthicalAI #FutureOfWork #AfricanInnovation #TechInAfrica",
+    "citedSourceUrls": [],
+    "score": 9,
+    "createdAt": "2026-12-30T23:29:43.470Z"
   }
 }
