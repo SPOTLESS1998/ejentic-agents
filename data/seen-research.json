@@ -1528,5 +1528,150 @@
     "firstSeen": "2026-12-29T15:31:17.540Z",
     "label": "RESEARCH",
     "title": "AI Automation Statistics 2026 and Outlook to 2030"
+  },
+  "https://marktechpost.com/2026/12/20/best-ai-agent-frameworks": {
+    "firstSeen": "2026-12-30T14:48:06.439Z",
+    "label": "RESEARCH",
+    "title": "Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra"
+  },
+  "https://blaxel.ai/blog/ai-agent-frameworks": {
+    "firstSeen": "2026-12-30T14:48:06.439Z",
+    "label": "RESEARCH",
+    "title": "Top AI agent frameworks in 2027 for scaling agentic projects"
+  },
+  "https://tray.ai/blog/ai-agent-frameworks-compared": {
+    "firstSeen": "2026-12-30T14:48:06.439Z",
+    "label": "RESEARCH",
+    "title": "AI Agent Frameworks Compared: Best Options for 2026"
+  },
+  "https://diagrid.io/blog/ai-agent-frameworks": {
+    "firstSeen": "2026-12-30T14:48:06.439Z",
+    "label": "RESEARCH",
+    "title": "AI Agent Frameworks in 2026: The 17 Best Compared"
+  },
+  "https://agentdrawer.com/best/ai-agent-frameworks": {
+    "firstSeen": "2026-12-30T14:48:06.439Z",
+    "label": "RESEARCH",
+    "title": "Best AI Agent Frameworks in 2026 | AgentDrawer"
+  },
+  "https://alicelabs.ai/en/insights/best-ai-agent-frameworks-2026": {
+    "firstSeen": "2026-12-30T14:48:06.439Z",
+    "label": "RESEARCH",
+    "title": "Alice Labs Top 10 Ranked"
+  },
+  "https://signado.io/blog/how-to-get-clients-for-ai-automation-agency": {
+    "firstSeen": "2026-12-30T14:48:06.439Z",
+    "label": "RESEARCH",
+    "title": "How to Get Clients for an AI Automation Agency"
+  },
+  "https://pancake.ai/blog/how-to-get-clients-for-ai-automation-agency": {
+    "firstSeen": "2026-12-30T14:48:06.439Z",
+    "label": "RESEARCH",
+    "title": "How to Get Clients for an AI Automation Agency: Channels and Pilots"
+  },
+  "https://sellinger.ai/blog/ai-automation-agencies-get-clients": {
+    "firstSeen": "2026-12-30T14:48:06.439Z",
+    "label": "RESEARCH",
+    "title": "How AI automation agencies get clients"
+  },
+  "https://strideaiacademy.com/blog/how-to-find-clients-for-ai-automation-agency": {
+    "firstSeen": "2026-12-30T14:48:06.439Z",
+    "label": "RESEARCH",
+    "title": "How to Find Clients for an AI Automation Agency"
+  },
+  "https://thegrowthbully.com/bytes/clients-for-ai-automation-agencies": {
+    "firstSeen": "2026-12-30T14:48:06.439Z",
+    "label": "RESEARCH",
+    "title": "How to Get Clients for an AI Automation Agency"
+  },
+  "https://mckinsey.com/industries/technology-media-and-telecommunications/how-we-help-clients/how-kpn-is-building-an-agentic-ai-engine-for-customer-care": {
+    "firstSeen": "2026-12-30T14:48:06.439Z",
+    "label": "RESEARCH",
+    "title": "Agentic AI in customer service: KPN case study"
+  },
+  "https://salesforce.com/customer-stories/loreal/agentic-service-advisor-assistance": {
+    "firstSeen": "2026-12-30T14:48:06.439Z",
+    "label": "RESEARCH",
+    "title": "L'Oréal handles support cases up to 64% faster with Agentforce"
+  },
+  "https://nice.com/resources/helen-case-study": {
+    "firstSeen": "2026-12-30T14:48:06.439Z",
+    "label": "RESEARCH",
+    "title": "Agentic AI as the front door to customer service | NiCE"
+  },
+  "https://sprinklr.com/stories/telecommunications-provider-transforms-agent-experience": {
+    "firstSeen": "2026-12-30T14:48:06.439Z",
+    "label": "RESEARCH",
+    "title": "Sprinklr"
+  },
+  "https://nvidia.com/en-us/case-studies/att-drives-ai-agents-with-nemo": {
+    "firstSeen": "2026-12-30T14:48:06.439Z",
+    "label": "RESEARCH",
+    "title": "AT&T | NVIDIA Customer Stories"
+  },
+  "https://poly.ai/customers/carter's": {
+    "firstSeen": "2026-12-30T14:48:06.439Z",
+    "label": "RESEARCH",
+    "title": "Carter's reduces seasonal hiring by 60%: case study"
+  },
+  "https://pub.towardsai.net/why-ai-agents-fail-in-production-architecture-reliability-and-cost-optimization-d1ba62b3cba8": {
+    "firstSeen": "2026-12-30T14:48:06.439Z",
+    "label": "RESEARCH",
+    "title": "Why AI Agents Fail in Production: Architecture, Reliability, and Cost Optimization"
+  },
+  "https://arxiv.org/pdf/2611.12122v1.pdf": {
+    "firstSeen": "2026-12-30T14:48:06.439Z",
+    "label": "RESEARCH",
+    "title": "System Optimizations for Cost-Efficient Agent Harnesses"
+  },
+  "https://coreweave.com/blog/agentic-workflows-in-production-mechanisms-trade-offs-costs-and-design-patterns": {
+    "firstSeen": "2026-12-30T14:48:06.439Z",
+    "label": "RESEARCH",
+    "title": "Agentic workflows in production: Mechanisms, trade-offs, costs and design patterns"
+  },
+  "https://leanlm.ai/blog/ai-agent-cost-optimization": {
+    "firstSeen": "2026-12-30T14:48:06.439Z",
+    "label": "RESEARCH",
+    "title": "AI Agent Cost Optimization: 7 Patterns That Blow Up Your Budget"
+  },
+  "https://arxiv.org/pdf/2612.11850": {
+    "firstSeen": "2026-12-30T14:48:06.439Z",
+    "label": "RESEARCH",
+    "title": "Where the Tokens Go: Decision Models and Harness Optimizations in a Production Coding Agent"
+  },
+  "https://router.one/blog/ai-agents-production-guide": {
+    "firstSeen": "2026-12-30T14:48:06.439Z",
+    "label": "RESEARCH",
+    "title": "AI Agents in Production: Observability, Cost Caps, Recovery"
+  },
+  "https://grandviewresearch.com/industry-analysis/ai-automation-market-report": {
+    "firstSeen": "2026-12-30T14:48:06.439Z",
+    "label": "RESEARCH",
+    "title": "AI Automation Market Size And Share Report, 2026-2033"
+  },
+  "https://aiagentmindset.com/blog/ai-automation-statistics-2026": {
+    "firstSeen": "2026-12-30T14:48:06.439Z",
+    "label": "RESEARCH",
+    "title": "50+ AI Automation Statistics for 2026"
+  },
+  "https://credenceresearch.com/report/artificial-intelligence-in-small-and-medium-businesses-market": {
+    "firstSeen": "2026-12-30T14:48:06.439Z",
+    "label": "RESEARCH",
+    "title": "Artificial Intelligence in Small And Medium Businesses Market Size, Share, Growth and Forecast, 2025-2035"
+  },
+  "https://finance.yahoo.com/small-business/articles/report-reveals-half-small-business-130000032.html": {
+    "firstSeen": "2026-12-30T14:48:06.439Z",
+    "label": "RESEARCH",
+    "title": "New Report Reveals About Half of Small Business AI Tasks Are Now Autonomous, Highlighting Both Opportunity and Risks for Managed Service Providers"
+  },
+  "https://nex-flow.io/blog/ai-automation-small-business-2026.html": {
+    "firstSeen": "2026-12-30T14:48:06.439Z",
+    "label": "RESEARCH",
+    "title": "77% of small businesses now use AI, here's what that actually looks like, NexFlow"
+  },
+  "https://insights.reinventing.ai/articles/ai-agents-smb-automation-2026-03-26": {
+    "firstSeen": "2026-12-30T14:48:06.439Z",
+    "label": "RESEARCH",
+    "title": "Small Business AI Automation Shows Measurable Results in 2026"
   }
 }
