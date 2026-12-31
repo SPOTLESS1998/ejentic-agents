@@ -503,3 +503,4 @@
 {"agent":"content","reported":1,"degraded":false,"aborted":[],"ts":"2026-12-30T20:10:55.852Z"}
 {"agent":"content","reported":1,"degraded":false,"aborted":[],"ts":"2026-12-30T23:29:43.476Z"}
 {"agent":"job","found":32,"screened":8,"reported":2,"degraded":false,"aborted":[],"ts":"2026-12-31T14:35:20.598Z"}
+{"agent":"scholarship","found":46,"screened":8,"reported":3,"degraded":false,"aborted":[],"ts":"2026-12-31T14:50:39.012Z"}
