@@ -4846,5 +4846,53 @@
     "label": "LEAD",
     "title": "Foxglove",
     "kind": "reported"
+  },
+  "https://remoteok.com/remote-jobs/remote-product-manager-ai-inference-model-serving-mirantis-1139563": {
+    "firstSeen": "2026-12-31T14:35:17.558Z",
+    "label": "JOB",
+    "title": "Product Manager - AI Inference & Model Serving",
+    "kind": "screened"
+  },
+  "https://remoteok.com/remote-jobs/remote-product-manager-ai-inference-infrastructure-mirantis-1139562": {
+    "firstSeen": "2026-12-31T14:35:17.558Z",
+    "label": "JOB",
+    "title": "Product Manager, AI Inference Infrastructure",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/173793-product-manager-hexa-ai": {
+    "firstSeen": "2026-12-31T14:35:17.558Z",
+    "label": "JOB",
+    "title": "Product Manager - Hexa AI",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/173723-head-of-gtm-research-services-ai-native-research-remote-us-eu-2": {
+    "firstSeen": "2026-12-31T14:35:17.558Z",
+    "label": "JOB",
+    "title": "Head of GTM, Research Services | AI-Native Research (Remote US/EU)",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/173703-staff-product-manager-ai-product": {
+    "firstSeen": "2026-12-31T14:35:17.558Z",
+    "label": "JOB",
+    "title": "Staff Product Manager, AI Product",
+    "kind": "screened"
+  },
+  "lead:blastpoint": {
+    "firstSeen": "2026-12-31T14:35:19.490Z",
+    "label": "LEAD",
+    "title": "BlastPoint",
+    "kind": "screened"
+  },
+  "lead:upchurch": {
+    "firstSeen": "2026-12-31T14:35:19.490Z",
+    "label": "LEAD",
+    "title": "Upchurch",
+    "kind": "reported"
+  },
+  "lead:anchorage digital": {
+    "firstSeen": "2026-12-31T14:35:19.490Z",
+    "label": "LEAD",
+    "title": "Anchorage Digital",
+    "kind": "reported"
   }
 }
