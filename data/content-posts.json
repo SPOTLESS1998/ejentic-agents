@@ -4335,5 +4335,19 @@
     ],
     "score": 9,
     "createdAt": "2026-12-31T20:29:04.032Z"
+  },
+  "2026-12-31:evening": {
+    "date": "2026-12-31",
+    "slot": "evening",
+    "cycleDay": 26,
+    "theme": "The Math of Waiting",
+    "pillar": "INSPIRE",
+    "topic": "Direct CTA: The consultation is free. The indecision is not.",
+    "angle": "Connecting the cost of delaying AI adoption to the broader vision of African technological sovereignty.",
+    "xPost": "While others wait for permission to build, the future is written by those who start. Every day of delay costs more than just revenue. Book a free consultation. The consultation is free. The indecision is not. #EjenticAI #FutureOfWork",
+    "linkedinPost": "We often talk about the math of building AI systems—uptime, fallbacks, token costs, and data hygiene. But there is another set of numbers that matters far more: the math of waiting.\n\nEvery week spent debating whether to adopt AI automation is another week of lost leads, slow invoice reconciliation, and missed customer queries. In a fast-moving market, indecision is never neutral. It is a compounding tax on your business.\n\nWe believe Africa can lead the world in AI, starting right here in Nigeria, by building human-centric systems that augment our people. But that vision requires action today, not someday.\n\nThe consultation is free. The indecision is not.\n\nBook a free consultation\n\n#EjenticAI #AIAgents #Automation #NigeriaTech #FutureOfWork",
+    "citedSourceUrls": [],
+    "score": 8,
+    "createdAt": "2026-12-31T23:25:41.200Z"
   }
 }
