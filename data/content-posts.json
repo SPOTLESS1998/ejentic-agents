@@ -4303,5 +4303,21 @@
     "citedSourceUrls": [],
     "score": 9,
     "createdAt": "2026-12-30T23:29:43.470Z"
+  },
+  "2026-12-31:morning": {
+    "date": "2026-12-31",
+    "slot": "morning",
+    "cycleDay": 26,
+    "theme": "The Math of Waiting",
+    "pillar": "EDUCATE",
+    "topic": "Every month of delay compounds: the compounding cost of manual work.",
+    "angle": "Relating the compounding cost of manual delay to how agent environments and workflows accumulate friction over time.",
+    "xPost": "What is the true cost of waiting to automate? Manual delays don't stay flat—they compound. Every week your team spends on manual data routing and repetitive tasks is a hidden tax on your growth. #EjenticAI #FutureOfWork",
+    "linkedinPost": "What is the actual price of waiting to automate your business operations?\n\nIn manual workflows, delay does not stay flat—it compounds. Every week your team spends manually routing leads, reconciling invoices across spreadsheets, or moving data between systems creates a hidden tax on your growth.\n\nWhen we look at agentic workflows and system design, we know that latency, reliability, and cost are deeply interconnected. Just as recent research highlights the trade-offs in configuring multi-agent systems, businesses face their own trade-offs when relying purely on manual effort. The longer you wait to build structured, reliable workflows, the higher the operational debt climbs.\n\nAutomation isn't about replacing people. It is about removing the friction of repetitive manual tasks so your team can focus on work that actually matters.\n\nWhat manual process is currently slowing down your team the most?\n\n#EjenticAI #Automation #FutureOfWork #AIAutomation #BusinessGrowth",
+    "citedSourceUrls": [
+      "https://arxiv.org/html/2605.23929"
+    ],
+    "score": 8,
+    "createdAt": "2026-12-31T15:59:13.864Z"
   }
 }
