@@ -1673,5 +1673,25 @@
     "firstSeen": "2026-12-30T14:48:06.439Z",
     "label": "RESEARCH",
     "title": "Small Business AI Automation Shows Measurable Results in 2026"
+  },
+  "https://revenueboost.net/blog/how-ai-automation-agencies-get-clients": {
+    "firstSeen": "2026-12-31T14:59:00.482Z",
+    "label": "RESEARCH",
+    "title": "How AI Automation Agencies Get Clients With Outbound (2026)"
+  },
+  "https://arxiv.org/html/2607.07052": {
+    "firstSeen": "2026-12-31T14:59:00.482Z",
+    "label": "RESEARCH",
+    "title": "Turning Agent Exploration intoDeterministic, Lower-Cost Workflows in Production"
+  },
+  "https://arxiv.org/abs/2611.07372": {
+    "firstSeen": "2026-12-31T14:59:00.482Z",
+    "label": "RESEARCH",
+    "title": "EnvOpt: Automated Optimization for Agent Environments"
+  },
+  "https://arxiv.org/html/2605.23929": {
+    "firstSeen": "2026-12-31T14:59:00.482Z",
+    "label": "RESEARCH",
+    "title": "Toward Reliable Design of LLM-Enabled Agentic Workflows: Optimizing Latency-Reliability-Cost Tradeoffs"
   }
 }
