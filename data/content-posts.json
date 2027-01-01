@@ -4382,5 +4382,19 @@
     ],
     "score": 9,
     "createdAt": "2027-01-01T20:48:22.268Z"
+  },
+  "2027-01-01:evening": {
+    "date": "2027-01-01",
+    "slot": "evening",
+    "cycleDay": 27,
+    "theme": "Who This Is For",
+    "pillar": "INSPIRE",
+    "topic": "Direct CTA: Book the free consultation — bring one process, leave with a plan.",
+    "angle": "Connecting the global rise of modular agent frameworks to our local vision of building ethical, human-centric systems across Africa.",
+    "xPost": "True AI progress isn't about copying Silicon Valley. It's about building ethical systems that speak our languages and augment our people. \n\nBook a free consultation — bring one process, leave with a plan. #EjenticAI #AIAgents",
+    "linkedinPost": "We believe Africa can lead the world in AI. Not by copying Silicon Valley, but by building ethical, human-centric systems that speak our languages, respect our data, and augment our people instead of replacing them.\n\nWhether you are looking at state-of-the-art agent frameworks or trying to figure out how automation actually fits your business operations, the starting point is always the same: local context, human design, and practical execution.\n\nAI should feel invisible and effortless. Conversations, not screens.\n\nReady to see what autonomous workflows can do for your team? Book a free consultation — bring one process, leave with a plan.\n\n#EjenticAI #AIAgents #Automation #BuildWithAI #NigeriaTech",
+    "citedSourceUrls": [],
+    "score": 9,
+    "createdAt": "2027-01-01T23:28:18.268Z"
   }
 }
