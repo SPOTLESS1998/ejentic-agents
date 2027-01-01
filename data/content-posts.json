@@ -4365,5 +4365,22 @@
     ],
     "score": 8,
     "createdAt": "2027-01-01T16:22:51.201Z"
+  },
+  "2027-01-01:afternoon": {
+    "date": "2027-01-01",
+    "slot": "afternoon",
+    "cycleDay": 27,
+    "theme": "Who This Is For",
+    "pillar": "SHOWCASE",
+    "topic": "Multilingual support as market expansion: sell in the customer’s language.",
+    "angle": "Connecting the growth of SMB AI adoption to the commercial necessity of multilingual support agents that reach untapped customer bases in local languages.",
+    "xPost": "Want to reach customers your competitors can't? Our autonomous multilingual agents speak English, Nigerian Pidgin, Hausa, Yoruba, and Igbo to capture new revenue 24/7. Watch them in action: https://youtu.be/gbXhZMTdnkM #EjenticAI #AIAgents",
+    "linkedinPost": "Global spending on AI for small and medium businesses is surging past $48 billion, but many businesses are missing out on the biggest growth lever right in front of them: local language access.\n\nIf your digital presence only speaks one language, you are invisible to entire markets. Traditional expansion means hiring massive support teams across regions. Autonomous agents change the math entirely.\n\nOur multilingual customer-service agents embed directly into your website, apps, and social media. They converse fluently in English, Nigerian Pidgin, Hausa, Yoruba, and Igbo—greeting clients, answering questions, logging complaints, and capturing leads around the clock.\n\nStop leaving revenue on the table for competitors who can't reach your customers either. Sell and support in the customer's language.\n\nWatch our multilingual support agents in action: https://youtu.be/gbXhZMTdnkM\n\nBook a free consultation\n\n#EjenticAI #AIAgents #Automation #NigeriaTech #CustomerExperience",
+    "citedSourceUrls": [
+      "https://credenceresearch.com/report/artificial-intelligence-in-small-and-medium-businesses-market",
+      "https://youtu.be/gbXhZMTdnkM"
+    ],
+    "score": 9,
+    "createdAt": "2027-01-01T20:48:22.268Z"
   }
 }
