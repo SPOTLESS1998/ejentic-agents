@@ -396,7 +396,7 @@
     "kind": "reported"
   },
   "lead:crowdstrike": {
-    "firstSeen": "2026-12-21T15:28:41.562Z",
+    "firstSeen": "2027-01-01T14:59:28.028Z",
     "label": "LEAD",
     "title": "CrowdStrike",
     "kind": "screened"
@@ -1056,7 +1056,7 @@
     "kind": "screened"
   },
   "lead:coursecareers": {
-    "firstSeen": "2026-11-28T15:34:11.984Z",
+    "firstSeen": "2027-01-01T14:59:28.028Z",
     "label": "LEAD",
     "title": "CourseCareers",
     "kind": "screened"
@@ -1218,7 +1218,7 @@
     "kind": "reported"
   },
   "lead:socket": {
-    "firstSeen": "2026-10-30T12:58:56.029Z",
+    "firstSeen": "2027-01-01T14:59:28.028Z",
     "label": "LEAD",
     "title": "Socket",
     "kind": "reported"
@@ -3606,7 +3606,7 @@
     "kind": "screened"
   },
   "https://news.ycombinator.com/item?id=50812696": {
-    "firstSeen": "2026-12-21T15:28:24.266Z",
+    "firstSeen": "2027-01-01T14:59:21.766Z",
     "label": "JOB",
     "title": "Data Engineer",
     "kind": "screened"
@@ -3714,7 +3714,7 @@
     "kind": "screened"
   },
   "lead:alternative funding group (afg)": {
-    "firstSeen": "2026-12-21T15:28:41.562Z",
+    "firstSeen": "2027-01-01T14:59:28.028Z",
     "label": "LEAD",
     "title": "Alternative Funding Group (AFG)",
     "kind": "screened"
@@ -4422,7 +4422,7 @@
     "kind": "screened"
   },
   "lead:oportun": {
-    "firstSeen": "2026-12-22T14:06:10.292Z",
+    "firstSeen": "2027-01-01T14:59:28.028Z",
     "label": "LEAD",
     "title": "Oportun",
     "kind": "screened"
@@ -4893,6 +4893,36 @@
     "firstSeen": "2026-12-31T14:35:19.490Z",
     "label": "LEAD",
     "title": "Anchorage Digital",
+    "kind": "reported"
+  },
+  "https://remoteok.com/remote-jobs/remote-sr-principal-engineer-frontier-agentic-ai-remote-crowdstrike-1139602": {
+    "firstSeen": "2027-01-01T14:59:21.766Z",
+    "label": "JOB",
+    "title": "Sr. Principal Engineer, Frontier Agentic AI (Remote)",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/174141-associate-general-counsel-ai-governance": {
+    "firstSeen": "2027-01-01T14:59:21.766Z",
+    "label": "JOB",
+    "title": "Associate General Counsel, AI Governance",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/174094-ai-engineer-federal-health-it-2": {
+    "firstSeen": "2027-01-01T14:59:21.766Z",
+    "label": "JOB",
+    "title": "AI Engineer — Federal Health IT",
+    "kind": "screened"
+  },
+  "lead:seon": {
+    "firstSeen": "2027-01-01T14:59:28.028Z",
+    "label": "LEAD",
+    "title": "SEON",
+    "kind": "screened"
+  },
+  "lead:fruitful ventures": {
+    "firstSeen": "2027-01-01T14:59:28.028Z",
+    "label": "LEAD",
+    "title": "Fruitful Ventures",
     "kind": "reported"
   }
 }
