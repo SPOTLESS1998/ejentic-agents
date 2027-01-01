@@ -1693,5 +1693,105 @@
     "firstSeen": "2026-12-31T14:59:00.482Z",
     "label": "RESEARCH",
     "title": "Toward Reliable Design of LLM-Enabled Agentic Workflows: Optimizing Latency-Reliability-Cost Tradeoffs"
+  },
+  "https://cognizant.com/us/en/ai-lab/blog/multi-agent-ai-frameworks-comparison": {
+    "firstSeen": "2027-01-01T15:28:51.928Z",
+    "label": "RESEARCH",
+    "title": "Choosing a Multi-Agent Framework in 2027: 9 Tools Compared"
+  },
+  "https://startupbuffer.com/resources/best-ai-agent-frameworks": {
+    "firstSeen": "2027-01-01T15:28:51.928Z",
+    "label": "RESEARCH",
+    "title": "Best AI Agent Frameworks (2027): LangGraph, CrewAI, OpenAI & Claude SDKs Compared"
+  },
+  "https://zybitai.com/top-15-open-source-coding-agent-frameworks-openhands-aider-more": {
+    "firstSeen": "2027-01-01T15:28:51.928Z",
+    "label": "RESEARCH",
+    "title": "15 Best Open-Source Coding Agent Frameworks 2027"
+  },
+  "https://respan.ai/articles/best-ai-agent-frameworks": {
+    "firstSeen": "2027-01-01T15:28:51.928Z",
+    "label": "RESEARCH",
+    "title": "12 Best AI Agent Frameworks in 2027"
+  },
+  "https://github.com/ridgeio/awesome-ai-agents-2027/blob/main/readme.md": {
+    "firstSeen": "2027-01-01T15:28:51.928Z",
+    "label": "RESEARCH",
+    "title": "awesome-ai-agents-2027/README.md at main · Ridgeio/awesome-ai-agents-2027"
+  },
+  "https://salesone.now/learn/how-to-get-ai-consulting-clients": {
+    "firstSeen": "2027-01-01T15:28:51.928Z",
+    "label": "RESEARCH",
+    "title": "How to get AI consulting clients in 2027"
+  },
+  "https://michaelreimer.ai/blog/how-to-start-an-ai-agency-2027": {
+    "firstSeen": "2027-01-01T15:28:51.928Z",
+    "label": "RESEARCH",
+    "title": "How to Start an AI Automation Agency in 2027: The Founder's Step by Step Plan"
+  },
+  "https://zensar.com/insights/case-study/public-sector/artificial-intelligence/salesforce-agentic-ai-customer-service-transformation": {
+    "firstSeen": "2027-01-01T15:28:51.928Z",
+    "label": "RESEARCH",
+    "title": "Leading Global Educational Assessment Organization Transforms Customer Service with Salesforce and Agentic AI"
+  },
+  "https://case-studies.ai/use-cases/customer-engagement/ce-037-customer-care-voice-agents-kpn": {
+    "firstSeen": "2027-01-01T15:28:51.928Z",
+    "label": "RESEARCH",
+    "title": "KPN's AI voice agents take routine customer-care calls"
+  },
+  "https://cognigy.com/en/case-study/helen": {
+    "firstSeen": "2027-01-01T15:28:51.928Z",
+    "label": "RESEARCH",
+    "title": "Helen: Agentic AI as the front door to customer service"
+  },
+  "https://airolabs.ai/success_stories/ai-customer-service-automation-retail": {
+    "firstSeen": "2027-01-01T15:28:51.928Z",
+    "label": "RESEARCH",
+    "title": "AI Customer Service Automation for Retail Businesses"
+  },
+  "https://automatic.co/blog/controlling-llm-spend-budgets-caching-routing": {
+    "firstSeen": "2027-01-01T15:28:51.928Z",
+    "label": "RESEARCH",
+    "title": "Controlling LLM Spend in Production With Budgets, Caching, and Routing"
+  },
+  "https://arxiv.org/abs/2612.11850": {
+    "firstSeen": "2027-01-01T15:28:51.928Z",
+    "label": "RESEARCH",
+    "title": "Where the Tokens Go: Decision Models and Harness Optimizations in a Production Coding Agent"
+  },
+  "https://viralruparel.com/guides/llm-cost-optimization": {
+    "firstSeen": "2027-01-01T15:28:51.928Z",
+    "label": "RESEARCH",
+    "title": "LLM Cost Optimization for Agents: A Production Guide"
+  },
+  "http://arxiv.org/abs/2611.15911v1": {
+    "firstSeen": "2027-01-01T15:28:51.928Z",
+    "label": "RESEARCH",
+    "title": "Smart Model Routing for Order-of-Magnitude LLM Cost Reduction"
+  },
+  "https://forbes.com/sites/dearbeawalker/2026/12/27/how-ai-can-help-grow-your-small-business-in-2027": {
+    "firstSeen": "2027-01-01T15:28:51.928Z",
+    "label": "RESEARCH",
+    "title": "How AI Can Help Grow Your Small Business In 2027"
+  },
+  "https://freshground.ai/blog/ai-for-small-business-2027": {
+    "firstSeen": "2027-01-01T15:28:51.928Z",
+    "label": "RESEARCH",
+    "title": "AI for Small Business in 2027: 3 Surveys, 3 Warnings"
+  },
+  "https://rev-nova.ai/blog/future-small-business-ai-automation-trends-2027": {
+    "firstSeen": "2027-01-01T15:28:51.928Z",
+    "label": "RESEARCH",
+    "title": "The Future of Small Business: AI Automation Trends for 2027"
+  },
+  "https://floot.com/blog/ai-agent-adoption-statistics": {
+    "firstSeen": "2027-01-01T15:28:51.928Z",
+    "label": "RESEARCH",
+    "title": "22 AI Agent Adoption Statistics for Small Businesses in 2027"
+  },
+  "https://247virtualassistants.com/blog/ai-automation-for-small-business-2027": {
+    "firstSeen": "2027-01-01T15:28:51.928Z",
+    "label": "RESEARCH",
+    "title": "5 Jobs to Hand to AI in 2027 (and 5 to Keep Human)"
   }
 }
