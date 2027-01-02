@@ -1,20 +1,4 @@
 {
-  "2026-09-04:afternoon": {
-    "date": "2026-09-04",
-    "slot": "afternoon",
-    "cycleDay": 5,
-    "theme": "The Invisible Hand of Automation",
-    "pillar": "SHOWCASE",
-    "topic": "Enterprise Workflow Automation — case study: connecting Stripe, a CRM, and an LLM to automate invoicing and lead routing.",
-    "angle": "Enterprise workflow automation using Stripe, CRMs, and LLMs to handle invoicing and lead routing reliably.",
-    "xPost": "What does real automation look like? We connect Stripe, your CRM, and LLM pipelines to handle invoicing and lead routing autonomously. No dropped leads, zero manual data entry. See our lead-gen system in action: https://youtu.be/4DcFtp6amjs #EjenticAI #Automation",
-    "linkedinPost": "Automation isn't just about sending automated emails. In practice, it means building resilient pipelines that connect your core business tools without manual intervention.\n\nHere is what our Enterprise Workflow Automation looks like in architecture: we integrate Stripe, your CRM, and LLM pipelines into a single continuous loop. When a payment clears or a new prospect enters your ecosystem, the system instantly processes the invoice, categorizes lead intent, and routes high-value prospects straight to human sales.\n\nDavid Chen, our Chief Architect, designs these systems with strict fallbacks and graceful degradation so your operations never skip a beat. You eliminate manual data entry, cut down response times to seconds, and let your team focus on high-value work.\n\nWatch our autonomous lead-generation system demo here: https://youtu.be/4DcFtp6amjs\n\nBook a free consultation\n\n#EjenticAI #AIAgents #Automation #BuildWithAI #ROI",
-    "citedSourceUrls": [
-      "https://youtu.be/4DcFtp6amjs"
-    ],
-    "score": 8,
-    "createdAt": "2026-09-04T16:50:55.217Z"
-  },
   "2026-09-04:evening": {
     "date": "2026-09-04",
     "slot": "evening",
@@ -4412,5 +4396,21 @@
     ],
     "score": 9,
     "createdAt": "2027-01-02T15:06:19.700Z"
+  },
+  "2027-01-02:afternoon": {
+    "date": "2027-01-02",
+    "slot": "afternoon",
+    "cycleDay": 28,
+    "theme": "Weekly Recap — The Partnership Week",
+    "pillar": "SHOWCASE",
+    "topic": "What an Ejentic partnership actually looks like: phases, check-ins, results.",
+    "angle": "Explaining the Ejentic partnership model—moving beyond fragmented frameworks (like LangGraph or CrewAI) to a resilient, human-augmented operating model with managed retainers and custom stateful architecture.",
+    "xPost": "Choosing LangGraph or CrewAI is step one. Building a resilient, production-ready system is step two. Our managed services handle deployment, training, and optimization so your team focuses on growth. Book a free consultation #EjenticAI #AIAgents",
+    "linkedinPost": "In 2027, engineering teams have no shortage of choices for building autonomous systems—from LangGraph for complex stateful flows to CrewAI for fast prototyping and Vercel AI SDK for TypeScript stacks.\n\nYet, choosing a framework is only the starting point. The real challenge is architecture, fallback resilience, data hygiene, and human-in-the-loop governance. That is why an Ejentic AI partnership goes beyond writing code.\n\nOur managed AI services and retainers follow a structured operating model. We anchor every deployment in responsible AI, rigorous evaluation, and invisible user experiences that augment your people instead of replacing them.\n\nWe scope your workflow, deploy custom agents or secure RAG vaults, train your team, and optimize performance long-term. No corporate filler—just reliable enterprise automation that cuts turnaround time and errors.\n\nWhat does your current AI adoption roadmap look like? Book a free consultation.\n\n#EjenticAI #AIAgents #Automation #FutureOfWork #AIAutomation",
+    "citedSourceUrls": [
+      "https://respan.ai/articles/best-ai-agent-frameworks"
+    ],
+    "score": 8,
+    "createdAt": "2027-01-02T18:55:07.772Z"
   }
 }
