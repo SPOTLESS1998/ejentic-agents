@@ -101,24 +101,6 @@
     "title": "Copenhagen Optimization",
     "kind": "screened"
   },
-  "https://remotive.com/remote-jobs/artificial-intelligence/ai-response-evaluator-2091126": {
-    "firstSeen": "2026-10-04T12:24:15.062Z",
-    "label": "JOB",
-    "title": "AI Response Evaluator",
-    "kind": "screened"
-  },
-  "lead:imerit technology": {
-    "firstSeen": "2026-10-04T12:24:15.550Z",
-    "label": "LEAD",
-    "title": "iMerit Technology",
-    "kind": "screened"
-  },
-  "lead:law offices of sabrina li": {
-    "firstSeen": "2026-10-04T12:24:15.550Z",
-    "label": "LEAD",
-    "title": "Law Offices of Sabrina Li",
-    "kind": "screened"
-  },
   "https://remoteok.com/remote-jobs/remote-technical-product-lead-ai-finance-app-bjak-1137388": {
     "firstSeen": "2026-11-16T15:50:25.675Z",
     "label": "JOB",
@@ -2730,10 +2712,10 @@
     "kind": "reported"
   },
   "lead:trm labs": {
-    "firstSeen": "2026-12-22T14:06:10.292Z",
+    "firstSeen": "2027-01-02T13:46:45.913Z",
     "label": "LEAD",
     "title": "TRM Labs",
-    "kind": "screened"
+    "kind": "reported"
   },
   "lead:nextiva": {
     "firstSeen": "2026-11-29T15:36:14.233Z",
@@ -4924,5 +4906,47 @@
     "label": "LEAD",
     "title": "Fruitful Ventures",
     "kind": "reported"
+  },
+  "https://remoteok.com/remote-jobs/remote-applied-ai-solution-architect-remote-opportunity-vetsez-1139624": {
+    "firstSeen": "2027-01-02T13:46:42.635Z",
+    "label": "JOB",
+    "title": "Applied AI Solution Architect (Remote Opportunity)",
+    "kind": "screened"
+  },
+  "https://remoteok.com/remote-jobs/remote-cybersecurity-ai-product-engineer-software-enterprise-products-nvidia-1139622": {
+    "firstSeen": "2027-01-02T13:46:42.635Z",
+    "label": "JOB",
+    "title": "Cybersecurity AI Product Engineer, Software Enterprise Products",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/174634-senior-software-engineer-ai-engineer": {
+    "firstSeen": "2027-01-02T13:46:42.635Z",
+    "label": "JOB",
+    "title": "Senior Software Engineer, AI Engineer",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/174594-revops-business-automation-manager-ai-workflows-gtm-systems": {
+    "firstSeen": "2027-01-02T13:46:42.635Z",
+    "label": "JOB",
+    "title": "RevOps Business Automation Manager (AI Workflows & GTM Systems)",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/174593-senior-ml-engineer-vlm": {
+    "firstSeen": "2027-01-02T13:46:42.635Z",
+    "label": "JOB",
+    "title": "Senior, ML Engineer - VLM",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/174590-senior-ml-engineer-tracking": {
+    "firstSeen": "2027-01-02T13:46:42.635Z",
+    "label": "JOB",
+    "title": "Senior, ML Engineer - Tracking",
+    "kind": "screened"
+  },
+  "https://jobicy.com/jobs/174587-senior-ml-engineer-3d-reconstruction": {
+    "firstSeen": "2027-01-02T13:46:42.635Z",
+    "label": "JOB",
+    "title": "Senior, ML Engineer - 3D Reconstruction",
+    "kind": "screened"
   }
 }
